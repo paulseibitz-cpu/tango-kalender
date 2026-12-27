@@ -22,6 +22,7 @@ import json
 import os
 import re
 import sys
+import threading
 import time
 import unicodedata
 import urllib.request
@@ -45,6 +46,9 @@ KENNUNG = "Mozilla/5.0 (compatible; TangoKalender/1.0%s)" % ("" if OEFFENTLICH e
 
 # ---------------------------------------------------------------- Hilfsmittel
 
+ANTWORT = threading.local()              # letzte Antwort je Abruf, nur für Fehlermeldungen
+
+
 def hole(url, versuche=2):
     """Lädt eine Seite und gibt Text zurück. Wirft bei Fehlern eine Ausnahme."""
     for nr in range(versuche):
@@ -59,9 +63,20 @@ def hole(url, versuche=2):
                 raise
             time.sleep(3)
     try:
-        return roh.decode("utf-8")
+        text = roh.decode("utf-8")
     except UnicodeDecodeError:
-        return roh.decode("iso-8859-15", "replace")
+        text = roh.decode("iso-8859-15", "replace")
+    ANTWORT.text = text
+    return text
+
+
+def ohne_treffer():
+    """Unterscheidet eine umgebaute Seite von einer Schutz- oder Wartungsseite."""
+    text = als_text(getattr(ANTWORT, "text", ""))
+    if len(text) < 500:
+        return "Statt der Seite kam nur eine kurze Antwort (%d Zeichen: „%s“), vermutlich ein Schutz gegen " \
+               "automatische Abrufe oder eine Wartung" % (len(text), einzeilig(text)[:70])
+    return "Seite erreichbar, aber keine Termine erkannt (vermutlich umgebaut)"
 
 
 def als_text(quelltext):
@@ -1061,10 +1076,11 @@ def schreibe(pfad, text):
 
 def abrufen(quelle):
     schluessel, _, _, funktion = quelle
+    ANTWORT.text = ""
     try:
         termine, anzahl = funktion()
         if not anzahl:
-            raise ValueError("Seite erreichbar, aber keine Termine erkannt (vermutlich umgebaut)")
+            raise ValueError(ohne_treffer())
         return schluessel, termine, None
     except Exception as fehler:
         return schluessel, None, "%s: %s" % (type(fehler).__name__, fehler)
