@@ -1,8 +1,12 @@
-# Holt die Termine und veröffentlicht die Seite. Läuft nur, wenn man es von Hand startet.
+# Holt die Termine und veröffentlicht die Seite: täglich um 6:00 und 18:00 Uhr und zusätzlich von Hand.
+# GitHub startet geplante Läufe bei viel Betrieb etwas später.
 name: Kalender aktualisieren
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "0 6,18 * * *"
+      timezone: "Europe/Vienna"
 
 permissions:
   contents: write
@@ -19,14 +23,17 @@ jobs:
     timeout-minutes: 10
     environment:
       name: github-pages
-      url: ${{ steps.seite.outputs.page_url }}
+      url: ${{ steps.versuch1.outputs.page_url || steps.versuch2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}   # neuester Stand, auch wenn der Lauf warten musste
 
       - name: Termine abrufen
         env:
           TZ: Europe/Vienna
           TANGO_OEFFENTLICH: "1"
+          TANGO_ZEITEN: "6:00 und 18:00"
           TANGO_ABRUF: ${{ github.server_url }}/${{ github.repository }}/actions/workflows/aktualisieren.yml
         run: |
           python3 update.py
@@ -44,5 +51,15 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
 
       - name: Seite veröffentlichen
-        id: seite
+        id: versuch1
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Kurz warten, falls GitHub noch nicht so weit war
+        if: steps.versuch1.outcome == 'failure'
+        run: sleep 20
+
+      - name: Seite veröffentlichen, zweiter Versuch
+        id: versuch2
+        if: steps.versuch1.outcome == 'failure'
         uses: actions/deploy-pages@v5
