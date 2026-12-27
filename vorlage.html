@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-title" content="Tango">
-<title>Tango-Kalender Steiermark, Kärnten und Slowenien</title>
+<title>Tango-Kalender Steiermark, Kärnten, Wien und Slowenien</title>
 <style>
 :root {
   color-scheme: light dark;
@@ -42,18 +42,16 @@ button { cursor: pointer; }
 a.knopf { text-decoration: none; display: inline-flex; align-items: center; }
 .knopf:hover { border-color: var(--leise); }
 .knopf[aria-pressed=true] { background: var(--akzent); color: var(--auf-akzent); border-color: var(--akzent); }
-.stand { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 10px; }
-.haupt { background: var(--akzent); color: var(--auf-akzent); border-color: var(--akzent); }
-.haupt:disabled { opacity: .6; cursor: progress; }
 .hinweis { background: var(--warn-grund); color: var(--warn-tinte); border-radius: 6px; padding: 10px 14px; margin: 12px 0; }
 .hinweis a { color: inherit; }
 .leiste { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 16px 0 10px; }
-.leiste h2 { min-width: 11.5rem; padding: 0 4px; }
+.leiste h2 { min-width: 15.5rem; padding: 0 4px; }
 .leiste .rechts { margin-left: auto; display: flex; gap: 8px; }
 .arten { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
 .arten button { border: 1px solid var(--linie); background: var(--flaeche); border-radius: 999px;
   padding: 5px 13px; min-height: 36px; display: inline-flex; align-items: center; gap: 7px; }
-.arten button[aria-pressed=false] { opacity: .55; text-decoration: line-through; }
+.arten button[aria-pressed=false] { color: var(--leise); background: none; border-style: dashed; }
+.arten button[aria-pressed=false] .punkt { background: none; box-shadow: inset 0 0 0 2px var(--farbe); }
 .punkt { width: 10px; height: 10px; border-radius: 50%; background: var(--farbe); flex: none; }
 #suche { width: 270px; }
 .schalter { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; }
@@ -77,6 +75,15 @@ a.knopf { text-decoration: none; display: inline-flex; align-items: center; }
 .abgesagt .name { text-decoration: line-through; }
 .mehr { border: 0; background: none; color: var(--leise); font-size: .8rem; padding: 3px 6px; }
 .punkte { display: none; }
+
+.woche { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 1px; background: var(--linie);
+  border: 1px solid var(--linie); border-radius: 8px; overflow: hidden; }
+.wochentag { background: var(--flaeche); padding: 8px 6px 14px; min-width: 0; min-height: 260px; }
+.wochentag > h3 { margin: 0 0 6px; padding: 2px 6px; font-size: .92rem; }
+.wochentag.heute > h3 { background: var(--akzent); color: var(--auf-akzent); border-radius: 5px; }
+.wochentag > p { padding: 0 6px; }
+.wochentag .zeile { grid-template-columns: 1fr; padding: 6px; overflow-wrap: anywhere; font-size: .92rem;
+  border-left: 3px solid var(--farbe); border-radius: 0 6px 6px 0; margin-bottom: 6px; }
 
 .liste { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 8px; }
 .listentag { padding: 12px 16px; border-top: 1px solid var(--linie); display: grid; grid-template-columns: 9rem 1fr; gap: 4px 16px; }
@@ -118,6 +125,8 @@ dialog::backdrop { background: rgb(10 16 14 / .5); }
 dl { display: grid; grid-template-columns: 7rem 1fr; gap: 7px 14px; margin: 14px 0 0; }
 dt { color: var(--leise); }
 dd { margin: 0; overflow-wrap: anywhere; white-space: pre-line; }
+.uebernehmen { margin: 18px 0 0; }
+.haupt { background: var(--akzent); color: var(--auf-akzent); border-color: var(--akzent); }
 footer { padding: 6px 0 40px; }
 
 @media (max-width: 760px) {
@@ -134,6 +143,8 @@ footer { padding: 6px 0 40px; }
   .wt { padding: 6px 2px; text-align: center; }
   .listentag { grid-template-columns: 1fr; padding: 10px 8px; }
   .listentag > h3 { margin: 4px 8px; }
+  .woche { grid-template-columns: 1fr; }
+  .wochentag { min-height: 0; padding-bottom: 8px; }
   .zeile { grid-template-columns: 1fr auto; }
   .zeile .uhr { grid-column: 1 / -1; }
   dl { grid-template-columns: 1fr; gap: 0; }
@@ -143,20 +154,19 @@ footer { padding: 6px 0 40px; }
 </head>
 <body>
 <header>
-  <h1>Tango-Kalender Steiermark, Kärnten und Slowenien</h1>
-  <div class="stand"><button class="knopf haupt" id="aktualisieren">Daten aktualisieren</button>
-    <span class="leise" id="stand"></span></div>
-  <div id="laufmeldung" role="status"></div>
+  <h1>Tango-Kalender Steiermark, Kärnten, Wien und Slowenien</h1>
+  <p class="leise" id="stand"></p>
   <div id="meldungen" role="status"></div>
 </header>
 <main>
   <div class="leiste">
-    <button class="knopf" id="zurueck" aria-label="Vorheriger Monat">←</button>
-    <h2 id="monat" aria-live="polite"></h2>
-    <button class="knopf" id="vor" aria-label="Nächster Monat">→</button>
+    <button class="knopf" id="zurueck">←</button>
+    <h2 id="zeitraum" aria-live="polite"></h2>
+    <button class="knopf" id="vor">→</button>
     <button class="knopf" id="heute">Heute</button>
     <div class="rechts">
       <button class="knopf" id="ansicht-monat" aria-pressed="true">Monat</button>
+      <button class="knopf" id="ansicht-woche" aria-pressed="false">Woche</button>
       <button class="knopf" id="ansicht-liste" aria-pressed="false">Liste</button>
     </div>
   </div>
@@ -198,7 +208,10 @@ const DATEN = /*DATEN*/null;
 const MONATE = ["Jänner","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
 const TAGE = ["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
 const ARTEN = ["Milonga","Practica","Kurs","Workshop","Festival","Konzert","Show","Sonstiges"];
-const REGIONEN = ["Graz","Steiermark außerhalb von Graz","Kärnten","Maribor","Celje und Umgebung","Ljubljana","Übriges Slowenien"];
+const REGIONEN = ["Steiermark","Graz","Steiermark außerhalb von Graz","Kärnten","Wien und Umgebung","Maribor","Celje und Umgebung","Ljubljana","Übriges Slowenien"];
+/* So öffnet sich der Kalender. "Steiermark" umfasst Graz und die übrige Steiermark, "" sind alle Regionen. */
+const STANDARD = {region: "Steiermark", arten: ["Milonga","Practica","Festival"]};
+const inRegion = (t, r) => !r || t.region === r || (r === "Steiermark" && /^(Graz|Steiermark)/.test(t.region));
 const $ = id => document.getElementById(id);
 
 function el(name, eigenschaften = {}, ...kinder) {
@@ -220,9 +233,10 @@ const langesDatum = s => { const d = alsDatum(s); return `${TAGE[d.getDay()]}, $
 const uhr = s => s && s.length > 10 ? s.slice(11, 16) : "";
 
 const HEUTE = schluessel(new Date());
-let monat = new Date(new Date().getFullYear(), new Date().getMonth(), 1);
+let anker = alsDatum(HEUTE);   // ein Tag im gezeigten Monat oder in der gezeigten Woche
+let vorwahl = STANDARD;
 let ansicht = window.innerWidth < 760 ? "liste" : "monat";
-const aktiveArten = new Set(ARTEN);
+const aktiveArten = new Set();
 
 /* Mehrtägige Veranstaltungen ohne Uhrzeit laufen über alle Tage; ein Ende nach Mitternacht zählt zum Starttag. */
 function tageVon(t) {
@@ -235,7 +249,7 @@ function tageVon(t) {
 
 function gefiltert() {
   const r = $("region").value, q = $("suche").value.trim().toLowerCase(), u = $("unbestaetigt").checked;
-  return DATEN.termine.filter(t => aktiveArten.has(t.art) && (!r || t.region === r) && (u || t.status !== "unbestaetigt") &&
+  return DATEN.termine.filter(t => aktiveArten.has(t.art) && inRegion(t, r) && (u || t.status !== "unbestaetigt") &&
     (!q || [t.titel, t.ort, t.adresse, t.stadt, t.beschreibung].join(" ").toLowerCase().includes(q)));
 }
 
@@ -255,15 +269,25 @@ const istNeu = t => Boolean(t.neu) && Date.now() - new Date(t.neu) < DATEN.neu_t
 
 /* Eigener Bereich für neue Termine. Mehrere Tage derselben Veranstaltung stehen in einer Zeile. */
 let alleNeuen = false;
+const zaehltAlsNeu = t => istNeu(t) && t.status !== "abgesagt" && (t.ende || t.start).slice(0, 10) >= HEUTE;
+function allesZeigen() {
+  $("region").value = ""; $("suche").value = ""; $("unbestaetigt").checked = true;
+  for (const k of $("arten").children) { aktiveArten.add(k.dataset.art); k.setAttribute("aria-pressed", true); }
+  zeichne();
+}
 function zeichneNeue() {
   const gruppen = new Map();
-  for (const t of gefiltert().filter(t => istNeu(t) && t.status !== "abgesagt" && (t.ende || t.start).slice(0, 10) >= HEUTE)) {
+  for (const t of gefiltert().filter(zaehltAlsNeu)) {
     const k = [t.titel.replace(/ – Einheit \d+\/\d+$/, ""), t.stadt].join("|");
     gruppen.has(k) ? gruppen.get(k).push(t) : gruppen.set(k, [t]);
   }
   const ziel = $("neu"), alle = [...gruppen.values()], platz = alleNeuen ? alle.length : 5;
   ziel.className = alle.length ? "" : "leise";
-  if (!alle.length) return ziel.replaceChildren(el("p", {}, `In den letzten ${DATEN.neu_tage} Tagen sind für diese Auswahl keine Termine dazugekommen.`));
+  if (!alle.length) {
+    const sonst = DATEN.termine.some(zaehltAlsNeu);
+    return ziel.replaceChildren(el("p", {}, `In den letzten ${DATEN.neu_tage} Tagen sind für diese Auswahl keine Termine dazugekommen${sonst ? ", für andere Regionen oder Arten schon" : ""}.`),
+      ...(sonst ? [el("button", {class: "knopf", onclick: allesZeigen}, "Alle Regionen und Arten zeigen")] : []));
+  }
   ziel.replaceChildren(el("h2", {}, "Neu hinzugekommen"),
     el("p", {class: "leise"}, `In den letzten ${DATEN.neu_tage} Tagen in den Kalender gekommen`),
     ...alle.slice(0, platz).map(neueZeile),
@@ -291,11 +315,11 @@ const zustand = t => t.status === "abgesagt" ? el("span", {class: "unsicher"}, "
 function zeichneMonat(ziel) {
   const tage = nachTagen(), gitter = el("div", {class: "gitter"});
   for (const n of ["Mo","Di","Mi","Do","Fr","Sa","So"]) gitter.append(el("div", {class: "wt"}, n));
-  const d = new Date(monat); d.setDate(1 - (d.getDay() + 6) % 7);
+  const d = new Date(anker.getFullYear(), anker.getMonth(), 1); d.setDate(1 - (d.getDay() + 6) % 7);
   do {
     for (let i = 0; i < 7; i++) {
       const k = schluessel(d), liste = tage.get(k) || [], platz = liste.length > 5 ? 4 : 5;
-      const zelle = el("div", {class: "tag" + (d.getMonth() !== monat.getMonth() ? " fremd" : "") + (k === HEUTE ? " heute" : "")},
+      const zelle = el("div", {class: "tag" + (d.getMonth() !== anker.getMonth() ? " fremd" : "") + (k === HEUTE ? " heute" : "")},
         el("button", {class: "zahl", onclick: () => zeigeTag(k, liste),
           "aria-label": `${langesDatum(k)}, ${liste.length} ${liste.length === 1 ? "Termin" : "Termine"}`}, String(d.getDate())));
       liste.slice(0, platz).forEach(t => zelle.append(eintragKlein(t)));
@@ -304,12 +328,30 @@ function zeichneMonat(ziel) {
       gitter.append(zelle);
       d.setDate(d.getDate() + 1);
     }
-  } while (d.getMonth() === monat.getMonth());
+  } while (d.getMonth() === anker.getMonth());
   ziel.append(gitter);
 }
 
+/* Sieben Tage nebeneinander, am Handy untereinander. */
+const montagVon = d => new Date(d.getFullYear(), d.getMonth(), d.getDate() - (d.getDay() + 6) % 7);
+function zeichneWoche(ziel) {
+  const tage = nachTagen(), woche = el("div", {class: "woche"}), d = montagVon(anker);
+  for (let i = 0; i < 7; i++, d.setDate(d.getDate() + 1)) {
+    const k = schluessel(d), liste = tage.get(k) || [];
+    woche.append(el("section", {class: "wochentag" + (k === HEUTE ? " heute" : "")},
+      el("h3", {}, `${TAGE[d.getDay()].slice(0, 2)}, ${d.getDate()}. ${MONATE[d.getMonth()]}`),
+      ...(liste.length ? liste.map(t => zeile(t)) : [el("p", {class: "leise"}, "keine Termine")])));
+  }
+  ziel.append(woche);
+}
+function wochentitel() {
+  const a = montagVon(anker), b = new Date(a.getFullYear(), a.getMonth(), a.getDate() + 6);
+  const teil = (d, jahr) => `${d.getDate()}. ${MONATE[d.getMonth()]}${jahr ? " " + d.getFullYear() : ""}`;
+  return `${a.getMonth() === b.getMonth() ? a.getDate() + "." : teil(a, a.getFullYear() !== b.getFullYear())} – ${teil(b, true)}`;
+}
+
 function zeichneListe(ziel) {
-  const praefix = schluessel(monat).slice(0, 7), kasten = el("div", {class: "liste"});
+  const praefix = schluessel(anker).slice(0, 7), kasten = el("div", {class: "liste"});
   const tage = [...nachTagen()].filter(([k]) => k.startsWith(praefix) && (k >= HEUTE || praefix < HEUTE.slice(0, 7))).sort((a, b) => a[0] < b[0] ? -1 : 1);
   for (const [k, liste] of tage) {
     const d = alsDatum(k);
@@ -321,13 +363,15 @@ function zeichneListe(ziel) {
 }
 
 function zeichne() {
-  $("monat").textContent = `${MONATE[monat.getMonth()]} ${monat.getFullYear()}`;
-  $("ansicht-monat").setAttribute("aria-pressed", ansicht === "monat");
-  $("ansicht-liste").setAttribute("aria-pressed", ansicht === "liste");
+  const woche = ansicht === "woche";
+  $("zeitraum").textContent = woche ? wochentitel() : `${MONATE[anker.getMonth()]} ${anker.getFullYear()}`;
+  $("zurueck").setAttribute("aria-label", woche ? "Vorherige Woche" : "Vorheriger Monat");
+  $("vor").setAttribute("aria-label", woche ? "Nächste Woche" : "Nächster Monat");
+  for (const a of ["monat", "woche", "liste"]) $("ansicht-" + a).setAttribute("aria-pressed", ansicht === a);
   $("legende").hidden = ansicht !== "monat" || window.innerWidth < 760;
   zeichneNeue();
   const ziel = $("kalender"); ziel.replaceChildren();
-  (ansicht === "monat" ? zeichneMonat : zeichneListe)(ziel);
+  ({monat: zeichneMonat, woche: zeichneWoche, liste: zeichneListe})[ansicht](ziel);
 }
 
 function oeffne(titel, ...inhalt) {
@@ -352,7 +396,10 @@ function zeigeTermin(t) {
   const oben = [];
   if (t.status === "abgesagt") oben.push("Dieser Termin ist laut Quelle abgesagt.");
   if (t.status === "unbestaetigt") oben.push("Dieser Termin ist unbestätigt.");
-  oeffne(t.titel, ...[...oben, ...t.hinweise].map(h => el("p", {class: "hinweis"}, h)), dl);
+  const datei = /^http/.test(location.protocol)
+    ? el("p", {class: "uebernehmen"}, el("a", {class: "knopf haupt", href: `ics/${t.id}.ics`, type: "text/calendar"}, "In Kalender übernehmen (.ics)"))
+    : el("p", {class: "leise uebernehmen"}, "Zum Übernehmen in deinen Kalender diese Seite über „kalender-starten.command“ öffnen.");
+  oeffne(t.titel, ...[...oben, ...t.hinweise].map(h => el("p", {class: "hinweis"}, h)), dl, datei);
 }
 
 function zeichneRahmen() {
@@ -369,8 +416,10 @@ function zeichneRahmen() {
   DATEN.meldungen.forEach(m => melde(m));
 
   for (const r of REGIONEN) $("region").append(el("option", {value: r}, r));
+  $("region").value = vorwahl.region;
+  vorwahl.arten.forEach(a => aktiveArten.add(a));
   for (const a of ARTEN.filter(a => DATEN.termine.some(t => t.art === a))) {
-    const knopf = el("button", {farbe: a, "aria-pressed": "true", onclick: () => {
+    const knopf = el("button", {farbe: a, "data-art": a, "aria-pressed": aktiveArten.has(a), onclick: () => {
       aktiveArten.has(a) ? aktiveArten.delete(a) : aktiveArten.add(a);
       knopf.setAttribute("aria-pressed", aktiveArten.has(a)); zeichne(); }}, el("span", {class: "punkt"}), a);
     $("arten").append(knopf);
@@ -383,50 +432,39 @@ function zeichneRahmen() {
     el("span", {class: "leise"}, b.fehler ? " nicht erreichbar" : b.geaendert ? ` geändert am ${langesDatum(b.geaendert)}` : " unverändert")));
 }
 
-/* Am Mac bedient das Startprogramm den Button, online der Webspace. Direkt als Datei geöffnet, darf die Seite nichts abrufen. */
-function laufmeldung(text) { $("laufmeldung").replaceChildren(...(text ? [el("p", {class: "hinweis"}, text)] : [])); }
-$("aktualisieren").onclick = async () => {
-  const online = DATEN.abruf !== "/aktualisieren";
-  const starten = "Bitte den Kalender über „kalender-starten.command“ öffnen, dann funktioniert dieser Button.";
-  if (!/^https?:$/.test(location.protocol)) return laufmeldung(starten);
-  const knopf = $("aktualisieren");
-  knopf.disabled = true; knopf.textContent = "Wird aktualisiert …"; laufmeldung("");
-  try {
-    const antwort = await fetch(DATEN.abruf, {method: "POST", headers: {"X-Tango-Kalender": "1"}});
-    const ergebnis = await antwort.json();
-    if (ergebnis.ok) {
-      try { sessionStorage.setItem("ansicht", JSON.stringify([schluessel(monat), ansicht])); } catch {}
-      return location.reload();
-    }
-    laufmeldung(ergebnis.meldung);
-  } catch {
-    laufmeldung(online ? "Keine brauchbare Antwort vom Webspace. Bitte Internetverbindung prüfen und es später noch einmal versuchen."
-                       : "Das Startprogramm antwortet nicht. " + starten);
-  }
-  knopf.disabled = false; knopf.textContent = "Daten aktualisieren";
-};
-/* Öffentliche Fassung: GitHub Pages kann nichts ausführen, der Button führt daher zur Aktion auf GitHub. */
 if (DATEN.oeffentlich) {
-  $("aktualisieren").replaceWith(el("a", {class: "knopf", href: DATEN.abruf, target: "_blank", rel: "noopener",
-    title: "Nur für den Betreiber, Anmeldung bei GitHub nötig",
-    onclick: () => laufmeldung("Nur für den Betreiber: Auf GitHub anmelden und zweimal „Run workflow“ antippen. Sobald dort ein grüner Haken erscheint, diese Seite neu laden.")},
-    "Daten aktualisieren"));
   $("eintragen").remove();
   $("weitere").append("Weitere Termine: ", ...DATEN.oeffentlich.flatMap((q, i) => [i ? ", " : "", link(q.url, q.name)]));
   if (DATEN.betreiber) $("betreiber").append("Betreiber: " + DATEN.betreiber);
 }
-try {   /* nach dem Aktualisieren im selben Monat bleiben */
-  const gemerkt = JSON.parse(sessionStorage.getItem("ansicht"));
-  sessionStorage.removeItem("ansicht");
-  if (gemerkt) { monat = alsDatum(gemerkt[0]); ansicht = gemerkt[1]; }
+/* Bleibt die Seite am Handy lange offen, lädt sie beim nächsten Ansehen die neuen Daten und behält die Auswahl. */
+const GELADEN = Date.now();
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState !== "visible" || Date.now() - GELADEN < 36e5 || !navigator.onLine || !/^http/.test(location.protocol)) return;
+  try { sessionStorage.setItem("auswahl", JSON.stringify([schluessel(anker), ansicht, $("region").value, [...aktiveArten], $("suche").value, $("unbestaetigt").checked])); } catch {}
+  location.reload();
+});
+try {
+  const gemerkt = JSON.parse(sessionStorage.getItem("auswahl"));
+  sessionStorage.removeItem("auswahl");
+  if (gemerkt) {
+    anker = alsDatum(gemerkt[0]); ansicht = gemerkt[1];
+    vorwahl = {region: gemerkt[2], arten: gemerkt[3]};
+    $("suche").value = gemerkt[4]; $("unbestaetigt").checked = gemerkt[5];
+  }
 } catch {}
 
-const blaettern = n => { monat = new Date(monat.getFullYear(), monat.getMonth() + n, 1); zeichne(); };
+/* Beim Wechsel zwischen den Ansichten bleibt der Zeitraum gleich. Im laufenden Monat beginnt die Woche bei heute. */
+const blaettern = n => {
+  const j = anker.getFullYear(), m = anker.getMonth();
+  if (ansicht === "woche") anker = new Date(j, m, anker.getDate() + 7 * n);
+  else { anker = new Date(j, m + n, 1); if (schluessel(anker).slice(0, 7) === HEUTE.slice(0, 7)) anker = alsDatum(HEUTE); }
+  zeichne();
+};
 $("zurueck").onclick = () => blaettern(-1);
 $("vor").onclick = () => blaettern(1);
-$("heute").onclick = () => { const d = new Date(); monat = new Date(d.getFullYear(), d.getMonth(), 1); zeichne(); };
-$("ansicht-monat").onclick = () => { ansicht = "monat"; zeichne(); };
-$("ansicht-liste").onclick = () => { ansicht = "liste"; zeichne(); };
+$("heute").onclick = () => { anker = alsDatum(HEUTE); zeichne(); };
+for (const a of ["monat", "woche", "liste"]) $("ansicht-" + a).onclick = () => { ansicht = a; zeichne(); };
 $("region").onchange = $("suche").oninput = $("unbestaetigt").onchange = zeichne;
 $("fenster").addEventListener("click", ev => { if (ev.target === $("fenster")) $("fenster").close(); });
 zeichneRahmen();
