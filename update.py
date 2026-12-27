@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Paul´s Tangokalender: Steiermark, Kärnten, Wien und Slowenien.
+"""Tango-Kalender Steiermark, Kärnten, Wien & Slowenien.
 
 Ruft die Quellen ab und erzeugt kalender.html aus vorlage.html.
 Braucht nur Python 3.9 oder neuer, keine Zusatzpakete.

@@ -1,6 +1,6 @@
-# Paul´s Tangokalender
+# Tango-Kalender Steiermark, Kärnten, Wien und Slowenien
 
-Milongas, Practicas, Kurse, Workshops, Festivals und Konzerte aus den Webseiten der Veranstalter, auf einer Seite gesammelt. Gebiet: Steiermark, Kärnten, Wien und Slowenien.
+Milongas, Practicas, Kurse, Workshops, Festivals und Konzerte aus den Webseiten der Veranstalter, auf einer Seite gesammelt.
 
 - Gezeigt werden nur Eckdaten (Titel, Datum, Uhrzeit, Ort, Preis) mit Link zur Quelle. Ohne Gewähr, bitte vor der Anfahrt beim Veranstalter nachsehen.
 - Unbestätigte Termine sind gekennzeichnet. Fällt eine Quelle aus, bleiben ihre letzten Daten stehen und die Seite zeigt einen Hinweis.
