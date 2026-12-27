@@ -1,4 +1,5 @@
-# Holt die Termine und veröffentlicht die Seite: täglich um 6:00 und 18:00 Uhr und zusätzlich von Hand.
+# Holt die Termine und veröffentlicht die Seite: täglich um 6:00 und 18:00 Uhr.
+# Von Hand geht es weiterhin über „Run workflow“, etwa nach Änderungen am Programm.
 # GitHub startet geplante Läufe bei viel Betrieb etwas später.
 name: Kalender aktualisieren
 
@@ -34,10 +35,10 @@ jobs:
           TZ: Europe/Vienna
           TANGO_OEFFENTLICH: "1"
           TANGO_ZEITEN: "6:00 und 18:00"
-          TANGO_ABRUF: ${{ github.server_url }}/${{ github.repository }}/actions/workflows/aktualisieren.yml
+          TANGO_ICS: _site/ics
         run: |
           python3 update.py
-          mkdir _site
+          mkdir -p _site
           cp kalender.html _site/index.html
 
       - name: Stand sichern, damit bei Ausfällen die alten Daten bleiben
