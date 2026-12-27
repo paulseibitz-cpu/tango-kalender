@@ -4533,7 +4533,7 @@
      "url": "https://donchev.at/events"
     }
    ],
-   "stand": "2026-12-27T15:24",
+   "stand": "2026-12-27T15:27",
    "fehler": null
   },
   "tangofestival": {
@@ -4554,7 +4554,7 @@
      "url": "https://tangofestival.si/EN"
     }
    ],
-   "stand": "2026-12-27T15:24",
+   "stand": "2026-12-27T15:27",
    "fehler": null
   },
   "festivalito": {
@@ -4575,8 +4575,8 @@
      "url": "https://www.milonguero.si/index.php?page=en"
     }
    ],
-   "stand": "2026-12-27T15:21",
-   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
+   "stand": "2026-12-27T15:27",
+   "fehler": null
   },
   "milonguita": {
    "termine": [
@@ -6321,7 +6321,7 @@
      "url": "https://tangodjalenka.eu/la-milonguita/"
     }
    ],
-   "stand": "2026-12-27T15:24",
+   "stand": "2026-12-27T15:27",
    "fehler": null
   },
   "calesita": {
@@ -6434,8 +6434,8 @@
      "url": "https://www.calesitatango.si/event/milonga-la-calesita-sobota-22-7-2023/"
     }
    ],
-   "stand": "2026-12-27T15:21",
-   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
+   "stand": "2026-12-27T15:27",
+   "fehler": null
   },
   "tangosi": {
    "termine": [
@@ -6685,8 +6685,8 @@
      "url": "https://tango.si/zacetni-tecaj/"
     }
    ],
-   "stand": "2026-12-27T15:21",
-   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
+   "stand": "2026-12-27T15:27",
+   "fehler": null
   },
   "vijavaja": {
    "termine": [
@@ -7199,7 +7199,7 @@
      "url": "https://www.vija-vaja.org/"
     }
    ],
-   "stand": "2026-12-27T15:24",
+   "stand": "2026-12-27T15:27",
    "fehler": null
   },
   "matango": {
@@ -7220,7 +7220,7 @@
      "url": "https://www.matango.si/"
     }
    ],
-   "stand": "2026-12-27T15:24",
+   "stand": "2026-12-27T15:27",
    "fehler": null
   },
   "pingi": {
@@ -7464,12 +7464,12 @@
      "url": "https://pingi.si/tango-argentino/"
     }
    ],
-   "stand": "2026-12-27T15:24",
+   "stand": "2026-12-27T15:27",
    "fehler": null
   },
   "gutegeschichte": {
    "termine": [],
-   "stand": "2026-12-27T15:24",
+   "stand": "2026-12-27T15:27",
    "fehler": null
   },
   "tangosur": {
@@ -7924,7 +7924,7 @@
      "url": "https://tango-sur.wixsite.com/tango-sur/events"
     }
    ],
-   "stand": "2026-12-27T15:24",
+   "stand": "2026-12-27T15:27",
    "fehler": null
   },
   "tangograz": {
@@ -12044,12 +12044,12 @@
      "url": "https://tango-graz.at/veranstaltungskalender/"
     }
    ],
-   "stand": "2026-12-27T15:24",
+   "stand": "2026-12-27T15:27",
    "fehler": null
   },
   "tangokalender": {
    "termine": [],
-   "stand": "2026-12-27T15:24",
+   "stand": "2026-12-27T15:27",
    "fehler": null
   }
  },
@@ -12058,25 +12058,25 @@
    "name": "Tango Objem Celje",
    "url": "https://www.tangoembracecelje.si/",
    "summe": "bd39fc0cc0a64018ca143c142f75d0739188f8f23e637fd4049e5ec1a4d8f86a",
-   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
+   "fehler": null
   },
   "https://www.milonguero.si/index.php?page=sl-celje": {
    "name": "Milonguero?Sí!, Celje",
    "url": "https://www.milonguero.si/index.php?page=sl-celje",
    "summe": "e442aa5d7fccdf6553a908db49d3166aa2bdda04ac37a77c0ca26b69637d0ffb",
-   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
+   "fehler": null
   },
   "https://www.matango.si/": {
    "name": "MaTango, Aktuelles (Maribor)",
    "url": "https://www.matango.si/",
    "summe": "d9eac8e9bbe696f7d50456f98c32756ce02eca60eb6756a522b848c23e1ef591",
-   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
+   "fehler": null
   },
   "https://tango.si/dogodki/": {
    "name": "Tango.si, Workshops (Ljubljana)",
    "url": "https://tango.si/dogodki/",
    "summe": "326c9c225ecad28f728f0dc11cb1a58b5004f403d133a49d58bd7b09b0b8736d",
-   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
+   "fehler": null
   },
   "https://tango-graz.at/rund-um-den-tango/": {
    "name": "Tango Graz, Infos",
