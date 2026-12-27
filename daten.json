@@ -1173,7 +1173,7 @@
      "url": "https://donchev.at/events"
     }
    ],
-   "stand": "2026-12-27T14:55",
+   "stand": "2026-12-27T15:07",
    "fehler": null
   },
   "tangofestival": {
@@ -1194,7 +1194,7 @@
      "url": "https://tangofestival.si/EN"
     }
    ],
-   "stand": "2026-12-27T14:55",
+   "stand": "2026-12-27T15:07",
    "fehler": null
   },
   "festivalito": {
@@ -1216,7 +1216,7 @@
     }
    ],
    "stand": "2026-12-27T14:55",
-   "fehler": null
+   "fehler": "ValueError: Seite erreichbar, aber keine Termine erkannt (vermutlich umgebaut)"
   },
   "milonguita": {
    "termine": [
@@ -2961,7 +2961,7 @@
      "url": "https://tangodjalenka.eu/la-milonguita/"
     }
    ],
-   "stand": "2026-12-27T14:55",
+   "stand": "2026-12-27T15:07",
    "fehler": null
   },
   "calesita": {
@@ -3075,7 +3075,7 @@
     }
    ],
    "stand": "2026-12-27T14:55",
-   "fehler": null
+   "fehler": "ValueError: Seite erreichbar, aber keine Termine erkannt (vermutlich umgebaut)"
   },
   "tangosi": {
    "termine": [
@@ -3326,7 +3326,7 @@
     }
    ],
    "stand": "2026-12-27T14:55",
-   "fehler": null
+   "fehler": "ValueError: Seite erreichbar, aber keine Termine erkannt (vermutlich umgebaut)"
   },
   "vijavaja": {
    "termine": [
@@ -3839,7 +3839,7 @@
      "url": "https://www.vija-vaja.org/"
     }
    ],
-   "stand": "2026-12-27T14:55",
+   "stand": "2026-12-27T15:07",
    "fehler": null
   },
   "matango": {
@@ -3860,7 +3860,7 @@
      "url": "https://www.matango.si/"
     }
    ],
-   "stand": "2026-12-27T14:55",
+   "stand": "2026-12-27T15:07",
    "fehler": null
   },
   "pingi": {
@@ -4104,12 +4104,467 @@
      "url": "https://pingi.si/tango-argentino/"
     }
    ],
-   "stand": "2026-12-27T14:55",
+   "stand": "2026-12-27T15:07",
    "fehler": null
   },
   "gutegeschichte": {
    "termine": [],
-   "stand": "2026-12-27T14:55",
+   "stand": "2026-12-27T15:07",
+   "fehler": null
+  },
+  "tangosur": {
+   "termine": [
+    {
+     "titel": "Tango Sur: Basics, Technik und Themenkurse",
+     "art": "Kurs",
+     "start": "2027-01-06T19:00",
+     "ende": "2027-01-06T21:00",
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Tango Sur: Basics, Technik und Themenkurse",
+     "art": "Kurs",
+     "start": "2027-01-13T19:00",
+     "ende": "2027-01-13T21:00",
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Tango Sur: Basics, Technik und Themenkurse",
+     "art": "Kurs",
+     "start": "2027-01-20T19:00",
+     "ende": "2027-01-20T21:00",
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Tango Sur: Basics, Technik und Themenkurse",
+     "art": "Kurs",
+     "start": "2027-01-27T19:00",
+     "ende": "2027-01-27T21:00",
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Tango Sur: Basics, Technik und Themenkurse",
+     "art": "Kurs",
+     "start": "2027-02-03T19:00",
+     "ende": "2027-02-03T21:00",
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Tango Sur: Basics, Technik und Themenkurse",
+     "art": "Kurs",
+     "start": "2027-02-10T19:00",
+     "ende": "2027-02-10T21:00",
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Tango Sur: Basics, Technik und Themenkurse",
+     "art": "Kurs",
+     "start": "2027-02-17T19:00",
+     "ende": "2027-02-17T21:00",
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Práctica Klagenfurt",
+     "art": "Practica",
+     "start": "2027-01-04T19:00",
+     "ende": null,
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Práctica Klagenfurt",
+     "art": "Practica",
+     "start": "2027-01-11T19:00",
+     "ende": null,
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Práctica Klagenfurt",
+     "art": "Practica",
+     "start": "2027-01-18T19:00",
+     "ende": null,
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Práctica Klagenfurt",
+     "art": "Practica",
+     "start": "2027-01-25T19:00",
+     "ende": null,
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Práctica Klagenfurt",
+     "art": "Practica",
+     "start": "2027-02-01T19:00",
+     "ende": null,
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Práctica Klagenfurt",
+     "art": "Practica",
+     "start": "2027-02-08T19:00",
+     "ende": null,
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Práctica Klagenfurt",
+     "art": "Practica",
+     "start": "2027-02-15T19:00",
+     "ende": null,
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Práctica Villach",
+     "art": "Practica",
+     "start": "2027-01-08T20:00",
+     "ende": "2027-01-08T22:00",
+     "ort": "Injoy",
+     "adresse": "St. Magdalener Straße 29, 9500 Villach",
+     "stadt": "Villach",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Práctica Villach",
+     "art": "Practica",
+     "start": "2027-01-15T20:00",
+     "ende": "2027-01-15T22:00",
+     "ort": "Injoy",
+     "adresse": "St. Magdalener Straße 29, 9500 Villach",
+     "stadt": "Villach",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Práctica Villach",
+     "art": "Practica",
+     "start": "2027-01-22T20:00",
+     "ende": "2027-01-22T22:00",
+     "ort": "Injoy",
+     "adresse": "St. Magdalener Straße 29, 9500 Villach",
+     "stadt": "Villach",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Práctica Villach",
+     "art": "Practica",
+     "start": "2027-01-29T20:00",
+     "ende": "2027-01-29T22:00",
+     "ort": "Injoy",
+     "adresse": "St. Magdalener Straße 29, 9500 Villach",
+     "stadt": "Villach",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Práctica Villach",
+     "art": "Practica",
+     "start": "2027-02-05T20:00",
+     "ende": "2027-02-05T22:00",
+     "ort": "Injoy",
+     "adresse": "St. Magdalener Straße 29, 9500 Villach",
+     "stadt": "Villach",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Práctica Villach",
+     "art": "Practica",
+     "start": "2027-02-12T20:00",
+     "ende": "2027-02-12T22:00",
+     "ort": "Injoy",
+     "adresse": "St. Magdalener Straße 29, 9500 Villach",
+     "stadt": "Villach",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Práctica Villach",
+     "art": "Practica",
+     "start": "2027-02-19T20:00",
+     "ende": "2027-02-19T22:00",
+     "ort": "Injoy",
+     "adresse": "St. Magdalener Straße 29, 9500 Villach",
+     "stadt": "Villach",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Tango Sur: Tango für Beginner",
+     "art": "Workshop",
+     "start": "2026-09-15T19:00",
+     "ende": null,
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Tango Sur: Technik für Alle",
+     "art": "Workshop",
+     "start": "2026-09-16T19:00",
+     "ende": null,
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Tango Sur: Fortgeschrittene",
+     "art": "Workshop",
+     "start": "2026-09-17T19:00",
+     "ende": null,
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Tango Sur: Masterclass mit Flor Argento",
+     "art": "Workshop",
+     "start": "2026-09-19T18:30",
+     "ende": null,
+     "ort": "Gemeindezentrum St. Ruprecht",
+     "adresse": "Kinoplatz 3, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Tango Sur: Technik für Frauen",
+     "art": "Workshop",
+     "start": "2026-09-21T19:00",
+     "ende": null,
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Milonga Sur",
+     "art": "Milonga",
+     "start": "2026-08-19T20:00",
+     "ende": null,
+     "ort": "Gemeindezentrum St. Ruprecht",
+     "adresse": "Kinoplatz 3, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Datum prüfen: Die Quelle nennt Samstag, der 19.8.2026 ist aber ein Mittwoch."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/events"
+    }
+   ],
+   "stand": "2026-12-27T15:07",
    "fehler": null
   },
   "tangograz": {
@@ -8229,7 +8684,12 @@
      "url": "https://tango-graz.at/veranstaltungskalender/"
     }
    ],
-   "stand": "2026-12-27T14:55",
+   "stand": "2026-12-27T15:07",
+   "fehler": null
+  },
+  "tangokalender": {
+   "termine": [],
+   "stand": "2026-12-27T15:07",
    "fehler": null
   }
  },
@@ -8237,31 +8697,53 @@
   "https://www.tangoembracecelje.si/": {
    "name": "Tango Objem Celje",
    "url": "https://www.tangoembracecelje.si/",
-   "summe": "bd39fc0cc0a64018ca143c142f75d0739188f8f23e637fd4049e5ec1a4d8f86a",
-   "fehler": null
+   "summe": "61b156ae9274d450a14f40b25a7cbaae6ed421171a6cfbf603cb0d84f58597a3",
+   "fehler": null,
+   "geaendert": "2026-12-27"
   },
   "https://www.milonguero.si/index.php?page=sl-celje": {
    "name": "Milonguero?Sí!, Celje",
    "url": "https://www.milonguero.si/index.php?page=sl-celje",
-   "summe": "e442aa5d7fccdf6553a908db49d3166aa2bdda04ac37a77c0ca26b69637d0ffb",
-   "fehler": null
+   "summe": "61b156ae9274d450a14f40b25a7cbaae6ed421171a6cfbf603cb0d84f58597a3",
+   "fehler": null,
+   "geaendert": "2026-12-27"
   },
   "https://www.matango.si/": {
    "name": "MaTango, Aktuelles (Maribor)",
    "url": "https://www.matango.si/",
-   "summe": "d9eac8e9bbe696f7d50456f98c32756ce02eca60eb6756a522b848c23e1ef591",
-   "fehler": null
+   "summe": "61b156ae9274d450a14f40b25a7cbaae6ed421171a6cfbf603cb0d84f58597a3",
+   "fehler": null,
+   "geaendert": "2026-12-27"
   },
   "https://tango.si/dogodki/": {
    "name": "Tango.si, Workshops (Ljubljana)",
    "url": "https://tango.si/dogodki/",
-   "summe": "326c9c225ecad28f728f0dc11cb1a58b5004f403d133a49d58bd7b09b0b8736d",
-   "fehler": null
+   "summe": "61b156ae9274d450a14f40b25a7cbaae6ed421171a6cfbf603cb0d84f58597a3",
+   "fehler": null,
+   "geaendert": "2026-12-27"
   },
   "https://tango-graz.at/rund-um-den-tango/": {
    "name": "Tango Graz, Infos",
    "url": "https://tango-graz.at/rund-um-den-tango/",
    "summe": "2aab6f7b389f18d092ca9cbffc4f0a63479340cee4eb592cc9af397515c63692",
+   "fehler": null
+  },
+  "https://tango-sur.wixsite.com/tango-sur/events": {
+   "name": "Tango Sur, Veranstaltungen (Klagenfurt)",
+   "url": "https://tango-sur.wixsite.com/tango-sur/events",
+   "summe": "50e96cce138cede3043a4424aab1edd5580371789c625b6796e75243bc6e7fad",
+   "fehler": null
+  },
+  "https://www.tangofestival-carinthia.at/": {
+   "name": "Tangofestival Carinthia (Feldkirchen)",
+   "url": "https://www.tangofestival-carinthia.at/",
+   "summe": "ad88e376500951f3fbaedb01e12eec55f43f381cb4236906b80241170fe220b6",
+   "fehler": null
+  },
+  "https://www.kultur-forum-amthof.at/tango.html": {
+   "name": "kultur-forum-amthof, Tango (Feldkirchen)",
+   "url": "https://www.kultur-forum-amthof.at/tango.html",
+   "summe": "b9c8f78849083f5a5a6a2469b96f60f0d655c518b13b128426034eb6697d1233",
    "fehler": null
   }
  },
