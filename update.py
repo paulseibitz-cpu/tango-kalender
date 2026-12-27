@@ -40,6 +40,7 @@ OEFFENTLICH = os.environ.get("TANGO_OEFFENTLICH") == "1"
 HEUTE = date.today()
 AB = (HEUTE.replace(day=1) - timedelta(days=1)).replace(day=1)  # ab Vormonat
 BIS = HEUTE + timedelta(days=400)
+NEU_TAGE = 3            # so lange gilt ein Termin als neu hinzugekommen
 SERIEN_WOCHEN = 8       # so weit werden reine Wochentermine hochgerechnet
 KENNUNG = "Mozilla/5.0 (compatible; TangoKalender/1.0%s)" % ("" if OEFFENTLICH else "; privater Kalender")
 
@@ -1038,6 +1039,41 @@ def zusammenfuehren(gruppen):
     return sorted(ergebnis, key=lambda t: (t["start"], t["titel"]))
 
 
+def neues_merken(termine, stand, jetzt):
+    """Merkt sich, wann ein Termin zum ersten Mal da war, und setzt t["neu"] für NEU_TAGE.
+
+    Nicht neu sind Termine, die nur nachrücken: weitere Wochen einer hochgerechneten Serie
+    und Termine, die bisher hinter dem Ende des Zeitraums (BIS) lagen.
+    """
+    bekannt = stand.get("gesehen")
+    bisher_bis = stand.get("gesehen_bis", BIS.isoformat())
+    grenze = (datetime.fromisoformat(jetzt) - timedelta(days=NEU_TAGE)).strftime("%Y-%m-%dT%H:%M")
+
+    def kennung(t):
+        if any(h.startswith("Hochgerechnet") for h in t.get("hinweise", [])):
+            tag = date.fromisoformat(t["start"][:10]).weekday()
+            return "Serie|%d|%s|%s" % (tag, t["titel"], t["stadt"])
+        return "%s|%s|%s" % (t["start"][:10], t["titel"], t["stadt"])
+
+    alt = {b["kennung"]: b for b in bekannt or []}
+    merken = {}
+    for t in termine:
+        k = kennung(t)
+        treffer = alt.get(k) or next((b for b in alt.values() if ist_gleich(b, t)), None)
+        if treffer:
+            neu = treffer.get("neu")
+        else:
+            neu = jetzt if bekannt is not None and t["start"][:10] <= bisher_bis else None
+        t["neu"] = neu if neu and neu > grenze else None
+        merken[k] = dict({f: t[f] for f in ("start", "ende", "titel", "stadt", "art")}, kennung=k, neu=t["neu"])
+    # Verschwundene Termine eine Weile behalten: Tauchen sie wieder auf, sind sie nicht neu.
+    alt_ab = (HEUTE - timedelta(days=60)).isoformat()
+    for k, b in alt.items():
+        if k not in merken and b["start"][:10] >= alt_ab:
+            merken[k] = b
+    return {"gesehen": list(merken.values()), "gesehen_bis": max(BIS.isoformat(), bisher_bis)}
+
+
 def manuell_lesen(meldungen):
     try:
         with open(MANUELL, encoding="utf-8") as f:
@@ -1101,7 +1137,10 @@ def beobachten(eintrag, alt):
     name, url = eintrag
     neu = dict(alt or {}, name=name, url=url)
     try:
-        summe = hashlib.sha256(re.sub(r"\s+", " ", als_text(hole(url))).encode()).hexdigest()
+        text = als_text(hole(url))
+        if len(text) < 300:                 # Schutz- oder Wartungsseite, keine echte Änderung
+            raise ValueError(ohne_treffer())
+        summe = hashlib.sha256(re.sub(r"\s+", " ", text).encode()).hexdigest()
         if neu.get("summe") and neu["summe"] != summe:
             neu["geaendert"] = HEUTE.isoformat()
         neu.update(summe=summe, fehler=None)
@@ -1149,12 +1188,14 @@ def main():
         print("%-34s %4d kommende Termine  %s" % (name, kommend, "FEHLER " + fehler if fehler else "ok"))
 
     termine = zusammenfuehren(gruppen)
+    gemerkt = neues_merken(termine, stand, jetzt)
     cache_ab = (HEUTE - timedelta(days=30)).isoformat()
     schreibe(DATEN, json.dumps({
-        "quellen": quellen, "beobachtet": {b["url"]: b for b in beobachtet},
+        **gemerkt, "quellen": quellen, "beobachtet": {b["url"]: b for b in beobachtet},
         "cache": {k: v for k, v in CACHE.items() if v["stand"] >= cache_ab and not OEFFENTLICH}}, ensure_ascii=False, indent=1))
 
-    seite = {"abruf": os.environ.get("TANGO_ABRUF", "/aktualisieren"), "erstellt": jetzt, "termine": termine, "quellen": anzeige, "meldungen": meldungen,
+    seite = {"abruf": os.environ.get("TANGO_ABRUF", "/aktualisieren"), "erstellt": jetzt,
+             "neu_tage": NEU_TAGE, "zeiten": os.environ.get("TANGO_ZEITEN", ""), "termine": termine, "quellen": anzeige, "meldungen": meldungen,
              "beobachtet": [{k: b.get(k) for k in ("name", "url", "geaendert", "fehler")} for b in beobachtet],
              "facebook": [{"stadt": s, "name": n, "url": u} for s, n, u in FACEBOOK]}
     if OEFFENTLICH:

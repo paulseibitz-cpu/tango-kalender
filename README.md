@@ -6,7 +6,7 @@ Milongas, Practicas, Kurse, Workshops, Festivals und Konzerte aus den Webseiten 
 - Unbestätigte Termine sind gekennzeichnet. Fällt eine Quelle aus, bleiben ihre letzten Daten stehen und die Seite zeigt einen Hinweis.
 - Facebook wird nicht ausgelesen, nur verlinkt.
 
-**Aktualisieren:** Actions → „Kalender aktualisieren“ → Run workflow. Es gibt keine automatische Aktualisierung.
+**Aktualisieren:** Actions → „Kalender aktualisieren“ → Run workflow. Zusätzlich läuft das automatisch täglich um 6:00 und 18:00 Uhr, bei viel Betrieb auf GitHub etwas später. Neu hinzugekommene Termine stehen drei Tage lang in einem eigenen Bereich.
 
 **Eigene Termine:** in `manuell.json` eintragen, Vorlage in der Datei. Alles darin ist öffentlich.
 

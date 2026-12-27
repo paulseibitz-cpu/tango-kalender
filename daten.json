@@ -1,4 +1,3364 @@
 {
+ "gesehen": [
+  {
+   "start": "2026-10-31T20:00",
+   "ende": "2026-11-01T00:00",
+   "titel": "La Milonguita Ljubljana",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2026-10-31|La Milonguita Ljubljana|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2026-11-01",
+   "ende": null,
+   "titel": "Tango Festivalito El Huracan",
+   "stadt": "Graz",
+   "art": "Festival",
+   "kennung": "2026-11-01|Tango Festivalito El Huracan|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-02T19:30",
+   "ende": "2026-11-02T21:30",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-11-02|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-03T19:00",
+   "ende": "2026-11-03T21:00",
+   "titel": "Tango an der TU Graz",
+   "stadt": "Graz",
+   "art": "Sonstiges",
+   "kennung": "2026-11-03|Tango an der TU Graz|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-03T20:15",
+   "ende": "2026-11-03T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-11-03|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-04T20:00",
+   "ende": "2026-11-04T22:00",
+   "titel": "400. (!) Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-11-04|400. (!) Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-07T20:00",
+   "ende": "2026-11-07T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-11-07|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-09T19:30",
+   "ende": "2026-11-09T21:30",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-11-09|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-10T19:30",
+   "ende": "2026-11-10T23:00",
+   "titel": "Neotango im Pierre‘s Cafe",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2026-11-10|Neotango im Pierre‘s Cafe|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-10T20:15",
+   "ende": "2026-11-10T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-11-10|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-11T20:00",
+   "ende": "2026-11-11T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-11-11|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-13T19:15",
+   "ende": "2026-11-13T20:00",
+   "titel": "Práctica mit Schritt des Abends",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-11-13|Práctica mit Schritt des Abends|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-13T20:00",
+   "ende": "2026-11-14T00:00",
+   "titel": "Viernes de Milonga",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2026-11-13|Viernes de Milonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-14",
+   "ende": null,
+   "titel": "Tango-Praktika und Gesellschaftstanz",
+   "stadt": "Ljubljana",
+   "art": "Practica",
+   "kennung": "2026-11-14|Tango-Praktika und Gesellschaftstanz|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2026-11-14T20:00",
+   "ende": "2026-11-14T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-11-14|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-16T19:30",
+   "ende": "2026-11-16T21:30",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-11-16|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-17T20:15",
+   "ende": "2026-11-17T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-11-17|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-18T20:00",
+   "ende": "2026-11-18T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-11-18|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-20T21:00",
+   "ende": "2026-11-21T01:00",
+   "titel": "traditionelle Milonga mit Gast TDJ David ludwig",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2026-11-20|traditionelle Milonga mit Gast TDJ David ludwig|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-21T20:00",
+   "ende": "2026-11-22T00:00",
+   "titel": "Milonga Recuerda",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2026-11-21|Milonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-23T19:30",
+   "ende": "2026-11-23T21:30",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-11-23|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-24T19:00",
+   "ende": "2026-11-24T21:00",
+   "titel": "Tango an der TU Graz",
+   "stadt": "Graz",
+   "art": "Sonstiges",
+   "kennung": "2026-11-24|Tango an der TU Graz|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-24T20:15",
+   "ende": "2026-11-24T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-11-24|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-25T20:00",
+   "ende": "2026-11-25T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-11-25|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-27T20:00",
+   "ende": "2026-11-28T00:00",
+   "titel": "Milonga OBRA mit DJ Tanja",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2026-11-27|Milonga OBRA mit DJ Tanja|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-28T20:00",
+   "ende": "2026-11-28T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-11-28|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-11-30T19:30",
+   "ende": "2026-11-30T21:30",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-11-30|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-01T18:00",
+   "ende": "2026-12-01T19:00",
+   "titel": "Tango Mittelstufe I (Media Luna) – Einheit 1/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2026-12-01|Tango Mittelstufe I (Media Luna) – Einheit 1/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-01T19:00",
+   "ende": "2026-12-01T21:00",
+   "titel": "Tango an der TU Graz",
+   "stadt": "Graz",
+   "art": "Sonstiges",
+   "kennung": "2026-12-01|Tango an der TU Graz|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-01T19:30",
+   "ende": "2026-12-01T23:00",
+   "titel": "Neotango im Pierre‘s Cafe",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2026-12-01|Neotango im Pierre‘s Cafe|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-01T20:15",
+   "ende": "2026-12-01T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-01|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-02T20:00",
+   "ende": "2026-12-02T22:30",
+   "titel": "Milonguita Vetrinjc",
+   "stadt": "Maribor",
+   "art": "Milonga",
+   "kennung": "2026-12-02|Milonguita Vetrinjc|Maribor",
+   "neu": null
+  },
+  {
+   "start": "2026-12-02T20:00",
+   "ende": "2026-12-02T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-02|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-04T18:30",
+   "ende": "2026-12-04T19:45",
+   "titel": "Tango Seminar in Leibnitz",
+   "stadt": "Leibnitz",
+   "art": "Workshop",
+   "kennung": "2026-12-04|Tango Seminar in Leibnitz|Leibnitz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-05T13:00",
+   "ende": "2026-12-05T17:00",
+   "titel": "Tango Seminar in Leibnitz",
+   "stadt": "Leibnitz",
+   "art": "Workshop",
+   "kennung": "2026-12-05|Tango Seminar in Leibnitz|Leibnitz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-05T20:00",
+   "ende": "2026-12-05T22:00",
+   "titel": "Chanson & Tango im Schauspielhaus Graz",
+   "stadt": "Graz",
+   "art": "Konzert",
+   "kennung": "2026-12-05|Chanson & Tango im Schauspielhaus Graz|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-05T20:00",
+   "ende": "2026-12-06T00:00",
+   "titel": "La Milonguita Ljubljana",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2026-12-05|La Milonguita Ljubljana|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2026-12-05T20:00",
+   "ende": "2026-12-05T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-05|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-06T17:00",
+   "ende": "2026-12-06T19:00",
+   "titel": "Práctica del Domingo",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-06|Práctica del Domingo|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-07T19:30",
+   "ende": "2026-12-07T21:30",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-07|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-08T18:00",
+   "ende": "2026-12-08T19:00",
+   "titel": "Tango Mittelstufe I (Media Luna) – Einheit 2/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2026-12-08|Tango Mittelstufe I (Media Luna) – Einheit 2/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-08T20:15",
+   "ende": "2026-12-08T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-08|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-09T20:00",
+   "ende": "2026-12-09T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-09|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-10T18:00",
+   "ende": "2026-12-10T19:00",
+   "titel": "Mittelstufe II (Ochos mit Verziehrungen) – Einheit 1/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2026-12-10|Mittelstufe II (Ochos mit Verziehrungen) – Einheit 1/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-10T19:00",
+   "ende": "2026-12-10T20:15",
+   "titel": "Molinete für Vals & Milonga – Einheit 1/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2026-12-10|Molinete für Vals & Milonga – Einheit 1/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-10T20:15",
+   "ende": "2026-12-10T21:30",
+   "titel": "Gancho/Enganche – Einheit 1/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2026-12-10|Gancho/Enganche – Einheit 1/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-11T19:15",
+   "ende": "2026-12-11T20:00",
+   "titel": "Práctica mit Schritt des Abends",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-11|Práctica mit Schritt des Abends|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-11T20:00",
+   "ende": "2026-12-12T00:00",
+   "titel": "Viernes de Milonga",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2026-12-11|Viernes de Milonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-12",
+   "ende": null,
+   "titel": "Tango-Praktika und Gesellschaftstanz",
+   "stadt": "Ljubljana",
+   "art": "Practica",
+   "kennung": "2026-12-12|Tango-Praktika und Gesellschaftstanz|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2026-12-12T18:00",
+   "ende": "2026-12-12T19:00",
+   "titel": "Tango Basis I – Einheit 1/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2026-12-12|Tango Basis I – Einheit 1/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-12T20:00",
+   "ende": "2026-12-12T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-12|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-13T17:00",
+   "ende": "2026-12-13T19:00",
+   "titel": "Práctica del Domingo",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-13|Práctica del Domingo|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-14T19:30",
+   "ende": "2026-12-14T21:45",
+   "titel": "Tango Practilonga mit Gast NTDJ Rick",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-14|Tango Practilonga mit Gast NTDJ Rick|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-15T18:00",
+   "ende": "2026-12-15T19:00",
+   "titel": "Tango Mittelstufe I (Media Luna) – Einheit 3/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2026-12-15|Tango Mittelstufe I (Media Luna) – Einheit 3/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-15T19:00",
+   "ende": "2026-12-15T21:00",
+   "titel": "Tango an der TU Graz",
+   "stadt": "Graz",
+   "art": "Sonstiges",
+   "kennung": "2026-12-15|Tango an der TU Graz|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-15T20:15",
+   "ende": "2026-12-15T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-15|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-16T20:00",
+   "ende": "2026-12-16T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-16|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-17T18:00",
+   "ende": "2026-12-17T19:00",
+   "titel": "Mittelstufe II (Ochos mit Verziehrungen) – Einheit 2/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2026-12-17|Mittelstufe II (Ochos mit Verziehrungen) – Einheit 2/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-17T19:00",
+   "ende": "2026-12-17T20:15",
+   "titel": "Molinete für Vals & Milonga – Einheit 2/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2026-12-17|Molinete für Vals & Milonga – Einheit 2/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-17T20:15",
+   "ende": "2026-12-17T21:30",
+   "titel": "Gancho/Enganche – Einheit 2/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2026-12-17|Gancho/Enganche – Einheit 2/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-18T20:00",
+   "ende": "2026-12-19T00:00",
+   "titel": "Milonga OBRA",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2026-12-18|Milonga OBRA|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-18T20:30",
+   "ende": "2026-12-19T01:00",
+   "titel": "Prednovoletna Milonga La Calesita",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2026-12-18|Prednovoletna Milonga La Calesita|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2026-12-19T18:00",
+   "ende": "2026-12-19T19:00",
+   "titel": "Tango Basis I – Einheit 2/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2026-12-19|Tango Basis I – Einheit 2/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-19T19:15",
+   "ende": "2026-12-19T19:45",
+   "titel": "Tango-Technique: Torsion",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2026-12-19|Tango-Technique: Torsion|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-19T20:00",
+   "ende": "2026-12-20T00:00",
+   "titel": "Milonga Recuerda",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2026-12-19|Milonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-20T17:00",
+   "ende": "2026-12-20T19:00",
+   "titel": "Práctica del Domingo",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-20|Práctica del Domingo|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-21T19:30",
+   "ende": "2026-12-21T21:45",
+   "titel": "Tango Practilonga mit Gast TDJN Tetiana",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-21|Tango Practilonga mit Gast TDJN Tetiana|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-22T20:15",
+   "ende": "2026-12-22T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-22|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-23T20:00",
+   "ende": "2026-12-23T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-23|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-29T20:15",
+   "ende": "2026-12-29T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-29|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-12-30T20:00",
+   "ende": "2026-12-30T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2026-12-30|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-01T18:00",
+   "ende": "2027-01-01T22:00",
+   "titel": "Milonga Año Nuevo",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-01-01|Milonga Año Nuevo|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-02T20:00",
+   "ende": "2027-01-03T00:00",
+   "titel": "La Milonguita Ljubljana",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2027-01-02|La Milonguita Ljubljana|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-02-15T19:00",
+   "ende": null,
+   "titel": "Práctica Klagenfurt",
+   "stadt": "Klagenfurt",
+   "art": "Practica",
+   "kennung": "Serie|0|Práctica Klagenfurt|Klagenfurt",
+   "neu": "2026-12-27T15:07"
+  },
+  {
+   "start": "2027-02-15T19:15",
+   "ende": null,
+   "titel": "Tango 2 (Fortsetzungskurs, Stufe 2)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "Serie|0|Tango 2 (Fortsetzungskurs, Stufe 2)|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-02-15T20:15",
+   "ende": "2027-02-15T21:30",
+   "titel": "Tango Argentino Klub",
+   "stadt": "Maribor",
+   "art": "Kurs",
+   "kennung": "Serie|0|Tango Argentino Klub|Maribor",
+   "neu": null
+  },
+  {
+   "start": "2027-02-16T20:00",
+   "ende": "2027-02-16T21:15",
+   "titel": "Tango Argentino Fortsetzungskurs",
+   "stadt": "Maribor",
+   "art": "Kurs",
+   "kennung": "Serie|1|Tango Argentino Fortsetzungskurs|Maribor",
+   "neu": null
+  },
+  {
+   "start": "2027-01-05T20:15",
+   "ende": "2027-01-05T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-01-05|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-17T19:00",
+   "ende": "2027-02-17T21:00",
+   "titel": "Tango Sur: Basics, Technik und Themenkurse",
+   "stadt": "Klagenfurt",
+   "art": "Kurs",
+   "kennung": "Serie|2|Tango Sur: Basics, Technik und Themenkurse|Klagenfurt",
+   "neu": "2026-12-27T15:07"
+  },
+  {
+   "start": "2027-02-17T19:30",
+   "ende": null,
+   "titel": "Tango 1 (Fortsetzungskurs, Stufe 1)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "Serie|2|Tango 1 (Fortsetzungskurs, Stufe 1)|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-01-06T20:00",
+   "ende": "2027-01-06T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-01-06|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-07T18:00",
+   "ende": "2027-01-07T19:00",
+   "titel": "Mittelstufe II (Ochos mit Verziehrungen) – Einheit 3/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-07|Mittelstufe II (Ochos mit Verziehrungen) – Einheit 3/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-07T19:00",
+   "ende": "2027-01-07T20:15",
+   "titel": "Molinete für Vals & Milonga – Einheit 3/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-07|Molinete für Vals & Milonga – Einheit 3/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-18T20:00",
+   "ende": null,
+   "titel": "Tango 3 (Fortgeschrittene)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "Serie|3|Tango 3 (Fortgeschrittene)|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-01-07T20:15",
+   "ende": "2027-01-07T21:30",
+   "titel": "Gancho/Enganche – Einheit 3/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-07|Gancho/Enganche – Einheit 3/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-19T20:00",
+   "ende": "2027-02-19T21:30",
+   "titel": "Anfängerkurs Tango.si",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "Serie|4|Anfängerkurs Tango.si|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-02-19T20:00",
+   "ende": "2027-02-19T22:00",
+   "titel": "Práctica Villach",
+   "stadt": "Villach",
+   "art": "Practica",
+   "kennung": "Serie|4|Práctica Villach|Villach",
+   "neu": "2026-12-27T15:07"
+  },
+  {
+   "start": "2027-01-08T20:00",
+   "ende": "2027-01-09T00:00",
+   "titel": "Viernes de Milonga",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-01-08|Viernes de Milonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-19T21:30",
+   "ende": "2027-02-20T01:00",
+   "titel": "Milonga Tabor",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "Serie|4|Milonga Tabor|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-01-09",
+   "ende": null,
+   "titel": "Tango-Praktika und Gesellschaftstanz",
+   "stadt": "Ljubljana",
+   "art": "Practica",
+   "kennung": "2027-01-09|Tango-Praktika und Gesellschaftstanz|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-01-09T18:00",
+   "ende": "2027-01-09T19:00",
+   "titel": "Tango Basis I – Einheit 3/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-09|Tango Basis I – Einheit 3/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-09T19:15",
+   "ende": "2027-01-09T19:45",
+   "titel": "Tango-Technique: Boleo",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-09|Tango-Technique: Boleo|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-09T20:00",
+   "ende": "2027-01-09T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-01-09|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-11T19:30",
+   "ende": "2027-01-11T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-01-11|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-12T18:00",
+   "ende": "2027-01-12T19:00",
+   "titel": "Tango Mittelstufe I (Media Luna) – Einheit 4/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-12|Tango Mittelstufe I (Media Luna) – Einheit 4/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-12T19:00",
+   "ende": "2027-01-12T21:00",
+   "titel": "Tango an der TU Graz",
+   "stadt": "Graz",
+   "art": "Sonstiges",
+   "kennung": "2027-01-12|Tango an der TU Graz|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-12T19:30",
+   "ende": "2027-01-12T23:00",
+   "titel": "modern tango im Pierre‘s Cafe",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-01-12|modern tango im Pierre‘s Cafe|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-12T20:15",
+   "ende": "2027-01-12T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-01-12|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-13T20:00",
+   "ende": "2027-01-13T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-01-13|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-14T18:00",
+   "ende": "2027-01-14T19:00",
+   "titel": "Mittelstufe II (Ochos mit Verziehrungen) – Einheit 4/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-14|Mittelstufe II (Ochos mit Verziehrungen) – Einheit 4/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-14T19:00",
+   "ende": "2027-01-14T20:15",
+   "titel": "Molinete für Vals & Milonga – Einheit 4/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-14|Molinete für Vals & Milonga – Einheit 4/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-14T20:15",
+   "ende": "2027-01-14T21:30",
+   "titel": "Gancho/Enganche – Einheit 4/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-14|Gancho/Enganche – Einheit 4/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-15T21:00",
+   "ende": "2027-01-16T01:00",
+   "titel": "traditionelle Milonga mit Gast TDJ Spyros Dimoudis",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-01-15|traditionelle Milonga mit Gast TDJ Spyros Dimoudis|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-16T18:00",
+   "ende": "2027-01-16T19:00",
+   "titel": "Tango Basis I – Einheit 4/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-16|Tango Basis I – Einheit 4/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-16T19:15",
+   "ende": "2027-01-16T19:45",
+   "titel": "Tango-Technique: Boleo",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-16|Tango-Technique: Boleo|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-16T20:00",
+   "ende": "2027-01-16T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-01-16|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-16T20:30",
+   "ende": "2027-01-17T01:00",
+   "titel": "Milonga La Calesita",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2027-01-16|Milonga La Calesita|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-01-18T19:30",
+   "ende": null,
+   "titel": "Bandouba - The New Tango",
+   "stadt": "Graz",
+   "art": "Konzert",
+   "kennung": "2027-01-18|Bandouba - The New Tango|Graz",
+   "neu": "2026-12-27T15:07"
+  },
+  {
+   "start": "2027-01-18T19:30",
+   "ende": "2027-01-18T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-01-18|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-19T18:00",
+   "ende": "2027-01-19T19:00",
+   "titel": "Tango Mittelstufe II (Paradas) – Einheit 1/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-19|Tango Mittelstufe II (Paradas) – Einheit 1/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-19T19:00",
+   "ende": "2027-01-19T21:00",
+   "titel": "Tango an der TU Graz",
+   "stadt": "Graz",
+   "art": "Sonstiges",
+   "kennung": "2027-01-19|Tango an der TU Graz|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-19T20:15",
+   "ende": "2027-01-19T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-01-19|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-20T20:00",
+   "ende": "2027-01-20T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-01-20|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-21T18:00",
+   "ende": "2027-01-21T19:00",
+   "titel": "Milonga Traspie – Einheit 1/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-21|Milonga Traspie – Einheit 1/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-21T19:00",
+   "ende": "2027-01-21T20:15",
+   "titel": "Patadas – Einheit 1/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-21|Patadas – Einheit 1/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-21T20:15",
+   "ende": "2027-01-21T21:30",
+   "titel": "Back Sacadas (Technique für Leader und Follower) – Einheit 1/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-21|Back Sacadas (Technique für Leader und Follower) – Einheit 1/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-22T20:00",
+   "ende": "2027-01-23T00:00",
+   "titel": "Milonga OBRA",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-01-22|Milonga OBRA|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-23T17:00",
+   "ende": "2027-01-23T18:00",
+   "titel": "Tango-Basis I – Einheit 1/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-23|Tango-Basis I – Einheit 1/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-23T18:00",
+   "ende": "2027-01-23T19:00",
+   "titel": "Tango Basis II – Einheit 1/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-23|Tango Basis II – Einheit 1/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-23T19:15",
+   "ende": "2027-01-23T19:45",
+   "titel": "Tango-Technique: Boleo",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-23|Tango-Technique: Boleo|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-23T20:00",
+   "ende": "2027-01-24T00:00",
+   "titel": "Milonga Recuerda",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-01-23|Milonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-25T19:30",
+   "ende": "2027-01-25T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-01-25|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-26T18:00",
+   "ende": "2027-01-26T19:00",
+   "titel": "Tango Mittelstufe II (Paradas) – Einheit 2/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-26|Tango Mittelstufe II (Paradas) – Einheit 2/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-26T19:00",
+   "ende": "2027-01-26T21:00",
+   "titel": "Tango an der TU Graz",
+   "stadt": "Graz",
+   "art": "Sonstiges",
+   "kennung": "2027-01-26|Tango an der TU Graz|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-26T20:15",
+   "ende": "2027-01-26T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-01-26|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-27T20:00",
+   "ende": "2027-01-27T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-01-27|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-28T18:00",
+   "ende": "2027-01-28T19:00",
+   "titel": "Milonga Traspie – Einheit 2/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-28|Milonga Traspie – Einheit 2/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-28T19:00",
+   "ende": "2027-01-28T20:15",
+   "titel": "Patadas – Einheit 2/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-28|Patadas – Einheit 2/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-28T20:15",
+   "ende": "2027-01-28T21:30",
+   "titel": "Back Sacadas (Technique für Leader und Follower) – Einheit 2/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-28|Back Sacadas (Technique für Leader und Follower) – Einheit 2/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-30T17:00",
+   "ende": "2027-01-30T18:00",
+   "titel": "Tango-Basis I – Einheit 2/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-30|Tango-Basis I – Einheit 2/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-30T18:00",
+   "ende": "2027-01-30T19:00",
+   "titel": "Tango Basis II – Einheit 2/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-30|Tango Basis II – Einheit 2/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-30T19:15",
+   "ende": "2027-01-30T19:45",
+   "titel": "Tango-Technique: Lapiz/Enrosque",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-30|Tango-Technique: Lapiz/Enrosque|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-30T20:00",
+   "ende": "2027-01-30T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-01-30|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-01T19:30",
+   "ende": "2027-02-01T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-02-01|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-02T18:00",
+   "ende": "2027-02-02T19:00",
+   "titel": "Tango Mittelstufe II (Paradas) – Einheit 3/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-02|Tango Mittelstufe II (Paradas) – Einheit 3/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-02T20:15",
+   "ende": "2027-02-02T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-02-02|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-03T20:00",
+   "ende": "2027-02-03T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-02-03|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-04T18:00",
+   "ende": "2027-02-04T19:00",
+   "titel": "Milonga Traspie – Einheit 3/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-04|Milonga Traspie – Einheit 3/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-04T19:00",
+   "ende": "2027-02-04T20:15",
+   "titel": "Patadas – Einheit 3/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-04|Patadas – Einheit 3/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-04T20:15",
+   "ende": "2027-02-04T21:30",
+   "titel": "Back Sacadas (Technique für Leader und Follower) – Einheit 3/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-04|Back Sacadas (Technique für Leader und Follower) – Einheit 3/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-05T20:00",
+   "ende": "2027-02-05T23:00",
+   "titel": "Workshop & MILONGA im Schloss Retzhof",
+   "stadt": "Leibnitz",
+   "art": "Milonga",
+   "kennung": "2027-02-05|Workshop & MILONGA im Schloss Retzhof|Leibnitz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-06T17:00",
+   "ende": "2027-02-06T18:00",
+   "titel": "Tango-Basis I – Einheit 3/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-06|Tango-Basis I – Einheit 3/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-06T18:00",
+   "ende": "2027-02-06T19:00",
+   "titel": "Tango Basis II – Einheit 3/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-06|Tango Basis II – Einheit 3/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-06T19:15",
+   "ende": "2027-02-06T19:45",
+   "titel": "Tango-Technique: Lapiz/Enrosque",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-06|Tango-Technique: Lapiz/Enrosque|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-06T20:00",
+   "ende": "2027-02-07T00:00",
+   "titel": "La Milonguita Ljubljana",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2027-02-06|La Milonguita Ljubljana|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-02-06T20:00",
+   "ende": "2027-02-06T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-02-06|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-08T19:30",
+   "ende": "2027-02-08T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-02-08|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-09T18:00",
+   "ende": "2027-02-09T19:00",
+   "titel": "Tango Mittelstufe II (Paradas) – Einheit 4/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-09|Tango Mittelstufe II (Paradas) – Einheit 4/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-09T19:30",
+   "ende": "2027-02-09T23:00",
+   "titel": "modern tango im Pierre‘s Cafe",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-02-09|modern tango im Pierre‘s Cafe|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-09T20:15",
+   "ende": "2027-02-09T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-02-09|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-10T20:00",
+   "ende": "2027-02-10T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-02-10|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-11T18:00",
+   "ende": "2027-02-11T19:00",
+   "titel": "Milonga Traspie – Einheit 4/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-11|Milonga Traspie – Einheit 4/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-11T19:00",
+   "ende": "2027-02-11T20:15",
+   "titel": "Patadas – Einheit 4/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-11|Patadas – Einheit 4/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-11T20:15",
+   "ende": "2027-02-11T21:30",
+   "titel": "Back Sacadas (Technique für Leader und Follower) – Einheit 4/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-11|Back Sacadas (Technique für Leader und Follower) – Einheit 4/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-12T20:00",
+   "ende": "2027-02-13T00:00",
+   "titel": "Viernes de Milonga",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-02-12|Viernes de Milonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-13",
+   "ende": null,
+   "titel": "Tango-Praktika und Gesellschaftstanz",
+   "stadt": "Ljubljana",
+   "art": "Practica",
+   "kennung": "2027-02-13|Tango-Praktika und Gesellschaftstanz|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-02-13T17:00",
+   "ende": "2027-02-13T18:00",
+   "titel": "Tango-Basis I – Einheit 4/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-13|Tango-Basis I – Einheit 4/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-13T18:00",
+   "ende": "2027-02-13T19:00",
+   "titel": "Tango Basis II – Einheit 4/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-13|Tango Basis II – Einheit 4/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-13T19:15",
+   "ende": "2027-02-13T19:45",
+   "titel": "Tango-Technique: Lapiz/Enrosque",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-13|Tango-Technique: Lapiz/Enrosque|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-13T20:00",
+   "ende": "2027-02-13T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-02-13|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-15T19:30",
+   "ende": "2027-02-15T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-02-15|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-16T20:15",
+   "ende": "2027-02-16T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-02-16|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-17T20:00",
+   "ende": "2027-02-17T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-02-17|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-19T18:30",
+   "ende": "2027-02-19T22:00",
+   "titel": "Alternative Tango im Atelier 12",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-02-19|Alternative Tango im Atelier 12|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-20T19:15",
+   "ende": "2027-02-20T19:45",
+   "titel": "Tango-Technique: Fuß-Technik",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-20|Tango-Technique: Fuß-Technik|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-20T20:00",
+   "ende": "2027-02-21T00:00",
+   "titel": "Milonga Recuerda",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-02-20|Milonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-22T19:00",
+   "ende": "2027-02-22T20:00",
+   "titel": "Tango Basis I – Einheit 1/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-22|Tango Basis I – Einheit 1/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-22T19:30",
+   "ende": "2027-02-22T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-02-22|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-23T20:15",
+   "ende": "2027-02-23T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-02-23|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-24T20:00",
+   "ende": "2027-02-24T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-02-24|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-26T20:00",
+   "ende": "2027-02-27T00:00",
+   "titel": "Milonga OBRA",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-02-26|Milonga OBRA|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-26T20:30",
+   "ende": "2027-02-27T01:00",
+   "titel": "Milonga La Calesita",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2027-02-26|Milonga La Calesita|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-02-27T19:15",
+   "ende": "2027-02-27T19:45",
+   "titel": "Tango-Technique: Fuß-Technik",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-27|Tango-Technique: Fuß-Technik|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-27T20:00",
+   "ende": "2027-02-27T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-02-27|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-01T19:00",
+   "ende": "2027-03-01T20:00",
+   "titel": "Tango Basis I – Einheit 2/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-01|Tango Basis I – Einheit 2/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-01T19:30",
+   "ende": "2027-03-01T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-03-01|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-02T20:15",
+   "ende": "2027-03-02T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-03-02|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-03T20:00",
+   "ende": "2027-03-03T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-03-03|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-06T19:15",
+   "ende": "2027-03-06T19:45",
+   "titel": "Tango-Technique: Fuß-Technik",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-06|Tango-Technique: Fuß-Technik|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-06T20:00",
+   "ende": "2027-03-07T00:00",
+   "titel": "La Milonguita Ljubljana",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2027-03-06|La Milonguita Ljubljana|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-03-06T20:00",
+   "ende": "2027-03-06T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-03-06|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-06T20:00",
+   "ende": null,
+   "titel": "Rojotango Orchestra",
+   "stadt": "Velenje",
+   "art": "Konzert",
+   "kennung": "2027-03-06|Rojotango Orchestra|Velenje",
+   "neu": "2026-12-27T15:07"
+  },
+  {
+   "start": "2027-03-08T19:00",
+   "ende": "2027-03-08T20:00",
+   "titel": "Tango Basis I – Einheit 3/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-08|Tango Basis I – Einheit 3/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-08T19:30",
+   "ende": "2027-03-08T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-03-08|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-09T20:15",
+   "ende": "2027-03-09T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-03-09|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-10T20:00",
+   "ende": "2027-03-10T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-03-10|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-12T20:00",
+   "ende": "2027-03-13T00:00",
+   "titel": "Viernes de Milonga",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-03-12|Viernes de Milonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-13",
+   "ende": null,
+   "titel": "Tango-Praktika und Gesellschaftstanz",
+   "stadt": "Ljubljana",
+   "art": "Practica",
+   "kennung": "2027-03-13|Tango-Praktika und Gesellschaftstanz|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-03-13T20:00",
+   "ende": "2027-03-14T00:00",
+   "titel": "Milonga Recuerda",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-03-13|Milonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-15T19:00",
+   "ende": "2027-03-15T20:00",
+   "titel": "Tango Basis I – Einheit 4/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-15|Tango Basis I – Einheit 4/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-15T19:30",
+   "ende": "2027-03-15T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-03-15|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-16T20:15",
+   "ende": "2027-03-16T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-03-16|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-17T20:00",
+   "ende": "2027-03-17T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-03-17|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-19T17:00",
+   "ende": "2027-03-19T22:00",
+   "titel": "Workshop-Wochenende mit Hector & Silvina - Tag 1",
+   "stadt": "Graz",
+   "art": "Workshop",
+   "kennung": "2027-03-19|Workshop-Wochenende mit Hector & Silvina - Tag 1|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-20T11:00",
+   "ende": "2027-03-20T23:00",
+   "titel": "Workshop-Wochenende mit Hector & Silvina - Tag 2",
+   "stadt": "Graz",
+   "art": "Workshop",
+   "kennung": "2027-03-20|Workshop-Wochenende mit Hector & Silvina - Tag 2|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-20T20:00",
+   "ende": "2027-03-20T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-03-20|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-21T11:00",
+   "ende": "2027-03-21T20:00",
+   "titel": "Workshop-Wochenende mit Hector & Silvina - Tag 3",
+   "stadt": "Graz",
+   "art": "Workshop",
+   "kennung": "2027-03-21|Workshop-Wochenende mit Hector & Silvina - Tag 3|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-22T19:30",
+   "ende": "2027-03-22T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-03-22|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-23T20:15",
+   "ende": "2027-03-23T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-03-23|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-24T20:00",
+   "ende": "2027-03-24T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-03-24|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-26T20:00",
+   "ende": "2027-03-27T00:00",
+   "titel": "Milonga OBRA",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-03-26|Milonga OBRA|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-26T20:30",
+   "ende": "2027-03-27T01:00",
+   "titel": "Milonga La Calesita",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2027-03-26|Milonga La Calesita|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-03-29T19:30",
+   "ende": "2027-03-29T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-03-29|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-30T20:15",
+   "ende": "2027-03-30T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-03-30|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-31T20:00",
+   "ende": "2027-03-31T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-03-31|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-01",
+   "ende": "2027-04-04",
+   "titel": "20th Ljubljana International Tango Festival 2027",
+   "stadt": "Ljubljana",
+   "art": "Festival",
+   "kennung": "2027-04-01|20th Ljubljana International Tango Festival 2027|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-04-02T18:30",
+   "ende": "2027-04-02T23:30",
+   "titel": "Workshop & MILONGA im Schloss Retzhof",
+   "stadt": "Leibnitz",
+   "art": "Milonga",
+   "kennung": "2027-04-02|Workshop & MILONGA im Schloss Retzhof|Leibnitz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-03T20:00",
+   "ende": "2027-04-03T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-04-03|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-05T19:30",
+   "ende": "2027-04-05T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-04-05|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-06T19:30",
+   "ende": "2027-04-06T23:00",
+   "titel": "modern tango im Pierre‘s Cafe",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-04-06|modern tango im Pierre‘s Cafe|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-06T20:15",
+   "ende": "2027-04-06T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-04-06|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-07T20:00",
+   "ende": "2027-04-07T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-04-07|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-09T20:00",
+   "ende": "2027-04-10T00:00",
+   "titel": "Viernes de Milonga",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-04-09|Viernes de Milonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-10T20:00",
+   "ende": "2027-04-10T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-04-10|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-12T19:30",
+   "ende": "2027-04-12T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-04-12|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-13T20:15",
+   "ende": "2027-04-13T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-04-13|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-14T20:00",
+   "ende": "2027-04-14T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-04-14|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-16",
+   "ende": "2027-04-18",
+   "titel": "Dobrna Tango Vikend",
+   "stadt": "Dobrna",
+   "art": "Festival",
+   "kennung": "2027-04-16|Dobrna Tango Vikend|Dobrna",
+   "neu": null
+  },
+  {
+   "start": "2027-04-16T18:30",
+   "ende": "2027-04-16T22:00",
+   "titel": "Alternative Tango im Atelier 12",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-04-16|Alternative Tango im Atelier 12|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-17T20:00",
+   "ende": "2027-04-18T00:00",
+   "titel": "Milonga Recuerda",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-04-17|Milonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-19T19:30",
+   "ende": "2027-04-19T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-04-19|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-20T20:15",
+   "ende": "2027-04-20T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-04-20|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-21T20:00",
+   "ende": "2027-04-21T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-04-21|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-23T20:00",
+   "ende": "2027-04-24T00:00",
+   "titel": "Milonga OBRA",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-04-23|Milonga OBRA|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-24",
+   "ende": null,
+   "titel": "Tango-Praktika und Gesellschaftstanz",
+   "stadt": "Ljubljana",
+   "art": "Practica",
+   "kennung": "2027-04-24|Tango-Praktika und Gesellschaftstanz|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-04-24T20:00",
+   "ende": "2027-04-24T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-04-24|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-26T19:30",
+   "ende": "2027-04-26T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-04-26|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-27T20:15",
+   "ende": "2027-04-27T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-04-27|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-28T20:00",
+   "ende": "2027-04-28T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-04-28|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-30",
+   "ende": "2027-05-02",
+   "titel": "Abrazos de Corazón – Encuentro Milonguero",
+   "stadt": "Velden am Wörthersee",
+   "art": "Festival",
+   "kennung": "2027-04-30|Abrazos de Corazón – Encuentro Milonguero|Velden am Wörthersee",
+   "neu": "2026-12-27T15:07"
+  },
+  {
+   "start": "2027-04-30T20:30",
+   "ende": "2027-05-01T01:00",
+   "titel": "Milonga La Calesita",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2027-04-30|Milonga La Calesita|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-05-01T20:00",
+   "ende": "2027-05-02T00:00",
+   "titel": "La Milonguita Ljubljana",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2027-05-01|La Milonguita Ljubljana|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-05-01T20:00",
+   "ende": "2027-05-01T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-05-01|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-03T19:30",
+   "ende": "2027-05-03T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-05-03|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-04T19:30",
+   "ende": "2027-05-04T23:00",
+   "titel": "modern tango im Pierre‘s Cafe",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-05-04|modern tango im Pierre‘s Cafe|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-04T20:15",
+   "ende": "2027-05-04T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-05-04|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-05T20:00",
+   "ende": "2027-05-05T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-05-05|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-08T20:00",
+   "ende": "2027-05-09T00:00",
+   "titel": "Milonga Recuerda mit Live-Musik ('ASATO PAIS')",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-05-08|Milonga Recuerda mit Live-Musik ('ASATO PAIS')|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-10T19:30",
+   "ende": "2027-05-10T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-05-10|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-11T20:15",
+   "ende": "2027-05-11T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-05-11|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-12T20:00",
+   "ende": "2027-05-12T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-05-12|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-14T20:00",
+   "ende": "2027-05-15T00:00",
+   "titel": "Viernes de Milonga",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-05-14|Viernes de Milonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-15T20:00",
+   "ende": "2027-05-15T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-05-15|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-17T19:30",
+   "ende": "2027-05-17T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-05-17|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-18T20:15",
+   "ende": "2027-05-18T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-05-18|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-19T20:00",
+   "ende": "2027-05-19T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-05-19|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-21T20:00",
+   "ende": "2027-05-22T00:00",
+   "titel": "Milonga con Dúo Ranas und DJ Tanja",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-05-21|Milonga con Dúo Ranas und DJ Tanja|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-22",
+   "ende": null,
+   "titel": "Tango-Praktika und Gesellschaftstanz",
+   "stadt": "Ljubljana",
+   "art": "Practica",
+   "kennung": "2027-05-22|Tango-Praktika und Gesellschaftstanz|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-05-22T20:00",
+   "ende": "2027-05-22T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-05-22|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-24T19:30",
+   "ende": "2027-05-24T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-05-24|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-25T20:15",
+   "ende": "2027-05-25T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-05-25|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-26T20:00",
+   "ende": "2027-05-26T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-05-26|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-28T20:00",
+   "ende": "2027-05-29T00:00",
+   "titel": "Milonga OBRA",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-05-28|Milonga OBRA|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-28T21:00",
+   "ende": "2027-05-29T01:30",
+   "titel": "Milonga La Calesita",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2027-05-28|Milonga La Calesita|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-05-31T19:30",
+   "ende": "2027-05-31T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-05-31|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-01T19:30",
+   "ende": "2027-06-01T23:00",
+   "titel": "modern tango im Pierre‘s Cafe",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-06-01|modern tango im Pierre‘s Cafe|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-01T20:15",
+   "ende": "2027-06-01T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-06-01|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-02T20:00",
+   "ende": "2027-06-02T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-06-02|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-04T20:00",
+   "ende": "2027-06-04T23:00",
+   "titel": "Workshop & MILONGA im Schloss Retzhof",
+   "stadt": "Leibnitz",
+   "art": "Milonga",
+   "kennung": "2027-06-04|Workshop & MILONGA im Schloss Retzhof|Leibnitz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-05T20:00",
+   "ende": "2027-06-06T00:00",
+   "titel": "La Milonguita Ljubljana",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2027-06-05|La Milonguita Ljubljana|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-06-05T20:00",
+   "ende": "2027-06-05T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-06-05|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-07T19:30",
+   "ende": "2027-06-07T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-06-07|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-08T20:15",
+   "ende": "2027-06-08T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-06-08|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-09T20:00",
+   "ende": "2027-06-09T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-06-09|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-11T20:00",
+   "ende": "2027-06-12T00:00",
+   "titel": "Viernes de Milonga",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-06-11|Viernes de Milonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-12T20:00",
+   "ende": "2027-06-12T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-06-12|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-14T19:30",
+   "ende": "2027-06-14T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-06-14|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-15T20:15",
+   "ende": "2027-06-15T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-06-15|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-16T20:00",
+   "ende": "2027-06-16T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-06-16|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-18T18:30",
+   "ende": "2027-06-18T22:00",
+   "titel": "Alternative Tango im Atelier 12",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-06-18|Alternative Tango im Atelier 12|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-19T20:00",
+   "ende": "2027-06-19T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-06-19|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-21T19:30",
+   "ende": "2027-06-21T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-06-21|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-22T20:15",
+   "ende": "2027-06-22T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-06-22|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-23T20:00",
+   "ende": "2027-06-23T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-06-23|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-25T20:00",
+   "ende": "2027-06-26T00:00",
+   "titel": "Milonga OBRA",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-06-25|Milonga OBRA|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-25T20:30",
+   "ende": "2027-06-26T01:00",
+   "titel": "Milonga La Calesita",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2027-06-25|Milonga La Calesita|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-06-26T20:00",
+   "ende": "2027-06-27T00:00",
+   "titel": "Milonga Recuerda mit Live-Musik ('Los Suplentes')",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-06-26|Milonga Recuerda mit Live-Musik ('Los Suplentes')|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-28T19:30",
+   "ende": "2027-06-28T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-06-28|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-29T20:15",
+   "ende": "2027-06-29T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-06-29|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-30T20:00",
+   "ende": "2027-06-30T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-06-30|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-03T20:00",
+   "ende": "2027-07-03T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-07-03|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-05T19:30",
+   "ende": "2027-07-05T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-07-05|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-06T20:15",
+   "ende": "2027-07-06T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-07-06|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-07T20:00",
+   "ende": "2027-07-07T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-07-07|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-09T20:00",
+   "ende": "2027-07-10T00:00",
+   "titel": "Viernes de Milonga",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-07-09|Viernes de Milonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-10T10:00",
+   "ende": "2027-07-10T13:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-07-10|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-12T19:30",
+   "ende": "2027-07-12T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-07-12|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-13T20:15",
+   "ende": "2027-07-13T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-07-13|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-14T20:00",
+   "ende": "2027-07-14T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-07-14|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-17T20:00",
+   "ende": "2027-07-18T00:00",
+   "titel": "Milonga Recuerda",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-07-17|Milonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-19T19:30",
+   "ende": "2027-07-19T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-07-19|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-20T20:15",
+   "ende": "2027-07-20T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-07-20|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-21T20:00",
+   "ende": "2027-07-21T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-07-21|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-23T20:00",
+   "ende": "2027-07-24T00:00",
+   "titel": "Milonga OBRA",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-07-23|Milonga OBRA|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-24T20:00",
+   "ende": "2027-07-24T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-07-24|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-26T19:30",
+   "ende": "2027-07-26T21:45",
+   "titel": "Tango Practilonga",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-07-26|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-27T20:15",
+   "ende": "2027-07-27T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-07-27|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-28T20:00",
+   "ende": "2027-07-28T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-07-28|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-31T20:00",
+   "ende": "2027-07-31T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-07-31|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-08-03T20:15",
+   "ende": "2027-08-03T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-08-03|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-08-04T20:00",
+   "ende": "2027-08-04T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-08-04|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-08-07T20:00",
+   "ende": "2027-08-07T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-08-07|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-08-10T20:15",
+   "ende": "2027-08-10T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-08-10|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-08-11T20:00",
+   "ende": "2027-08-11T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-08-11|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-08-13T20:00",
+   "ende": "2027-08-14T00:00",
+   "titel": "Viernes de Milonga",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-08-13|Viernes de Milonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-08-14T20:00",
+   "ende": "2027-08-14T23:00",
+   "titel": "Practilonga Recuerda",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-08-14|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-08-17T20:15",
+   "ende": "2027-08-17T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-08-17|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-08-18T20:00",
+   "ende": "2027-08-18T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-08-18|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-08-19",
+   "ende": "2027-08-22",
+   "titel": "Festivalito Rural",
+   "stadt": "Veržej",
+   "art": "Festival",
+   "kennung": "2027-08-19|Festivalito Rural|Veržej",
+   "neu": null
+  },
+  {
+   "start": "2027-08-20T20:00",
+   "ende": "2027-08-20T23:00",
+   "titel": "Workshop & MILONGA im Schloss Retzhof",
+   "stadt": "Leibnitz",
+   "art": "Milonga",
+   "kennung": "2027-08-20|Workshop & MILONGA im Schloss Retzhof|Leibnitz",
+   "neu": null
+  },
+  {
+   "start": "2027-08-24T20:15",
+   "ende": "2027-08-24T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-08-24|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-08-25T20:00",
+   "ende": "2027-08-25T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-08-25|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-08-27T20:00",
+   "ende": "2027-08-28T00:00",
+   "titel": "Milonga OBRA",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-08-27|Milonga OBRA|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-08-31T20:15",
+   "ende": "2027-08-31T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-08-31|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-09-01T20:00",
+   "ende": "2027-09-01T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-09-01|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-09-04T20:00",
+   "ende": "2027-09-05T00:00",
+   "titel": "La Milonguita Ljubljana",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2027-09-04|La Milonguita Ljubljana|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-09-07T20:15",
+   "ende": "2027-09-07T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-09-07|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-09-08T20:00",
+   "ende": "2027-09-08T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-09-08|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-09-10T20:00",
+   "ende": "2027-09-11T00:00",
+   "titel": "Viernes de Milonga",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-09-10|Viernes de Milonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-09-14T20:15",
+   "ende": "2027-09-14T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-09-14|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-09-15T20:00",
+   "ende": "2027-09-15T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-09-15|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-09-21T20:15",
+   "ende": "2027-09-21T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-09-21|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-09-22T20:00",
+   "ende": "2027-09-22T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-09-22|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-09-24T20:00",
+   "ende": "2027-09-25T00:00",
+   "titel": "Milonga OBRA",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-09-24|Milonga OBRA|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-09-28T20:15",
+   "ende": "2027-09-28T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-09-28|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-09-29T20:00",
+   "ende": "2027-09-29T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-09-29|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-10-02T20:00",
+   "ende": "2027-10-03T00:00",
+   "titel": "La Milonguita Ljubljana",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2027-10-02|La Milonguita Ljubljana|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-10-05T20:15",
+   "ende": "2027-10-05T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-10-05|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-10-06T20:00",
+   "ende": "2027-10-06T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-10-06|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-10-08T20:00",
+   "ende": "2027-10-09T00:00",
+   "titel": "Viernes de Milonga",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-10-08|Viernes de Milonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-10-12T20:15",
+   "ende": "2027-10-12T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-10-12|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-10-13T20:00",
+   "ende": "2027-10-13T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-10-13|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-10-15T20:00",
+   "ende": "2027-10-15T23:00",
+   "titel": "Workshop & MILONGA im Schloss Retzhof",
+   "stadt": "Leibnitz",
+   "art": "Milonga",
+   "kennung": "2027-10-15|Workshop & MILONGA im Schloss Retzhof|Leibnitz",
+   "neu": null
+  },
+  {
+   "start": "2027-10-19T20:15",
+   "ende": "2027-10-19T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-10-19|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-10-20T20:00",
+   "ende": "2027-10-20T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-10-20|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-10-22T20:00",
+   "ende": "2027-10-23T00:00",
+   "titel": "Milonga OBRA",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-10-22|Milonga OBRA|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-10-26T20:15",
+   "ende": "2027-10-26T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-10-26|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-10-27T20:00",
+   "ende": "2027-10-27T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-10-27|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-10-30T20:00",
+   "ende": "2027-10-31T00:00",
+   "titel": "La Milonguita Ljubljana",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2027-10-30|La Milonguita Ljubljana|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-11-02T20:15",
+   "ende": "2027-11-02T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-11-02|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-11-03T20:00",
+   "ende": "2027-11-03T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-11-03|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-11-09T20:15",
+   "ende": "2027-11-09T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-11-09|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-11-10T20:00",
+   "ende": "2027-11-10T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-11-10|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-11-12T20:00",
+   "ende": "2027-11-13T00:00",
+   "titel": "Viernes de Milonga",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-11-12|Viernes de Milonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-11-16T20:15",
+   "ende": "2027-11-16T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-11-16|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-11-17T20:00",
+   "ende": "2027-11-17T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-11-17|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-11-23T20:15",
+   "ende": "2027-11-23T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-11-23|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-11-24T20:00",
+   "ende": "2027-11-24T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-11-24|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-11-26T20:00",
+   "ende": "2027-11-27T00:00",
+   "titel": "Milonga OBRA",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-11-26|Milonga OBRA|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-11-30T20:15",
+   "ende": "2027-11-30T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-11-30|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-12-01T20:00",
+   "ende": "2027-12-01T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-12-01|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-12-03T20:00",
+   "ende": "2027-12-03T23:00",
+   "titel": "Workshop & MILONGA im Schloss Retzhof",
+   "stadt": "Leibnitz",
+   "art": "Milonga",
+   "kennung": "2027-12-03|Workshop & MILONGA im Schloss Retzhof|Leibnitz",
+   "neu": null
+  },
+  {
+   "start": "2027-12-04T20:00",
+   "ende": "2027-12-05T00:00",
+   "titel": "La Milonguita Ljubljana",
+   "stadt": "Ljubljana",
+   "art": "Milonga",
+   "kennung": "2027-12-04|La Milonguita Ljubljana|Ljubljana",
+   "neu": null
+  },
+  {
+   "start": "2027-12-07T20:15",
+   "ende": "2027-12-07T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-12-07|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-12-08T20:00",
+   "ende": "2027-12-08T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-12-08|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-12-10T20:00",
+   "ende": "2027-12-11T00:00",
+   "titel": "Viernes de Milonga",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-12-10|Viernes de Milonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-12-14T20:15",
+   "ende": "2027-12-14T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-12-14|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-12-15T20:00",
+   "ende": "2027-12-15T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-12-15|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-12-21T20:15",
+   "ende": "2027-12-21T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-12-21|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-12-22T20:00",
+   "ende": "2027-12-22T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-12-22|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-12-24T20:00",
+   "ende": "2027-12-25T00:00",
+   "titel": "Milonga OBRA",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2027-12-24|Milonga OBRA|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-12-28T20:15",
+   "ende": "2027-12-28T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-12-28|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-12-29T20:00",
+   "ende": "2027-12-29T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2027-12-29|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2028-01-04T20:15",
+   "ende": "2028-01-04T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2028-01-04|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2028-01-05T20:00",
+   "ende": "2028-01-05T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2028-01-05|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2028-01-11T20:15",
+   "ende": "2028-01-11T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2028-01-11|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2028-01-12T20:00",
+   "ende": "2028-01-12T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2028-01-12|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2028-01-18T20:15",
+   "ende": "2028-01-18T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2028-01-18|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2028-01-19T20:00",
+   "ende": "2028-01-19T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2028-01-19|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2028-01-25T20:15",
+   "ende": "2028-01-25T22:15",
+   "titel": "Práctica 'Viva el Tango'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2028-01-25|Práctica 'Viva el Tango'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2028-01-26T20:00",
+   "ende": "2028-01-26T22:00",
+   "titel": "Práctica 'Bailemos'",
+   "stadt": "Graz",
+   "art": "Practica",
+   "kennung": "2028-01-26|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2028-01-28T20:00",
+   "ende": "2028-01-29T00:00",
+   "titel": "Milonga OBRA",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2028-01-28|Milonga OBRA|Graz",
+   "neu": null
+  },
+  {
+   "start": "2026-10-29T20:00",
+   "ende": "2026-10-30T00:00",
+   "titel": "Milonga Recuerda",
+   "stadt": "Graz",
+   "art": "Milonga",
+   "kennung": "2026-10-29|Milonga Recuerda|Graz",
+   "neu": null
+  }
+ ],
+ "gesehen_bis": "2028-01-31",
  "quellen": {
   "donchev": {
    "termine": [
@@ -1173,7 +4533,7 @@
      "url": "https://donchev.at/events"
     }
    ],
-   "stand": "2026-12-27T15:12",
+   "stand": "2026-12-27T15:21",
    "fehler": null
   },
   "tangofestival": {
@@ -1194,7 +4554,7 @@
      "url": "https://tangofestival.si/EN"
     }
    ],
-   "stand": "2026-12-27T15:12",
+   "stand": "2026-12-27T15:21",
    "fehler": null
   },
   "festivalito": {
@@ -1215,7 +4575,7 @@
      "url": "https://www.milonguero.si/index.php?page=en"
     }
    ],
-   "stand": "2026-12-27T15:12",
+   "stand": "2026-12-27T15:21",
    "fehler": null
   },
   "milonguita": {
@@ -2961,7 +6321,7 @@
      "url": "https://tangodjalenka.eu/la-milonguita/"
     }
    ],
-   "stand": "2026-12-27T15:12",
+   "stand": "2026-12-27T15:21",
    "fehler": null
   },
   "calesita": {
@@ -3074,7 +6434,7 @@
      "url": "https://www.calesitatango.si/event/milonga-la-calesita-sobota-22-7-2023/"
     }
    ],
-   "stand": "2026-12-27T15:12",
+   "stand": "2026-12-27T15:21",
    "fehler": null
   },
   "tangosi": {
@@ -3325,7 +6685,7 @@
      "url": "https://tango.si/zacetni-tecaj/"
     }
    ],
-   "stand": "2026-12-27T15:12",
+   "stand": "2026-12-27T15:21",
    "fehler": null
   },
   "vijavaja": {
@@ -3839,7 +7199,7 @@
      "url": "https://www.vija-vaja.org/"
     }
    ],
-   "stand": "2026-12-27T15:12",
+   "stand": "2026-12-27T15:21",
    "fehler": null
   },
   "matango": {
@@ -3860,7 +7220,7 @@
      "url": "https://www.matango.si/"
     }
    ],
-   "stand": "2026-12-27T15:12",
+   "stand": "2026-12-27T15:21",
    "fehler": null
   },
   "pingi": {
@@ -4104,12 +7464,12 @@
      "url": "https://pingi.si/tango-argentino/"
     }
    ],
-   "stand": "2026-12-27T15:12",
+   "stand": "2026-12-27T15:21",
    "fehler": null
   },
   "gutegeschichte": {
    "termine": [],
-   "stand": "2026-12-27T15:12",
+   "stand": "2026-12-27T15:21",
    "fehler": null
   },
   "tangosur": {
@@ -4564,7 +7924,7 @@
      "url": "https://tango-sur.wixsite.com/tango-sur/events"
     }
    ],
-   "stand": "2026-12-27T15:12",
+   "stand": "2026-12-27T15:21",
    "fehler": null
   },
   "tangograz": {
@@ -8684,12 +12044,12 @@
      "url": "https://tango-graz.at/veranstaltungskalender/"
     }
    ],
-   "stand": "2026-12-27T15:12",
+   "stand": "2026-12-27T15:21",
    "fehler": null
   },
   "tangokalender": {
    "termine": [],
-   "stand": "2026-12-27T15:12",
+   "stand": "2026-12-27T15:21",
    "fehler": null
   }
  },
@@ -8698,29 +12058,25 @@
    "name": "Tango Objem Celje",
    "url": "https://www.tangoembracecelje.si/",
    "summe": "bd39fc0cc0a64018ca143c142f75d0739188f8f23e637fd4049e5ec1a4d8f86a",
-   "fehler": null,
-   "geaendert": "2026-12-27"
+   "fehler": null
   },
   "https://www.milonguero.si/index.php?page=sl-celje": {
    "name": "Milonguero?Sí!, Celje",
    "url": "https://www.milonguero.si/index.php?page=sl-celje",
    "summe": "e442aa5d7fccdf6553a908db49d3166aa2bdda04ac37a77c0ca26b69637d0ffb",
-   "fehler": null,
-   "geaendert": "2026-12-27"
+   "fehler": null
   },
   "https://www.matango.si/": {
    "name": "MaTango, Aktuelles (Maribor)",
    "url": "https://www.matango.si/",
    "summe": "d9eac8e9bbe696f7d50456f98c32756ce02eca60eb6756a522b848c23e1ef591",
-   "fehler": null,
-   "geaendert": "2026-12-27"
+   "fehler": null
   },
   "https://tango.si/dogodki/": {
    "name": "Tango.si, Workshops (Ljubljana)",
    "url": "https://tango.si/dogodki/",
    "summe": "326c9c225ecad28f728f0dc11cb1a58b5004f403d133a49d58bd7b09b0b8736d",
-   "fehler": null,
-   "geaendert": "2026-12-27"
+   "fehler": null
   },
   "https://tango-graz.at/rund-um-den-tango/": {
    "name": "Tango Graz, Infos",

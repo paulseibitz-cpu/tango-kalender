@@ -82,13 +82,20 @@ a.knopf { text-decoration: none; display: inline-flex; align-items: center; }
 .listentag { padding: 12px 16px; border-top: 1px solid var(--linie); display: grid; grid-template-columns: 9rem 1fr; gap: 4px 16px; }
 .listentag:first-child { border-top: 0; }
 .listentag > h3 { margin: 6px 0; }
-.zeile { display: grid; grid-template-columns: 6.6rem 1fr auto; gap: 2px 12px; width: 100%; text-align: left;
+.zeile { display: grid; grid-template-columns: var(--spalte, 6.6rem) 1fr auto; gap: 2px 12px; width: 100%; text-align: left;
   border: 0; background: none; padding: 6px 8px; border-radius: 6px; }
 .zeile:hover { background: var(--grund); }
 .zeile .uhr { font-variant-numeric: tabular-nums; color: var(--leise); }
 .zeile .wo { color: var(--leise); font-size: .9rem; }
 .marke { font-size: .82rem; color: var(--farbe); white-space: nowrap; }
 .unsicher { font-size: .82rem; color: var(--warn-tinte); background: var(--warn-grund); border-radius: 4px; padding: 1px 7px; }
+.neumarke { font-size: .82rem; color: var(--auf-akzent); background: var(--akzent); border-radius: 4px; padding: 1px 7px; }
+.ev .neumarke { font-size: .7rem; padding: 0 4px; margin-right: 4px; }
+#neu { --spalte: 12.5rem; background: var(--flaeche); border: 1px solid var(--akzent); border-radius: 8px; padding: 12px 8px; margin-bottom: 14px; }
+#neu h2, #neu > p { padding: 0 8px; }
+#neu .knopf { margin: 6px 8px 0; }
+#neu.leise { border-color: var(--linie); padding: 8px; }
+#neu.leise p { margin: 0; }
 .leer { padding: 28px 16px; color: var(--leise); }
 
 details { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 8px; margin: 14px 0; padding: 0 16px; }
@@ -159,6 +166,7 @@ footer { padding: 6px 0 40px; }
     <label class="schalter"><input type="checkbox" id="unbestaetigt" checked> Unbestätigte Termine zeigen</label>
   </div>
   <div class="arten" id="arten" role="group" aria-label="Arten von Veranstaltungen"></div>
+  <section id="neu" aria-label="Neu hinzugekommene Termine"></section>
   <div id="kalender"></div>
   <p class="leise" id="legende">Nur umrandete Einträge sind unbestätigt: Sie sind aus Wochenplänen hochgerechnet oder stehen nur in Sammelkalendern.</p>
 
@@ -240,15 +248,40 @@ function nachTagen() {
 function eintragKlein(t) {
   const vorne = uhr(t.start);
   return el("button", {class: `ev ${t.status}`, farbe: t.art, title: `${t.titel}, ${t.stadt}`, onclick: () => zeigeTermin(t)},
-    vorne ? el("b", {}, vorne + " ") : null, el("span", {class: "name"}, t.titel));
+    istNeu(t) ? el("span", {class: "neumarke"}, "neu") : null, vorne ? el("b", {}, vorne + " ") : null, el("span", {class: "name"}, t.titel));
 }
 
-function zeile(t) {
-  const zeit = uhr(t.start) ? uhr(t.start) + (uhr(t.ende) ? "–" + uhr(t.ende) : "") : t.ende ? "mehrtägig" : "ohne Uhrzeit";
+const istNeu = t => Boolean(t.neu) && Date.now() - new Date(t.neu) < DATEN.neu_tage * 864e5;
+
+/* Eigener Bereich für neue Termine. Mehrere Tage derselben Veranstaltung stehen in einer Zeile. */
+let alleNeuen = false;
+function zeichneNeue() {
+  const gruppen = new Map();
+  for (const t of gefiltert().filter(t => istNeu(t) && t.status !== "abgesagt" && (t.ende || t.start).slice(0, 10) >= HEUTE)) {
+    const k = [t.titel.replace(/ – Einheit \d+\/\d+$/, ""), t.stadt].join("|");
+    gruppen.has(k) ? gruppen.get(k).push(t) : gruppen.set(k, [t]);
+  }
+  const ziel = $("neu"), alle = [...gruppen.values()], platz = alleNeuen ? alle.length : 5;
+  ziel.className = alle.length ? "" : "leise";
+  if (!alle.length) return ziel.replaceChildren(el("p", {}, `In den letzten ${DATEN.neu_tage} Tagen sind für diese Auswahl keine Termine dazugekommen.`));
+  ziel.replaceChildren(el("h2", {}, "Neu hinzugekommen"),
+    el("p", {class: "leise"}, `In den letzten ${DATEN.neu_tage} Tagen in den Kalender gekommen`),
+    ...alle.slice(0, platz).map(neueZeile),
+    ...(alle.length > platz ? [el("button", {class: "knopf", onclick: () => { alleNeuen = true; zeichneNeue(); }}, `Alle ${alle.length} zeigen`)] : []));
+}
+function neueZeile([t, ...weitere]) {
+  const d = alsDatum(t.start), z = uhr(t.start), mehr = weitere.length;
+  return zeile(t, `${TAGE[d.getDay()].slice(0, 2)}, ${d.getDate()}. ${MONATE[d.getMonth()]} ${d.getFullYear()}${z ? ", " + z : ""}`,
+    mehr ? `, dazu ${mehr} ${mehr === 1 ? "weiterer Termin" : "weitere Termine"}` : "");
+}
+
+function zeile(t, wann, zusatz = "") {
+  const zeit = typeof wann === "string" ? wann : uhr(t.start) ? uhr(t.start) + (uhr(t.ende) ? "–" + uhr(t.ende) : "") : t.ende ? "mehrtägig" : "ohne Uhrzeit";
   const wo = [t.ort, t.stadt].filter((x, i, a) => x && a.indexOf(x) === i).join(", ");
   return el("button", {class: `zeile ${t.status}`, farbe: t.art, onclick: () => zeigeTermin(t)},
     el("span", {class: "uhr"}, zeit),
-    el("span", {}, el("span", {class: "name"}, t.titel), " ", zustand(t), el("br"), el("span", {class: "wo"}, wo)),
+    el("span", {}, el("span", {class: "name"}, t.titel), " ", typeof wann !== "string" && istNeu(t) ? el("span", {class: "neumarke"}, "neu") : null, " ", zustand(t),
+      el("br"), el("span", {class: "wo"}, wo + zusatz)),
     el("span", {class: "marke"}, t.art));
 }
 const zustand = t => t.status === "abgesagt" ? el("span", {class: "unsicher"}, "abgesagt")
@@ -281,7 +314,7 @@ function zeichneListe(ziel) {
   for (const [k, liste] of tage) {
     const d = alsDatum(k);
     kasten.append(el("section", {class: "listentag"},
-      el("h3", {}, `${TAGE[d.getDay()].slice(0, 2)}, ${d.getDate()}. ${MONATE[d.getMonth()]}`), el("div", {}, ...liste.map(zeile))));
+      el("h3", {}, `${TAGE[d.getDay()].slice(0, 2)}, ${d.getDate()}. ${MONATE[d.getMonth()]}`), el("div", {}, ...liste.map(t => zeile(t)))));
   }
   if (!tage.length) kasten.append(el("p", {class: "leer"}, "Keine Termine für diese Auswahl. Ein anderer Monat oder weniger Filter helfen vielleicht weiter."));
   ziel.append(kasten);
@@ -292,6 +325,7 @@ function zeichne() {
   $("ansicht-monat").setAttribute("aria-pressed", ansicht === "monat");
   $("ansicht-liste").setAttribute("aria-pressed", ansicht === "liste");
   $("legende").hidden = ansicht !== "monat" || window.innerWidth < 760;
+  zeichneNeue();
   const ziel = $("kalender"); ziel.replaceChildren();
   (ansicht === "monat" ? zeichneMonat : zeichneListe)(ziel);
 }
@@ -302,7 +336,7 @@ function oeffne(titel, ...inhalt) {
   if (!$("fenster").open) $("fenster").showModal();
   $("fenster").scrollTop = 0;
 }
-const zeigeTag = (k, liste) => oeffne(langesDatum(k), ...(liste.length ? liste.map(zeile) : [el("p", {class: "leise"}, "Keine Termine für diese Auswahl.")]));
+const zeigeTag = (k, liste) => oeffne(langesDatum(k), ...(liste.length ? liste.map(t => zeile(t)) : [el("p", {class: "leise"}, "Keine Termine für diese Auswahl.")]));
 
 function zeigeTermin(t) {
   const dl = el("dl"), feld = (name, ...wert) => { if (wert.some(Boolean)) dl.append(el("dt", {}, name), el("dd", {}, ...wert)); };
@@ -327,6 +361,7 @@ function zeichneRahmen() {
   const meldungen = $("meldungen"), melde = (...x) => meldungen.append(el("p", {class: "hinweis"}, ...x));
   const alter = Math.round((alsDatum(HEUTE) - alsDatum(e)) / 864e5);
   if (alter > 0) $("stand").textContent += alter === 1 ? " (gestern)" : ` (vor ${alter} Tagen)`;
+  if (DATEN.zeiten) $("stand").textContent += `. Automatisch täglich um ${DATEN.zeiten} Uhr.`;
   for (const q of DATEN.quellen.filter(q => q.fehler))
     melde("Derzeit nicht lesbar: ", link(q.url, q.name), q.stand ? `. Gezeigt werden die Daten vom ${langesDatum(q.stand)}.` : ". Es gibt noch keine älteren Daten.");
   for (const b of DATEN.beobachtet.filter(b => b.geaendert && (Date.now() - alsDatum(b.geaendert)) / 864e5 < 8))
