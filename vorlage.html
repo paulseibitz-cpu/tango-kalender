@@ -198,7 +198,9 @@ footer { padding: 6px 0 40px; }
       <ul class="fb" id="beobachtet"></ul>
     </div>
   </details>
-  <footer class="leise"><p id="weitere"></p>Alle Angaben stammen aus den verlinkten Quellen und sind ohne Gewähr. Bitte vor einer längeren Anfahrt beim Veranstalter nachsehen.<p id="betreiber"></p></footer>
+  <footer class="leise"><p id="weitere"></p><p><strong>Haftung:</strong> Die Termine stammen aus den verlinkten Quellen, werden großteils automatisch übernommen und sind ohne Gewähr. Für Richtigkeit, Vollständigkeit und Aktualität sowie für Änderungen und Absagen übernehme ich keine Haftung. Verantwortlich für die Veranstaltungen sind die Veranstalter, für verlinkte Seiten deren Betreiber. Bitte vor der Anfahrt beim Veranstalter nachsehen.</p>
+    <p id="datenschutz" hidden><strong>Datenschutz:</strong> Diese Seite verwendet keine Cookies und keine Besucherstatistik. Sie liegt bei GitHub Pages, GitHub verarbeitet dabei die IP-Adressen der Besucher. <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a></p>
+    <p id="betreiber" hidden><strong>Medieninhaber:</strong> </p></footer>
 </main>
 <dialog id="fenster" aria-labelledby="fenster-titel"><div class="inhalt" id="fenster-inhalt"></div></dialog>
 
@@ -435,7 +437,8 @@ function zeichneRahmen() {
 if (DATEN.oeffentlich) {
   $("eintragen").remove();
   $("weitere").append("Weitere Termine: ", ...DATEN.oeffentlich.flatMap((q, i) => [i ? ", " : "", link(q.url, q.name)]));
-  if (DATEN.betreiber) $("betreiber").append("Betreiber: " + DATEN.betreiber);
+  if (DATEN.betreiber) { $("betreiber").append(DATEN.betreiber); $("betreiber").hidden = false; }
+  $("datenschutz").hidden = !DATEN.oeffentlich;
 }
 /* Bleibt die Seite am Handy lange offen, lädt sie beim nächsten Ansehen die neuen Daten und behält die Auswahl. */
 const GELADEN = Date.now();

@@ -1,1 +1,2 @@
-# Name und Ort des Betreibers, erscheint unten auf der Seite. Zeilen mit # werden ignoriert.
+# Name und Ort des Medieninhabers, erscheint unten auf der Seite. Zeilen mit # werden ignoriert.
+Paul Seibitz, Graz. Private, nicht kommerzielle Terminübersicht.
