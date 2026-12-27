@@ -7,9 +7,50 @@
     "Die Vorlage unten wird nicht angezeigt. Kopiere sie in die Liste termine und fülle sie aus."
   ],
   "_vorlage": {
-    "titel": "", "art": "Milonga", "start": "", "ende": null,
-    "ort": "", "adresse": "", "stadt": "", "kontakt": "", "preis": "",
-    "beschreibung": "", "status": "laut_quelle", "url": ""
+    "titel": "",
+    "art": "Milonga",
+    "start": "",
+    "ende": null,
+    "ort": "",
+    "adresse": "",
+    "stadt": "",
+    "kontakt": "",
+    "preis": "",
+    "beschreibung": "",
+    "status": "laut_quelle",
+    "url": ""
   },
-  "termine": []
+  "termine": [
+    {
+      "titel": "Bandouba - The New Tango",
+      "art": "Konzert",
+      "start": "2027-01-18T19:30",
+      "ort": "Theater der Komödie",
+      "adresse": "Münzgrabenstraße 36, 8010 Graz",
+      "stadt": "Graz",
+      "url": "https://www.komoedie-graz.at/Gastspiele/Default.aspx"
+    },
+    {
+      "titel": "Rojotango Orchestra",
+      "art": "Konzert",
+      "start": "2027-03-06T20:00",
+      "ort": "Dom kulture Velenje",
+      "adresse": "Velenje",
+      "stadt": "Velenje",
+      "url": "https://www.festival-velenje.si/files/default/multimedija/publikacije/2026/Abonmaji%202026-27.pdf"
+    },
+    {
+      "titel": "Abrazos de Corazón – Encuentro Milonguero",
+      "art": "Festival",
+      "start": "2027-04-30",
+      "ende": "2027-05-02",
+      "ort": "Velden am Wörthersee",
+      "stadt": "Velden am Wörthersee",
+      "status": "unbestaetigt",
+      "hinweise": [
+        "Nur aus Sammelkalendern, nicht beim Veranstalter geprüft."
+      ],
+      "url": "https://tango-international.eu/"
+    }
+  ]
 }

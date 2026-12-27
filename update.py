@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Tango-Kalender Steiermark & Slowenien.
+"""Tango-Kalender Steiermark, Kärnten & Slowenien.
 
 Ruft die Quellen ab und erzeugt kalender.html aus vorlage.html.
 Braucht nur Python 3.9 oder neuer, keine Zusatzpakete.
@@ -167,6 +167,8 @@ SPIELORTE = [
 STEIERMARK = ("leibnitz kapfenberg leoben bruck weiz hartberg feldbach deutschlandsberg voitsberg "
               "gleisdorf fürstenfeld knittelfeld judenburg murau liezen schladming mürzzuschlag "
               "frohnleiten preding köflach zeltweg wagna gleinstätten pöllau gamlitz").split()
+KAERNTEN = ("kärnten klagenfurt villach feldkirchen spittal wolfsberg st.veit völkermarkt hermagor velden "
+            "ferlach ossiach pörtschach krumpendorf millstatt radenthein friesach bleiburg gmünd").split()
 CELJE = "celje dobrna laško rogaška velenje žalec šentjur šmarje zreče konjice žreče".split()
 
 
@@ -176,6 +178,8 @@ def region(stadt):
         return "Graz"
     if any(s.startswith(x) for x in STEIERMARK) or s == "steiermark":
         return "Steiermark außerhalb von Graz"
+    if any(s.replace(" ", "").replace("sankt", "st.").startswith(x) for x in KAERNTEN):
+        return "Kärnten"
     if s.startswith("ljubljana"):
         return "Ljubljana"
     if s.startswith("maribor"):
@@ -324,7 +328,7 @@ def ics_lesen(text):
                 "beschreibung": einzeilig(ics_text(e.get("DESCRIPTION", ""))),
                 "ort": einzeilig(ics_text(e.get("LOCATION", ""))),
                 "kategorie": e.get("CATEGORIES", ""),
-                "abgesagt": e.get("STATUS") == "CANCELLED"})
+                "abgesagt": e.get("STATUS") == "CANCELLED", "vorlaeufig": e.get("STATUS") == "TENTATIVE"})
     return ergebnis
 
 
@@ -367,6 +371,8 @@ def aus_ics(url, stadt, link):
         t["kontakt"] = ", ".join(x[0] for x in (mail, netz) if x)
         if e["abgesagt"] or re.search(r"\babgesagt\b|\bentfällt\b|\bodpade\b|\bodpovedan", e["titel"], re.I):
             t["status"] = "abgesagt"
+        elif e["vorlaeufig"]:
+            t["status"] = "unbestaetigt"
         if re.fullmatch(r"t\.?\s?b\.?\s?[ad]\.?", e["ort"].strip(), re.I):
             t["hinweise"].append("Ort laut Quelle noch nicht fixiert" + (
                 ", in der Beschreibung wird %s genannt." % ort if ort else "."))
@@ -383,6 +389,147 @@ def q_tangograz():
 def q_matango():
     return aus_ics("https://calendar.google.com/calendar/ical/ptg1arsd3npbvoajefunjtjqlo%40group."
                    "calendar.google.com/public/basic.ics", "Maribor", "https://www.matango.si/")
+
+
+def q_tangokalender():
+    """Offene Feeds des Tangokalenders Österreich. Ein leerer Feed ist dort kein Fehler."""
+    termine = []
+    for land, name in (("kaernten", "Kärnten"), ("steiermark", "Steiermark")):
+        for t in aus_ics("https://tangokalender.at/feeds/region-%s-de.ics" % land, name,
+                         "https://tangokalender.at/de/kalender/")[0]:
+            ort = re.search(r"\b[89]\d{3} ([A-ZÄÖÜ][^,\n]+)", t["ort"])
+            if ort and t["stadt"] == name:
+                t["stadt"] = ort[1].strip()
+            termine.append(t)
+    return termine, len(termine) + 1
+
+
+WOCHENTAGE = "montag dienstag mittwoch donnerstag freitag samstag sonntag".split()
+
+
+def tag_pruefen(wochentag, tag):
+    """Hinweis, wenn der genannte Wochentag nicht zum Datum passt."""
+    echt = WOCHENTAGE[tag.weekday()]
+    if echt.startswith(wochentag.lower()):
+        return {}
+    return {"status": "unbestaetigt", "hinweise": ["Datum prüfen: Die Quelle nennt %s, der %d.%d.%d ist aber ein %s." % (
+        wochentag.capitalize(), tag.day, tag.month, tag.year, echt.capitalize())]}
+
+
+def tangosur_lesen(kurse, abende, url):
+    """Tango Sur, Klagenfurt: Wochenplan, Workshops und die Milonga Sur."""
+    anima = dict(ort="Galerie Anima", adresse="Mondgasse 14, 9020 Klagenfurt", stadt="Klagenfurt")
+    ruprecht = dict(ort="Gemeindezentrum St. Ruprecht", adresse="Kinoplatz 3, 9020 Klagenfurt", stadt="Klagenfurt")
+    villach = dict(ort="Injoy", adresse="St. Magdalener Straße 29, 9500 Villach", stadt="Villach")
+    tage = "|".join(WOCHENTAGE)
+    termine, anzahl = [], 0
+    for titel, art, muster, ort in (
+            ("Tango Sur: Basics, Technik und Themenkurse", "Kurs",
+             r"wöchentlich, am (%s)\b.{0,200}?beginn (\d\d:\d\d) bis (\d\d:\d\d)" % tage, anima),
+            ("Práctica Klagenfurt", "Practica",
+             r"ctica klagenfurt:.{0,120}?immer (%s)s?\s+ab (\d\d:\d\d)()" % tage, anima),
+            ("Práctica Villach", "Practica",
+             r"ctica villach:\s*jeden (%s) (\d\d:\d\d) - (\d\d:\d\d)" % tage, villach)):
+        m = re.search(muster, kurse, re.I | re.S)
+        if m:
+            anzahl += 1
+            termine += serie(titel, art, WOCHENTAGE.index(m[1].lower()), m[2], m[3] or None, url=url + "/kurse", **ort)
+    jahr = re.search(r"\d+\. bis \d+\. \w+ (20\d\d)", kurse)
+    for m in re.finditer(r"(%s), (\d\d)\.(\d\d)\.[^\n]*?(\d\d:\d\d) Uhr([^\n]*(?:\n[^\n]+){1,3})" % tage, kurse, re.I):
+        if jahr:
+            anzahl += 1
+            tag = date(int(jahr[1]), int(m[3]), int(m[2]))
+            zeilen = [z.strip(" :,") for z in m[5].split("\n") if z.strip() and "ruprecht" not in z.lower()
+                      and "galerie anima" not in z.lower()]
+            termine.append(termin("Tango Sur: " + zeilen[0] if zeilen else "Tango Sur: Workshop", "Workshop",
+                                  spanne(tag, m[4])[0], url=url + "/kurse", **tag_pruefen(m[1], tag),
+                                  **(ruprecht if "ruprecht" in m[5].lower() else anima)))
+    for m in re.finditer(r"(%s), (\d+)\. (\w+) (20\d\d)(.*?)(?=(?:%s), \d+\. \w+ 20\d\d|\Z)" % (tage, tage), abende, re.I | re.S):
+        beginn = re.search(r"milonga sur\s+ab (\d\d:\d\d) uhr", m[5], re.I)
+        if beginn and m[3].lower() in MONATE:
+            anzahl += 1
+            tag = date(int(m[4]), MONATE[m[3].lower()], int(m[2]))
+            termine.append(termin("Milonga Sur", "Milonga", spanne(tag, beginn[1])[0], url=url + "/events",
+                                  **tag_pruefen(m[1], tag), **(ruprecht if "ruprecht" in m[5].lower() else
+                                                              {"stadt": "Klagenfurt"})))
+    return termine, anzahl
+
+
+def q_tangosur():
+    url = "https://tango-sur.wixsite.com/tango-sur"
+    return tangosur_lesen(als_text(hole(url + "/kurse")), als_text(hole(url + "/events")), url)
+
+
+def vor_ende(jahr, monat, von, bis):
+    """Erster und letzter Tag. Bei "30. - 2. Mai" liegt der Beginn im Vormonat."""
+    if not bis:
+        return date(jahr, monat, von), None
+    ende = date(jahr, monat, int(bis))
+    return (ende.replace(day=1) - timedelta(days=1) if von > ende.day else ende).replace(day=von), ende
+
+
+def amthof_lesen(tango, festival):
+    """kultur-forum-amthof, Feldkirchen: Die Tangoseite nennt kein Jahr, es folgt aus dem Wochentag."""
+    basis = dict(stadt="Feldkirchen in Kärnten", ort="Amthof", adresse="Amthof, 9560 Feldkirchen in Kärnten",
+                 kontakt="tango@kultur-forum-amthof.at")
+    termine, anzahl = [], 0
+    monate = "|".join(MONATE)
+    for m in re.finditer(r"\n([^\n]*TANGO[^\n]*)\n(Mo|Di|Mi|Do|Fr|Sa|So)\. (\d+)\.(?: ?- ?\w\w\. (\d+)\.)? (%s) (\d\d[.:]\d\d)" % monate,
+                         tango, re.I):
+        anzahl += 1
+        passend = [t for t in (vor_ende(j, MONATE[m[5].lower()], int(m[3]), m[4])
+                               for j in (HEUTE.year - 1, HEUTE.year, HEUTE.year + 1))
+                   if WOCHENTAGE[t[0].weekday()].startswith(m[2].lower())]
+        if not passend:
+            continue
+        tag, letzter = min(passend, key=lambda t: abs((t[0] - HEUTE).days))
+        titel = re.sub(r"\s+", " ", m[1]).strip().title()
+        url = "https://www.kultur-forum-amthof.at/tango.html"
+        if letzter:
+            termine.append(termin(titel, art_erkennen(titel, "Workshop"), tag.isoformat(), letzter.isoformat(),
+                                  url=url, **basis))
+        else:
+            preis = re.search(r"Eintritt (\d+),-", tango[m.end():m.end() + 900])
+            termine.append(termin(titel, art_erkennen(titel, "Milonga"), spanne(tag, m[6])[0], url=url,
+                                  preis=preis[1] + " €" if preis else "", **basis))
+    jahr = re.search(r"Veranstaltungen (20\d\d)(.*)", festival, re.S)
+    if jahr:
+        for m in re.finditer(r"\n(\d+)\.(?: ?- ?(\d+)\.)? (%s)(?:, (\d+) Uhr)?: (\w+)" % monate, jahr[2], re.I):
+            anzahl += 1
+            tag, letzter = vor_ende(int(jahr[1]), MONATE[m[3].lower()], int(m[1]), m[2])
+            start = spanne(tag, m[4] + ":00")[0] if m[4] else tag.isoformat()
+            ende = letzter.isoformat() if letzter else None
+            termine.append(termin("Tangofestival Carinthia: " + m[5], art_erkennen(m[5]), start, ende,
+                                  url="https://www.tangofestival-carinthia.at/", **basis))
+    return termine, anzahl
+
+
+def q_amthof():
+    return amthof_lesen(als_text(hole("https://www.kultur-forum-amthof.at/tango.html")),
+                        als_text(hole("https://www.tangofestival-carinthia.at/")))
+
+
+def q_graztourismus():
+    """Konzerte und Shows: Suche nach "Tango" im Veranstaltungskalender der Stadt."""
+    basis = "https://www.graztourismus.at"
+    links = set(re.findall(r'href="(/de/veranstaltungen/veranstaltungskalender/[^"?#]*_evt_\d+)"',
+                           hole(basis + "/de/veranstaltungen/veranstaltungskalender?q=tango")))
+    termine = []
+    for pfad in sorted(x for x in links if re.search(r"tango|milonga", x)):
+        q = next((b for b in re.findall(r"<script[^>]*ld\+json[^>]*>(.*?)</script>", hole(basis + pfad), re.S)
+                  if '"Event"' in b), "")
+
+        def feld(name, text=q):
+            m = re.search(r'"%s":\s*"([^"]*)"' % name, text)
+            return html.unescape(m[1]).strip() if m else ""
+        if not (feld("name") and re.match(r"20\d\d-\d\d-\d\d", feld("startDate"))):
+            continue
+        start, ende = (feld(x)[:16].replace(" ", "T") for x in ("startDate", "endDate"))
+        stadt = feld("addressLocality") or "Graz"
+        termine.append(termin(feld("name"), art_erkennen(feld("name"), "Konzert"), start, ende or None,
+                              ort=feld("name", q[q.find('"location"'):]), stadt=stadt, url=basis + pfad,
+                              adresse=("%s, %s %s" % (feld("streetAddress"), feld("postalCode"), stadt)).strip(", ")))
+    return termine, len(links)
 
 
 def q_donchev():
@@ -436,7 +583,7 @@ def q_donchev():
 
 
 def q_tangodanza():
-    """Österreichische Einträge mit Postleitzahl 8 (Steiermark)."""
+    """Österreichische Einträge mit Postleitzahl 8 (Steiermark) oder 9 (Kärnten, ohne Osttirol)."""
     basis = "https://www.tangodanza.de/"
     t = hole(basis + "tanztermine.php")
     termine, anzahl, jahr = [], 0, None
@@ -446,7 +593,9 @@ def q_tangodanza():
             continue
         anzahl += 1
         klassen = m[3].split()
-        if "AT" not in klassen or "plz_8" not in klassen:
+        if "AT" not in klassen or not {"plz_8", "plz_9"} & set(klassen):
+            continue
+        if "plz_9" in klassen and region(klassen[4].replace("_", " ")) != "Kärnten":
             continue
         text = einzeilig(m[4])
         titel = re.search(r"<td valign='top' class='border_bottom'[^>]*>\s*<span class='fett'>(.*?)</span>", m[4], re.S)
@@ -696,7 +845,7 @@ def q_medialuna():
         for m in re.finditer(r"([^\n]+)\n(?:([^\n]+)\n)?(20\d\d-\d\d-\d\d)(?: → (20\d\d-\d\d-\d\d))? · ([^,\n]+), (SI|AT)"
                              r"(?:\n(?!Source)[^\n]+)?(?:\nSource ?: ?([^\n]+))?", t):
             anzahl += 1
-            if m[6] == "AT" and region(m[5]) not in ("Graz", "Steiermark außerhalb von Graz"):
+            if m[6] == "AT" and region(m[5]) not in ("Graz", "Steiermark außerhalb von Graz", "Kärnten"):
                 continue
             termine.append(termin(m[1].strip(), "Festival", m[3], m[4], stadt=m[5].strip(), ort=m[5].strip(),
                                   url=url, status="unbestaetigt", beschreibung=(m[2] or "").replace("Other", ""),
@@ -751,14 +900,19 @@ QUELLEN = [  # Reihenfolge = Vorrang beim Zusammenführen doppelter Einträge
     ("matango", "MaTango, Maribor (iCal)", "https://www.matango.si/", q_matango),
     ("pingi", "Plesna šola Pingi, Maribor", "https://pingi.si/tango-argentino/", q_pingi),
     ("gutegeschichte", "Gute Geschichte, Kapfenberg", "https://gute-geschichte.at/events/", q_gutegeschichte),
+    ("tangosur", "Tango Sur, Klagenfurt und Villach", "https://tango-sur.wixsite.com/tango-sur/kurse", q_tangosur),
+    ("amthof", "kultur-forum-amthof, Feldkirchen", "https://www.kultur-forum-amthof.at/tango.html", q_amthof),
     ("tangograz", "Tango Graz, Kalender (iCal)", "https://tango-graz.at/veranstaltungskalender/", q_tangograz),
-    ("tangodanza", "Tangodanza, Steiermark", "https://www.tangodanza.de/tanztermine.php", q_tangodanza),
+    ("tangokalender", "Tangokalender Österreich (iCal)", "https://tangokalender.at/de/kalender/", q_tangokalender),
+    ("graztourismus", "Graz Tourismus, Suche „Tango“",
+     "https://www.graztourismus.at/de/veranstaltungen/veranstaltungskalender?q=tango", q_graztourismus),
+    ("tangodanza", "Tangodanza, Steiermark und Kärnten", "https://www.tangodanza.de/tanztermine.php", q_tangodanza),
     ("medialuna", "Media Luna, Festivalkalender", "https://agenda.medialuna.org/en/events/pays/si", q_medialuna),
 ]
 
 # Diese Seiten untersagen die Weiterverwendung ohne Zustimmung (Impressum bzw. Legal notices).
 # Sie fehlen in der öffentlichen Fassung und werden dort nur verlinkt.
-NUR_PRIVAT = ("tangodanza", "medialuna")
+NUR_PRIVAT = ("amthof", "graztourismus", "tangodanza", "medialuna")
 
 # Seiten ohne auslesbare Termine: Es wird nur angezeigt, wenn sich der Text ändert.
 BEOBACHTET = [
@@ -767,7 +921,11 @@ BEOBACHTET = [
     ("MaTango, Aktuelles (Maribor)", "https://www.matango.si/"),
     ("Tango.si, Workshops (Ljubljana)", "https://tango.si/dogodki/"),
     ("Tango Graz, Infos", "https://tango-graz.at/rund-um-den-tango/"),
+    ("Tango Sur, Veranstaltungen (Klagenfurt)", "https://tango-sur.wixsite.com/tango-sur/events"),
+    ("Tangofestival Carinthia (Feldkirchen)", "https://www.tangofestival-carinthia.at/"),
 ]
+if OEFFENTLICH:                          # dort werden die Termine nicht übernommen
+    BEOBACHTET.append(("kultur-forum-amthof, Tango (Feldkirchen)", "https://www.kultur-forum-amthof.at/tango.html"))
 
 # Facebook wird bewusst nicht ausgelesen, nur zum Nachsehen verlinkt.
 FACEBOOK = [
@@ -775,10 +933,13 @@ FACEBOOK = [
     ("Graz", "Tango GRAZioso", "https://www.facebook.com/TangoGRAZioso"),
     ("Graz", "Tanzschule Iliyan Donchev", "https://www.facebook.com/TanzschuleIliyanDonchev/events"),
     ("Kapfenberg", "Gute Geschichte", "https://www.facebook.com/profile.php?id=61569878207474"),
+    ("Klagenfurt", "Tango Sur (Gruppe)", "https://www.facebook.com/groups/tangosur/"),
+    ("Feldkirchen", "kultur-forum-amthof", "https://www.facebook.com/kulturforumamthof/"),
     ("Maribor", "MaTango", "https://www.facebook.com/MaTango.si/"),
     ("Maribor", "Plesna šola Pingi", "https://www.facebook.com/pingislovenia"),
     ("Celje", "Tango Objem Celje (Gruppe)", "https://www.facebook.com/groups/626272809734589"),
     ("Celje", "Milonguero?Sí!", "https://www.facebook.com/milonguerosi.celje"),
+    ("Nova Gorica", "GOtango", "https://www.facebook.com/GOtangoSLOVENIA/"),
     ("Ljubljana", "Calesita Tango", "https://www.facebook.com/tangoljubljana/"),
     ("Ljubljana", "Tango.si", "https://www.facebook.com/www.tango.si/"),
     ("Ljubljana", "Tango DJ Alenka (La Milonguita)", "https://www.facebook.com/TangoDJAlenka"),

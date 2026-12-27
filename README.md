@@ -1,4 +1,4 @@
-# Tango-Kalender Steiermark und Slowenien
+# Tango-Kalender Steiermark, Kärnten und Slowenien
 
 Milongas, Practicas, Kurse, Workshops, Festivals und Konzerte aus den Webseiten der Veranstalter, auf einer Seite gesammelt.
 

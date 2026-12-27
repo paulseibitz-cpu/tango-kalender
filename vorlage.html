@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-title" content="Tango">
-<title>Tango-Kalender Steiermark und Slowenien</title>
+<title>Tango-Kalender Steiermark, Kärnten und Slowenien</title>
 <style>
 :root {
   color-scheme: light dark;
@@ -136,7 +136,7 @@ footer { padding: 6px 0 40px; }
 </head>
 <body>
 <header>
-  <h1>Tango-Kalender Steiermark und Slowenien</h1>
+  <h1>Tango-Kalender Steiermark, Kärnten und Slowenien</h1>
   <div class="stand"><button class="knopf haupt" id="aktualisieren">Daten aktualisieren</button>
     <span class="leise" id="stand"></span></div>
   <div id="laufmeldung" role="status"></div>
@@ -190,7 +190,7 @@ const DATEN = /*DATEN*/null;
 const MONATE = ["Jänner","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
 const TAGE = ["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
 const ARTEN = ["Milonga","Practica","Kurs","Workshop","Festival","Konzert","Show","Sonstiges"];
-const REGIONEN = ["Graz","Steiermark außerhalb von Graz","Maribor","Celje und Umgebung","Ljubljana","Übriges Slowenien"];
+const REGIONEN = ["Graz","Steiermark außerhalb von Graz","Kärnten","Maribor","Celje und Umgebung","Ljubljana","Übriges Slowenien"];
 const $ = id => document.getElementById(id);
 
 function el(name, eigenschaften = {}, ...kinder) {
