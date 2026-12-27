@@ -1,0 +1,15 @@
+{
+  "_hinweis": [
+    "Hier trägst du eigene Termine ein, zum Beispiel von Facebook. Nach dem Speichern aktualisieren.",
+    "Pflicht sind titel und start. Datum: 2027-01-31 oder mit Uhrzeit 2027-01-31T20:00.",
+    "art: Milonga, Practica, Kurs, Workshop, Festival, Konzert, Show oder Sonstiges.",
+    "status: laut_quelle, unbestaetigt oder abgesagt.",
+    "Die Vorlage unten wird nicht angezeigt. Kopiere sie in die Liste termine und fülle sie aus."
+  ],
+  "_vorlage": {
+    "titel": "", "art": "Milonga", "start": "", "ende": null,
+    "ort": "", "adresse": "", "stadt": "", "kontakt": "", "preis": "",
+    "beschreibung": "", "status": "laut_quelle", "url": ""
+  },
+  "termine": []
+}

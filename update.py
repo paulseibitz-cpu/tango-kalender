@@ -1,0 +1,1003 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Tango-Kalender Steiermark & Slowenien.
+
+Ruft die Quellen ab und erzeugt kalender.html aus vorlage.html.
+Braucht nur Python 3.9 oder neuer, keine Zusatzpakete.
+
+Grundsätze
+- Es werden keine Termine erfunden. Hochgerechnete Wochentermine und Einträge,
+  die nur in Sammelkalendern stehen, sind als "unbestätigt" gekennzeichnet.
+- Fällt eine Quelle aus, bleiben ihre alten Daten erhalten, und die Seite
+  zeigt einen Hinweis.
+- Facebook wird nicht automatisch ausgelesen, nur verlinkt.
+- Mit TANGO_OEFFENTLICH=1 entsteht eine Fassung zum Veröffentlichen: ohne
+  fremde Beschreibungstexte, ohne Kontaktdaten und ohne Quellen, die eine
+  Weiterverwendung untersagen.
+"""
+
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import time
+import unicodedata
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime, timedelta
+
+ORDNER = os.path.dirname(os.path.abspath(__file__))
+VORLAGE = os.path.join(ORDNER, "vorlage.html")
+AUSGABE = os.path.join(ORDNER, "kalender.html")
+DATEN = os.path.join(ORDNER, "daten.json")
+MANUELL = os.path.join(ORDNER, "manuell.json")
+BETREIBER = os.path.join(ORDNER, "betreiber.txt")
+OEFFENTLICH = os.environ.get("TANGO_OEFFENTLICH") == "1"
+
+HEUTE = date.today()
+AB = (HEUTE.replace(day=1) - timedelta(days=1)).replace(day=1)  # ab Vormonat
+BIS = HEUTE + timedelta(days=400)
+SERIEN_WOCHEN = 8       # so weit werden reine Wochentermine hochgerechnet
+KENNUNG = "Mozilla/5.0 (compatible; TangoKalender/1.0%s)" % ("" if OEFFENTLICH else "; privater Kalender")
+
+
+# ---------------------------------------------------------------- Hilfsmittel
+
+def hole(url, versuche=2):
+    """Lädt eine Seite und gibt Text zurück. Wirft bei Fehlern eine Ausnahme."""
+    for nr in range(versuche):
+        try:
+            anfrage = urllib.request.Request(url, headers={
+                "User-Agent": KENNUNG, "Accept-Language": "de-AT,de;q=0.9,sl;q=0.8,en;q=0.7"})
+            with urllib.request.urlopen(anfrage, timeout=25) as antwort:
+                roh = antwort.read()
+            break
+        except Exception:
+            if nr == versuche - 1:
+                raise
+            time.sleep(3)
+    try:
+        return roh.decode("utf-8")
+    except UnicodeDecodeError:
+        return roh.decode("iso-8859-15", "replace")
+
+
+def als_text(quelltext):
+    """HTML zu Text, Blockelemente werden zu Zeilenumbrüchen."""
+    t = re.sub(r"(?is)<(script|style|svg|noscript)\b.*?</\1>", " ", quelltext)
+    t = re.sub(r"(?s)<!--.*?-->", "", t)
+    t = re.sub(r"(?i)<br\s*/?>|</(p|div|li|h\d|tr|td|th|section|article)>", "\n", t)
+    t = html.unescape(re.sub(r"<[^>]+>", " ", t))
+    t = re.sub(r"[ \t\r\xa0\u200b]+", " ", t)
+    return re.sub(r"\s*\n\s*", "\n", t).strip()
+
+
+def einzeilig(t):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t or ""))).strip()
+
+
+def ohne_akzente(t):
+    return "".join(c for c in unicodedata.normalize("NFKD", t.lower())
+                   if not unicodedata.combining(c))
+
+
+def zeitpunkt(tag, uhr):
+    """tag: date, uhr: '20:00', '22.00' oder '24:00'."""
+    std, minute = re.split(r"[:.]", uhr)
+    return datetime(tag.year, tag.month, tag.day) + timedelta(hours=int(std), minutes=int(minute))
+
+
+def spanne(tag, von, bis=None):
+    """Beginn und Ende als ISO-Text. Ein Ende nach Mitternacht zählt zum Folgetag."""
+    a = zeitpunkt(tag, von)
+    if not bis:
+        return iso(a), None
+    b = zeitpunkt(tag, bis)
+    if b <= a:
+        b += timedelta(days=1)
+    return iso(a), iso(b)
+
+
+def iso(z):
+    return z.strftime("%Y-%m-%dT%H:%M") if isinstance(z, datetime) else z.isoformat()
+
+
+def termin(titel, art, start, ende=None, **rest):
+    t = {"titel": titel, "art": art, "start": start, "ende": ende, "ort": "", "adresse": "",
+         "stadt": "", "kontakt": "", "preis": "", "beschreibung": "",
+         "status": "laut_quelle", "hinweise": [], "url": ""}
+    t.update(rest)
+    return t
+
+
+MONATE = {n: i for i, namen in enumerate([
+    "januar jänner january januarja", "februar feber february februarja", "märz march marec marca",
+    "april aprila", "mai may maj maja", "juni june junij junija", "juli july julij julija",
+    "august avgust avgusta", "september septembra", "oktober october oktobra",
+    "november novembra", "dezember december decembra"], 1) for n in namen.split()}
+
+
+def art_erkennen(titel, zusatz=""):
+    """Leitet die Veranstaltungsart aus dem Titel ab, sonst aus Zusatzangaben."""
+    regeln = [
+        ("Practica", r"pr[aá]ctica|practilonga|praktika|praktik|praktikolonga"),
+        ("Festival", r"festival|marathon|encuentro|tango[- ]?wochenende|tango vikend"),
+        ("Workshop", r"workshop|seminar|delavnic|intensiv"),
+        ("Konzert", r"konzert|koncert|chanson|orquesta|konzertant"),
+        ("Kurs", r"\bkurs|te[cč]aj|technique|tehnika|unterricht"),
+        ("Show", r"\bshow|performance|theater|tanzabend mit show"),
+        ("Milonga", r"milong|neolonga|neotango|modern tango|alternative tango"),
+    ]
+    # "Workshop & MILONGA" ist vor allem ein Tanzabend.
+    if re.search(r"workshop\s*&\s*milonga", titel, re.I):
+        return "Milonga"
+    for text in (titel, zusatz):
+        for art, muster in regeln:
+            if re.search(muster, text, re.I):
+                return art
+    return "Sonstiges"
+
+
+def preis_erkennen(text):
+    m = re.search(r"(?:Eintritt|Entrance fee|Vstopnina|Prispevek)\b\s*:?\s*"
+                  r"((?:EUR\s*)?\d+(?:[.,]\d+|[.,]-)?\s*(?:€|Euro|EUR)?(?:\s*pro Person)?"
+                  r"(?:\s*\(erm[^)]*\))?|frei für|frei\b|Wertschätzungsbeitrag)", text, re.I)
+    if not m:
+        return ""
+    p = m[1].strip()
+    return "teilweise frei, siehe Beschreibung" if p.lower() == "frei für" else p
+
+
+# Spielorte, so wie sie in den Quellen selbst angegeben sind.
+SPIELORTE = [
+    (r"donchev", "Tanzschule Iliyan Donchev", "Friedrichgasse 24, 8010 Graz", "Graz"),
+    (r"tango-?\s?baustelle", "Tango-Baustelle", "Brückenkopfgasse 2 (Zugang Schiffgasse 6), 8020 Graz", "Graz"),
+    (r"tanzvilla", "Tanzvilla am Geidorfplatz", "Geidorfplatz, Graz", "Graz"),
+    (r"inffeldgasse", "TU Graz, Hörsaal i8", "Inffeldgasse 13, Graz", "Graz"),
+    (r"pierre.{0,2}s caf", "Pierre’s Cafe & Bar", "Lendplatz, Graz", "Graz"),
+    (r"atelier 12", "Atelier 12", "Münzgrabenstraße 24, Graz", "Graz"),
+    (r"retzhof", "Schloss Retzhof", "Leibnitz", "Leibnitz"),
+    (r"mo\.xx", "mo.xx", "Moserhofgasse 34a, 8010 Graz", "Graz"),
+    (r"schauspielhaus graz", "Schauspielhaus Graz", "Graz", "Graz"),
+    (r"vetrinj", "Vetrinjski dvor", "Vetrinjska ulica 30, Maribor", "Maribor"),
+]
+
+STEIERMARK = ("leibnitz kapfenberg leoben bruck weiz hartberg feldbach deutschlandsberg voitsberg "
+              "gleisdorf fürstenfeld knittelfeld judenburg murau liezen schladming mürzzuschlag "
+              "frohnleiten preding köflach zeltweg wagna gleinstätten pöllau gamlitz").split()
+CELJE = "celje dobrna laško rogaška velenje žalec šentjur šmarje zreče konjice žreče".split()
+
+
+def region(stadt):
+    s = stadt.lower()
+    if s.startswith("graz"):
+        return "Graz"
+    if any(s.startswith(x) for x in STEIERMARK) or s == "steiermark":
+        return "Steiermark außerhalb von Graz"
+    if s.startswith("ljubljana"):
+        return "Ljubljana"
+    if s.startswith("maribor"):
+        return "Maribor"
+    if any(s.startswith(x) for x in CELJE):
+        return "Celje und Umgebung"
+    return "Übriges Slowenien"
+
+
+def ort_erkennen(ort, titel, beschreibung, stadt):
+    """Findet den Spielort zuerst im Ortsfeld, dann in Titel und Beschreibung."""
+    for feld in (ort, titel, beschreibung):
+        funde = []
+        for muster, name, adresse, st in SPIELORTE:
+            m = re.search(muster, feld or "", re.I)
+            if m:
+                funde.append((m.start(), name, adresse, st))
+        if funde:                               # der zuerst genannte Ort zählt
+            return min(funde)[1:]
+    for st in STEIERMARK:
+        if re.search(r"\bin " + st + r"\b", titel + " " + beschreibung, re.I):
+            return ort, "", st.capitalize()
+    if not ort or re.fullmatch(r"(www\.\S+|t\.?b\.?[ad]\.?|https?://\S+)", ort.strip(), re.I):
+        ort = ""
+    return ort, "", stadt
+
+
+# ----------------------------------------------------------------- iCalendar
+
+def letzter_sonntag(jahr, monat):
+    t = date(jahr, monat, 31)
+    return t - timedelta(days=(t.weekday() + 1) % 7)
+
+
+def utc_zu_lokal(z):
+    """UTC nach Mitteleuropa, ohne Zeitzonendatenbank."""
+    def grenze(m):
+        s = letzter_sonntag(z.year, m)
+        return datetime(s.year, s.month, s.day, 1)
+    return z + timedelta(hours=2 if grenze(3) <= z < grenze(10) else 1)
+
+
+def ics_zeit(wert):
+    w = wert.strip()
+    if len(w) == 8:
+        return datetime.strptime(w, "%Y%m%d").date()
+    z = datetime.strptime(w.rstrip("Z")[:15], "%Y%m%dT%H%M%S")
+    return utc_zu_lokal(z) if w.endswith("Z") else z
+
+
+def ics_text(t):
+    t = re.sub(r"\\n", "\n", t, flags=re.I)
+    return re.sub(r"\\([,;\\])", r"\1", t)
+
+
+def ics_wiederholen(start, regel, ausnahmen):
+    """Einfache Wiederholungsregeln (täglich, wöchentlich, monatlich, jährlich)."""
+    r = dict(x.split("=", 1) for x in regel.split(";") if "=" in x)
+    tagvon = start.date() if isinstance(start, datetime) else start
+    schritt = int(r.get("INTERVAL", 1))
+    anzahl = int(r["COUNT"]) if "COUNT" in r else None
+    ende = BIS
+    if "UNTIL" in r:
+        u = ics_zeit(r["UNTIL"])
+        ende = min(BIS, u.date() if isinstance(u, datetime) else u)
+    wt = ["MO", "TU", "WE", "TH", "FR", "SA", "SU"]
+    regeltage = [x for x in r.get("BYDAY", "").split(",") if x]
+    freq = r.get("FREQ")
+    if freq not in ("DAILY", "WEEKLY", "MONTHLY", "YEARLY"):
+        return [start]
+    treffer, tag = [], tagvon
+    gezaehlt = 0
+    while tag <= ende and (tag - tagvon).days < 366 * 15:
+        monate = (tag.year - tagvon.year) * 12 + tag.month - tagvon.month
+        if freq == "DAILY":
+            ok = (tag - tagvon).days % schritt == 0 and (
+                not regeltage or wt[tag.weekday()] in regeltage)
+        elif freq == "WEEKLY":
+            woche = ((tag - timedelta(days=tag.weekday())) -
+                     (tagvon - timedelta(days=tagvon.weekday()))).days // 7
+            ok = woche % schritt == 0 and wt[tag.weekday()] in (regeltage or [wt[tagvon.weekday()]])
+        elif freq == "MONTHLY":
+            ok = monate % schritt == 0
+            if ok and regeltage:
+                nr = (tag.day - 1) // 7 + 1
+                letzte = (tag + timedelta(days=7)).month != tag.month
+                k = wt[tag.weekday()]
+                ok = any(x in (k, "%d%s" % (nr, k), "+%d%s" % (nr, k)) or
+                         (letzte and x == "-1" + k) for x in regeltage)
+            elif ok and "BYMONTHDAY" in r:
+                ok = str(tag.day) in r["BYMONTHDAY"].split(",")
+            elif ok:
+                ok = tag.day == tagvon.day
+        else:
+            ok = monate % (12 * schritt) == 0 and tag.day == tagvon.day
+        if ok:
+            gezaehlt += 1
+            if anzahl and gezaehlt > anzahl:
+                break
+            z = datetime.combine(tag, start.time()) if isinstance(start, datetime) else tag
+            if z not in ausnahmen and tag not in ausnahmen:
+                treffer.append(z)
+        tag += timedelta(days=1)
+    return treffer
+
+
+def ics_lesen(text):
+    """Liest einen iCal-Feed und liefert einzelne Vorkommnisse als dict."""
+    text = re.sub(r"\n[ \t]", "", text.replace("\r\n", "\n"))
+    if "BEGIN:VCALENDAR" not in text:
+        raise ValueError("Antwort ist kein iCal-Kalender")
+    roh = []
+    for block in re.findall(r"BEGIN:VEVENT\n(.*?)END:VEVENT", text, re.S):
+        e = {"EXDATE": set()}
+        for zeile in block.splitlines():
+            m = re.match(r"([A-Z-]+)(;[^:]*)?:(.*)", zeile)
+            if not m:
+                continue
+            if m[1] == "EXDATE":
+                e["EXDATE"].update(ics_zeit(x) for x in m[3].split(",") if x)
+            elif m[1] in ("DTSTART", "DTEND", "RECURRENCE-ID"):
+                e[m[1]] = ics_zeit(m[3])
+            else:
+                e.setdefault(m[1], m[3])
+        if "DTSTART" in e:
+            roh.append(e)
+    # Einzeln verschobene Serientermine ersetzen den ursprünglichen Termin.
+    for e in roh:
+        if "RECURRENCE-ID" in e:
+            for serie in roh:
+                if serie.get("UID") == e.get("UID") and "RRULE" in serie:
+                    serie["EXDATE"].add(e["RECURRENCE-ID"])
+    ergebnis = []
+    for e in roh:
+        s = e["DTSTART"]
+        ende = e.get("DTEND")
+        dauer = ende - s if ende is not None and type(ende) is type(s) else None
+        for z in (ics_wiederholen(s, e["RRULE"], e["EXDATE"]) if "RRULE" in e else [s]):
+            f = z + dauer if dauer is not None else None
+            if f is not None and not isinstance(f, datetime):
+                f -= timedelta(days=1)          # DTEND ist bei Ganztägigen exklusiv
+                f = f if f > z else None
+            ergebnis.append({
+                "start": iso(z), "ende": iso(f) if f else None,
+                "titel": einzeilig(ics_text(e.get("SUMMARY", ""))) or "Ohne Titel",
+                "beschreibung": einzeilig(ics_text(e.get("DESCRIPTION", ""))),
+                "ort": einzeilig(ics_text(e.get("LOCATION", ""))),
+                "kategorie": e.get("CATEGORIES", ""),
+                "abgesagt": e.get("STATUS") == "CANCELLED"})
+    return ergebnis
+
+
+# ------------------------------------------------------------------- Quellen
+# Jede Funktion liefert (Termine, Anzahl erkannter Einträge). Null erkannte
+# Einträge gelten als Hinweis auf eine umgebaute Seite.
+
+def uhrzeit_widerspruch(start, text):
+    """Meldet, wenn die Beschreibung eine andere Beginnzeit nennt als der Kalendereintrag."""
+    if "T" not in start:
+        return []
+    beginn = int(start[11:13]) * 60 + int(start[14:16])
+    m = re.search(r"\bvon (\d{1,2})(?::(\d\d))? bis (\d{1,2})(?::(\d\d))? Uhr", text)
+    if m:
+        genannt = int(m[1]) * 60 + int(m[2] or 0)
+    else:
+        m = re.search(r"\b(\d{1,2}):(\d\d)\s*[-–]\s*(\d{1,2}):(\d\d)", text)
+        # Weit entfernte Zeiten sind meist Bürozeiten oder Ähnliches.
+        genannt = int(m[1]) * 60 + int(m[2]) if m else beginn
+        if abs(genannt - beginn) > 180:
+            return []
+    if genannt == beginn or re.search(r"Teil 1", text):
+        return []
+    return ["Uhrzeit prüfen: Der Kalendereintrag beginnt um %s, die Beschreibung nennt %d:%02d."
+            % (start[11:], genannt // 60, genannt % 60)]
+
+
+def aus_ics(url, stadt, link):
+    termine = []
+    eintraege = ics_lesen(hole(url))
+    for e in eintraege:
+        if e["start"][:10] < AB.isoformat():
+            continue
+        ort, adresse, st = ort_erkennen(e["ort"], e["titel"], e["beschreibung"], stadt)
+        t = termin(e["titel"], art_erkennen(e["titel"], e["kategorie"] + " " + e["beschreibung"][:300]),
+                   e["start"], e["ende"], ort=ort, adresse=adresse, stadt=st,
+                   beschreibung=e["beschreibung"], preis=preis_erkennen(e["beschreibung"]), url=link)
+        mail = re.search(r"[\w.+-]+@[\w-]+\.[\w.-]*\w", e["beschreibung"])
+        netz = re.search(r"\bwww\.[\w.-]+\.\w+[\w/]*", e["ort"] + " " + e["beschreibung"])
+        t["kontakt"] = ", ".join(x[0] for x in (mail, netz) if x)
+        if e["abgesagt"] or re.search(r"\babgesagt\b|\bentfällt\b|\bodpade\b|\bodpovedan", e["titel"], re.I):
+            t["status"] = "abgesagt"
+        if re.fullmatch(r"t\.?\s?b\.?\s?[ad]\.?", e["ort"].strip(), re.I):
+            t["hinweise"].append("Ort laut Quelle noch nicht fixiert" + (
+                ", in der Beschreibung wird %s genannt." % ort if ort else "."))
+        t["hinweise"] += uhrzeit_widerspruch(e["start"], e["beschreibung"])
+        termine.append(t)
+    return termine, len(eintraege)
+
+
+def q_tangograz():
+    return aus_ics("https://localendar.com/public/Tango2024.ics", "Graz",
+                   "https://tango-graz.at/veranstaltungskalender/")
+
+
+def q_matango():
+    return aus_ics("https://calendar.google.com/calendar/ical/ptg1arsd3npbvoajefunjtjqlo%40group."
+                   "calendar.google.com/public/basic.ics", "Maribor", "https://www.matango.si/")
+
+
+def q_donchev():
+    """Die Seite bringt ihre Kursdaten als JSON mit: Jeder Kurs hat eigene Termine."""
+    t = hole("https://donchev.at/calendar")
+    i = t.find('{"component"')
+    if i < 0:
+        raise ValueError("Eingebettete Kursdaten nicht gefunden")
+    p = json.JSONDecoder().raw_decode(t[i:])[0]["props"]
+    adressen = {a["id"]: a for a in p["addresses"]}
+
+    def ort(nr):
+        a = adressen.get(nr)
+        if not a:
+            return {"stadt": "Graz", "hinweise": ["Kursort auf der Website prüfen."]}
+        return {"ort": "Tanzschule Iliyan Donchev", "stadt": a["city_name"],
+                "adresse": "%s, %s %s" % (a["address_line_1"], a["postal_code"], a["city_name"])}
+
+    def zeiten(a):
+        return a["start_date_time"][:16].replace(" ", "T"), a["end_date_time"][:16].replace(" ", "T")
+
+    kontakt = "office@donchev.at, +43 664 6581959"
+    termine, anzahl = [], 0
+    for k in p["courses"]:
+        if k["course_type"] != "Tango Argentino":
+            continue
+        liste = sorted(k["course_appointments"], key=lambda a: a["start_date_time"])
+        tage = ["%d.%d.%s" % (int(a["start_date_time"][8:10]), int(a["start_date_time"][5:7]),
+                              a["start_date_time"][:4]) for a in liste]
+        name = re.sub(r"\s*\(", " (", k["name"]).strip()
+        stufe = (k.get("level") or {}).get("name", "")
+        for nr, a in enumerate(liste, 1):
+            anzahl += 1
+            s, e = zeiten(a)
+            zusatz = " – Einheit %d/%d" % (nr, len(liste)) if len(liste) > 1 else ""
+            preis = ("%s € pro Person" % k["price_per_person"]).replace(".00", "")
+            if len(liste) > 1:
+                preis += " für %d Einheiten" % len(liste)
+            termine.append(termin(name + zusatz, "Kurs", s, e, kontakt=kontakt, preis=preis,
+                                  beschreibung="Niveau: %s. Kurstermine: %s." % (stufe, ", ".join(tage)),
+                                  url="https://donchev.at/course/tango-argentino", **ort(a["location"])))
+    for v in p["events"]:
+        if not re.search(r"tango|milonga|practi|neolonga", v["name"], re.I):
+            continue
+        for a in v["event_appointments"]:
+            anzahl += 1
+            s, e = zeiten(a)
+            termine.append(termin(v["name"], art_erkennen(v["name"]), s, e, kontakt=kontakt,
+                                  url="https://donchev.at/events", **ort(a["location"])))
+    return termine, anzahl
+
+
+def q_tangodanza():
+    """Österreichische Einträge mit Postleitzahl 8 (Steiermark)."""
+    basis = "https://www.tangodanza.de/"
+    t = hole(basis + "tanztermine.php")
+    termine, anzahl, jahr = [], 0, None
+    for m in re.finditer(r"<th>\s*([^<]+?)\s+(20\d\d)\s*</th>|<table[^>]*class='(art [^']*)'>(.*?)</table>", t, re.S):
+        if m[2]:
+            jahr = int(m[2])
+            continue
+        anzahl += 1
+        klassen = m[3].split()
+        if "AT" not in klassen or "plz_8" not in klassen:
+            continue
+        text = einzeilig(m[4])
+        titel = re.search(r"<td valign='top' class='border_bottom'[^>]*>\s*<span class='fett'>(.*?)</span>", m[4], re.S)
+        uhr = re.search(r"(\d{1,2}[:.]\d\d)\s*-\s*(\d{1,2}[:.]\d\d)\s*Uhr", text)
+        nr = re.search(r"zeig_mich=(\d+)", m[4])
+        titel = einzeilig(titel[1]) if titel else ""
+        info = re.search(r"Infoline:\s*(.*?)\s*Details", text)
+        angaben = {"stadt": "Graz" if "graz" in klassen else klassen[4].replace("_", " ").title(),
+                   "kontakt": info[1].strip(" ·") if info else "",
+                   "url": basis + "tanztermine.php"}
+        if nr:
+            angaben.update(tangodanza_details(basis, nr[1]))
+        if "nicht_woechentlich" in klassen:
+            tag = re.search(r"(\d\d)\.(\d\d)\.", text)
+            if not (tag and uhr and jahr and titel):
+                continue
+            s, e = spanne(date(jahr, int(tag[2]), int(tag[1])), uhr[1], uhr[2])
+            termine.append(termin(titel, art_erkennen(titel, "Milonga"), s, e, **angaben))
+        elif uhr and titel:
+            for i, name in enumerate(("Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag")):
+                if re.search(r"jeden\s+(?:\S+\s+)?" + name, text):
+                    termine += serie(titel, art_erkennen(titel, "Milonga"), i, uhr[1], uhr[2],
+                                     hinweis=einzeilig(text)[:300], **angaben)
+    return termine, anzahl
+
+
+CACHE = {}
+
+
+def tangodanza_details(basis, nr):
+    """Spielort und DJ stehen nur in der Detailansicht. Sieben Tage zwischengespeichert."""
+    alt = CACHE.get(nr)
+    if alt and alt["stand"] > (HEUTE - timedelta(days=7)).isoformat():
+        return alt["angaben"]
+    try:
+        q = hole(basis + "tanzzeiger.php?zeig_mich=%s&event_id=1&wie_zeigen=&was_zeigen=" % nr)
+        time.sleep(0.2)
+        angaben = {}
+        ort = re.search(r"</h3>.*?<b>(.*?)</b>(.*?)<br", q, re.S)
+        if ort:
+            adresse = einzeilig(ort[2]).strip(" ·").replace(" · AT-", ", ").replace(" · ", ", ")
+            angaben["ort"], angaben["adresse"] = einzeilig(ort[1]), adresse
+        dj = re.search(r"DJ/DJane:\s*(.*?)(?:·|Musikauswahl|<br)", einzeilig(q))
+        paar = re.search(r"Tanzpaar:\s*(.{3,80})", einzeilig(q))
+        zeilen = []
+        if dj and not re.fullmatch(r"t\.?b\.?[ad]\.?", dj[1].strip(), re.I):
+            zeilen.append("DJ: %s." % dj[1].strip())
+        if paar:
+            zeilen.append("Tanzpaar: %s." % paar[1].strip())
+        angaben["beschreibung"] = " ".join(zeilen)
+        CACHE[nr] = {"stand": HEUTE.isoformat(), "angaben": angaben}
+        return angaben
+    except Exception:
+        return alt["angaben"] if alt else {}
+
+
+def serie(titel, art, wochentag, von, bis, hinweis="", **rest):
+    """Wochentermine ohne veröffentlichte Einzeldaten: immer unbestätigt."""
+    ergebnis = []
+    tag = HEUTE + timedelta(days=(wochentag - HEUTE.weekday()) % 7)
+    for _ in range(SERIEN_WOCHEN):
+        if not ((tag.month == 12 and tag.day >= 24) or (tag.month == 1 and tag.day <= 2)):
+            s, e = spanne(tag, von, bis)
+            t = termin(titel, art, s, e, **dict(rest))
+            t["status"] = "unbestaetigt"
+            t["hinweise"] = ["Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind "
+                             "nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."] + ([hinweis] if hinweis else [])
+            ergebnis.append(t)
+        tag += timedelta(days=7)
+    return ergebnis
+
+
+def q_milonguita():
+    url = "https://tangodjalenka.eu/la-milonguita/"
+    t = als_text(hole(url))
+    uhr = re.search(r"from (\d\d?\.\d\d).{0,12}? to (\d\d?\.\d\d)", t)
+    ort = re.search(r"Location:\s*([^,\n]+),\s*([^,\n]+),\s*Ljubljana", t)
+    preis = re.search(r"Entrance fee:\s*(\d+) EUR([^\n]{0,60})", t)
+    preis = preis[1] + " €" + (", inkl. Getränke und Snacks" if "drinks" in preis[2] else "") if preis else ""
+    termine, anzahl = [], 0
+    abschnitte = re.split(r"LA MILONGUITA (?:DATES )?IN (20\d\d)\n", t)
+    for jahr, block in zip(abschnitte[1::2], abschnitte[2::2]):
+        for zeile in block.splitlines():
+            m = re.match(r"([A-Z][a-z]+) (\d{1,2})(?:st|nd|rd|th)?\b\s*[-–:]?\s*(.*)", zeile.strip())
+            if not m or m[1].lower() not in MONATE:
+                if anzahl and re.match(r"HOW |past events|I WOULD", zeile, re.I):
+                    break
+                continue
+            anzahl += 1
+            s, e = spanne(date(int(jahr), MONATE[m[1].lower()], int(m[2])),
+                          uhr[1] if uhr else "20:00", uhr[2] if uhr else None)
+            x = termin("La Milonguita Ljubljana", "Milonga", s, e, stadt="Ljubljana",
+                       ort=ort[1].strip() if ort else "", preis=preis,
+                       adresse=ort[2].strip() + ", Ljubljana" if ort else "", url=url,
+                       kontakt="Tango DJ Alenka Dermol, tangodjalenka.eu", beschreibung=m[3].strip())
+            if not uhr:
+                x["hinweise"].append("Beginnzeit auf der Website prüfen.")
+            if re.search(r"cancel", m[3], re.I):
+                x["status"] = "abgesagt"
+            termine.append(x)
+    return termine, anzahl
+
+
+def q_tangofestival():
+    url = "https://tangofestival.si/EN"
+    for block in re.findall(r"(?s)<script[^>]*ld\+json[^>]*>(.*?)</script>", hole(url)):
+        d = json.loads(block)
+        for e in d if isinstance(d, list) else [d]:
+            if e.get("@type") == "Event":
+                o = e.get("location", {})
+                a = o.get("address", {})
+                t = termin(e["name"], "Festival", e["startDate"][:10], e["endDate"][:10],
+                           ort=o.get("name", ""), stadt=a.get("addressLocality", "Ljubljana"),
+                           adresse="%s, %s %s" % (a.get("streetAddress", ""), a.get("postalCode", ""),
+                                                  a.get("addressLocality", "")),
+                           beschreibung=e.get("description", ""), url=url, kontakt="tangofestival.si",
+                           preis="siehe tangofestival.si/EN/prices")
+                if "Cancelled" in e.get("eventStatus", ""):
+                    t["status"] = "abgesagt"
+                return [t], 1
+    return [], 0
+
+
+def q_calesita():
+    url = "https://www.calesitatango.si/milonga/"
+    termine, anzahl = [], 0
+    tage = ["ponedeljek", "torek", "sreda", "četrtek", "petek", "sobota", "nedelja"]
+    for m in re.finditer(r'<time class="eventItemTime" datetime="([\d-]+)">.*?<h3><a href="([^"]+)">(.*?)</a></h3>'
+                         r"\s*<p>(.*?)</p>", hole(url), re.S):
+        anzahl += 1
+        titel, text = einzeilig(m[3]), einzeilig(m[4])
+        d = re.search(r"(\d{1,2})\.(\d{1,2})\.(20\d\d)", titel)
+        uhr = re.search(r"Ura:\s*(\d\d?:\d\d)\s*-\s*(\d\d?:\d\d)", text)
+        if not d:
+            continue
+        tag = date(int(d[3]), int(d[2]), int(d[1]))
+        s, e = spanne(tag, uhr[1], uhr[2]) if uhr else (tag.isoformat(), None)
+        name = re.split(r"\s+[–-]\s+", titel)[0].title()
+        x = termin(name, "Milonga", s, e, ort="Studio Dancelife", adresse="Šmartinska 106, Ljubljana (BTC)",
+                   stadt="Ljubljana", kontakt="Calesita Tango, +386 40 755 696", url=m[2],
+                   preis=preis_erkennen(text))
+        if m[1] != tag.isoformat():
+            x["hinweise"].append("Datum prüfen: Der Titel nennt %d.%d.%d, das Datumsfeld der Seite "
+                                 "aber %s." % (tag.day, tag.month, tag.year, ".".join(
+                                     str(int(z)) for z in reversed(m[1].split("-")))))
+        wt = re.search("|".join(tage), titel.lower())
+        if wt and tage.index(wt[0]) != tag.weekday():
+            x["hinweise"].append("Datum prüfen: Der angegebene Wochentag passt nicht zum Datum.")
+        if x["hinweise"]:
+            x["status"] = "unbestaetigt"
+        termine.append(x)
+    return termine, anzahl
+
+
+def q_vijavaja():
+    url = "https://www.vija-vaja.org/"
+    t = als_text(hole(url))
+    basis = dict(ort="Vija Vaja", adresse="Dolenjska 43, Ljubljana", stadt="Ljubljana", url=url,
+                 kontakt="Irena Čugalj, +386 41 752 139, irenacugalj@gmail.com")
+    termine = []
+    m = re.search(r"tango praktike\s*\(([^)]*)\)", t, re.I)
+    for d in re.findall(r"(\d{1,2})\.(\d{1,2})\.(20\d\d)", m[1] if m else ""):
+        termine.append(termin("Tango-Praktika und Gesellschaftstanz", "Practica",
+                              date(int(d[2]), int(d[1]), int(d[0])).isoformat(),
+                              hinweise=["Die Quelle nennt keine Uhrzeit."], **basis))
+    m = re.search(r"DOBRNA TANGO VIKEND\s*(\d\d)\.(\d\d)\.\s*-\s*(\d\d)\.(\d\d)\.\s*(20\d\d)", t)
+    if m:
+        preis = re.search(r"Cena za paket[^.]*?(\d+\s*€[^.\n]*)", t)
+        termine.append(termin("Dobrna Tango Vikend", "Festival",
+                              date(int(m[5]), int(m[2]), int(m[1])).isoformat(),
+                              date(int(m[5]), int(m[4]), int(m[3])).isoformat(),
+                              **dict(basis, ort="Dobrna", adresse="Dobrna", stadt="Dobrna",
+                                     preis="120 € pro Person für Workshops und Milongas"
+                                     if preis and preis[1].startswith("120") else "",
+                                     beschreibung="Tango-Wochenende von Vija Vaja mit Workshops und Milongas.")))
+    anzahl = len(termine)
+    for name, tag, muster in (("Tango 1 (Fortsetzungskurs, Stufe 1)", 2, r"SREDA ob (\d\d)\.(\d\d)"),
+                              ("Tango 2 (Fortsetzungskurs, Stufe 2)", 0, r"PONEDELJEK ob (\d\d)\.(\d\d)"),
+                              ("Tango 3 (Fortgeschrittene)", 3, r"ČETRTEK ob (\d\d)\.(\d\d)")):
+        block = re.search(r"\n\s*TANGO %s\s*\n(.*?)(?=\n\s*(?:TANGO \d|DRUŽABNI PLES))" % name[6], t, re.S)
+        uhr = re.search(muster, block[1]) if block else None
+        if uhr:
+            termine += serie(name, "Kurs", tag, uhr[1] + ":" + uhr[2], None,
+                             preis="110 € für 8 Einheiten, 16 € einzeln" if "je 110€" in t else "", **basis)
+    return termine, anzahl
+
+
+def q_pingi():
+    url = "https://pingi.si/tango-argentino/"
+    t = als_text(hole(url))
+    basis = dict(ort="Plesna šola Pingi", stadt="Maribor", adresse="Ulica slovenske osamosvojitve 3, Maribor",
+                 kontakt="+386 2 250 8000, info@pingi.si", url=url,
+                 preis="90 € für 8 Einheiten" if re.search(r"€\s*90\s*/ 8 vaj", t) else "")
+    tage = {"PONEDELJEK": 0, "TOREK": 1, "SREDA": 2, "ČETRTEK": 3, "PETEK": 4, "SOBOTA": 5}
+    termine = []
+    for m in re.finditer(r"(NADALJEVALNI TEČAJ|ZAČETNI TEČAJ|KLUB)\s*Pričetek:\s*(\w+),\s*(\d+)\.\s*(\d+)\.\s*(20\d\d)"
+                         r"\s*(\d\d:\d\d)-(\d\d:\d\d)\s*([^\n]*)", t, re.I):
+        name = {"NADALJEVALNI TEČAJ": "Fortsetzungskurs", "ZAČETNI TEČAJ": "Anfängerkurs", "KLUB": "Klub"}[m[1].upper()]
+        beginn = date(int(m[5]), int(m[4]), int(m[3]))
+        if m[2].upper() in tage and beginn <= HEUTE < beginn + timedelta(days=300):
+            termine += serie("Tango Argentino " + name, "Kurs", tage[m[2].upper()], m[6], m[7],
+                             beschreibung="Kurs seit %d.%d.%d. Leitung: %s." % (
+                                 beginn.day, beginn.month, beginn.year, m[8].strip()), **basis)
+    return termine, len(termine)
+
+
+def q_tangosi():
+    termine, anzahl = [], 0
+    basis = dict(ort="Dijaški dom Tabor", adresse="Kotnikova ulica 4, Ljubljana", stadt="Ljubljana",
+                 kontakt="info@tango.si")
+    url = "https://tango.si/milonga-tabor/"
+    t = als_text(hole(url))
+    m = re.search(r"ob petkih med (\d\d?:\d\d) in (\d\d?:\d\d)", t)
+    if m:
+        anzahl += 1
+        termine += serie("Milonga Tabor", "Milonga", 4, m[1], m[2], url=url,
+                         preis="10 €, Mitglieder 8 €, Studierende 5 €"
+                         if re.search(r"8 € za člane\s*10 € za nečlane\s*5 €", t) else "",
+                         hinweis="Entfällt laut Quelle in den Schulferien und bei anderen Tango-Veranstaltungen.",
+                         **basis)
+    url = "https://tango.si/zacetni-tecaj/"
+    m = re.search(r"Tečaji potekajo ob petkih (\d\d?:\d\d)-(\d\d?:\d\d)", als_text(hole(url)))
+    if m:
+        anzahl += 1
+        termine += serie("Anfängerkurs Tango.si", "Kurs", 4, m[1], m[2], url=url, **basis)
+    return termine, anzahl
+
+
+def q_festivalito():
+    url = "https://www.milonguero.si/index.php?page=en"
+    t = als_text(hole(url))
+    m = re.search(r"Festivalito (20\d\d)\s*Rural\s*([A-Z][a-z]+) (\d+)\s*[–-]\s*(\d+)\s*(\S+), Slovenia", t)
+    if not m:
+        return [], 0
+    mon = MONATE[m[2].lower()]
+    return [termin("Festivalito Rural", "Festival", date(int(m[1]), mon, int(m[3])).isoformat(),
+                   date(int(m[1]), mon, int(m[4])).isoformat(), stadt=m[5], ort=m[5], url=url,
+                   kontakt="milonguero.si", beschreibung="Veranstaltet von Alja, Sašo und Blaž.")], 1
+
+
+def q_medialuna():
+    """Sammelkalender für Festivals, Marathons und Encuentros."""
+    termine, anzahl = [], 0
+    for land in ("si", "at"):
+        url = "https://agenda.medialuna.org/en/events/pays/" + land
+        t = als_text(hole(url))
+        for m in re.finditer(r"([^\n]+)\n(?:([^\n]+)\n)?(20\d\d-\d\d-\d\d)(?: → (20\d\d-\d\d-\d\d))? · ([^,\n]+), (SI|AT)"
+                             r"(?:\n(?!Source)[^\n]+)?(?:\nSource ?: ?([^\n]+))?", t):
+            anzahl += 1
+            if m[6] == "AT" and region(m[5]) not in ("Graz", "Steiermark außerhalb von Graz"):
+                continue
+            termine.append(termin(m[1].strip(), "Festival", m[3], m[4], stadt=m[5].strip(), ort=m[5].strip(),
+                                  url=url, status="unbestaetigt", beschreibung=(m[2] or "").replace("Other", ""),
+                                  hinweise=["Nur aus einem Sammelkalender (%s), nicht beim Veranstalter geprüft."
+                                            % (m[7] or "medialuna").strip()]))
+    return termine, anzahl
+
+
+def gutegeschichte_lesen(url, t):
+    """Liest eine Veranstaltungsseite des Vereins Gute Geschichte (Kapfenberg)."""
+    titel = re.search(r"\n([^\n]*Tango[^\n]*)\n", t, re.I)
+    titel = titel[1].strip() if titel else "Tango Argentino"
+    jahr = re.search(r"\n(\d\d)\.(\d\d)\.(20\d\d) (\d\d:\d\d) - (\d\d:\d\d)", t)
+    if not jahr:
+        return []
+    kontakt = re.search(r"Anmeldung[^\n]*?bei ([^\n]+)", t)
+    preis = re.search(r"Teilnahmekosten:\s*([^\n]+)", t)
+    liste = re.search(r"Termine:\s*([^\n]+)", t)
+    tage = re.findall(r"(\d\d)\.(\d\d)\.", liste[1]) if liste else [(jahr[1], jahr[2])]
+    termine, j, vor = [], int(jahr[3]), int(jahr[2])
+    for nr, (tag, mon) in enumerate(tage, 1):
+        if int(mon) < vor:
+            j += 1
+        vor = int(mon)
+        s, e = spanne(date(j, int(mon), int(tag)), jahr[4], jahr[5])
+        zusatz = " – Einheit %d/%d" % (nr, len(tage)) if len(tage) > 1 else ""
+        termine.append(termin(titel + zusatz, art_erkennen(titel, "Kurs"), s, e, stadt="Kapfenberg",
+                              ort="Gute Geschichte Raum, ece Kapfenberg", url=url,
+                              adresse="Wiener Straße 35a, 8605 Kapfenberg",
+                              kontakt=kontakt[1].replace(" unter", ",") if kontakt else "",
+                              preis=preis[1] if preis else ""))
+    return termine
+
+
+def q_gutegeschichte():
+    seite = hole("https://gute-geschichte.at/events/")
+    alle = set(re.findall(r'https://gute-geschichte\.at/events/[a-z0-9-]+/', seite))
+    termine = []
+    for url in sorted(u for u in alle if "tango" in u):
+        termine += gutegeschichte_lesen(url, als_text(hole(url)))
+    return termine, len(alle)
+
+
+QUELLEN = [  # Reihenfolge = Vorrang beim Zusammenführen doppelter Einträge
+    ("donchev", "Tanzschule Donchev, Graz", "https://donchev.at/calendar", q_donchev),
+    ("tangofestival", "Ljubljana Tango Festival", "https://tangofestival.si/EN", q_tangofestival),
+    ("festivalito", "Festivalito Rural, Veržej", "https://www.milonguero.si/index.php?page=en", q_festivalito),
+    ("milonguita", "La Milonguita, Ljubljana", "https://tangodjalenka.eu/la-milonguita/", q_milonguita),
+    ("calesita", "Calesita Tango, Ljubljana", "https://www.calesitatango.si/milonga/", q_calesita),
+    ("tangosi", "Tango.si, Ljubljana", "https://tango.si/milonga-tabor/", q_tangosi),
+    ("vijavaja", "Vija Vaja, Ljubljana und Dobrna", "https://www.vija-vaja.org/", q_vijavaja),
+    ("matango", "MaTango, Maribor (iCal)", "https://www.matango.si/", q_matango),
+    ("pingi", "Plesna šola Pingi, Maribor", "https://pingi.si/tango-argentino/", q_pingi),
+    ("gutegeschichte", "Gute Geschichte, Kapfenberg", "https://gute-geschichte.at/events/", q_gutegeschichte),
+    ("tangograz", "Tango Graz, Kalender (iCal)", "https://tango-graz.at/veranstaltungskalender/", q_tangograz),
+    ("tangodanza", "Tangodanza, Steiermark", "https://www.tangodanza.de/tanztermine.php", q_tangodanza),
+    ("medialuna", "Media Luna, Festivalkalender", "https://agenda.medialuna.org/en/events/pays/si", q_medialuna),
+]
+
+# Diese Seiten untersagen die Weiterverwendung ohne Zustimmung (Impressum bzw. Legal notices).
+# Sie fehlen in der öffentlichen Fassung und werden dort nur verlinkt.
+NUR_PRIVAT = ("tangodanza", "medialuna")
+
+# Seiten ohne auslesbare Termine: Es wird nur angezeigt, wenn sich der Text ändert.
+BEOBACHTET = [
+    ("Tango Objem Celje", "https://www.tangoembracecelje.si/"),
+    ("Milonguero?Sí!, Celje", "https://www.milonguero.si/index.php?page=sl-celje"),
+    ("MaTango, Aktuelles (Maribor)", "https://www.matango.si/"),
+    ("Tango.si, Workshops (Ljubljana)", "https://tango.si/dogodki/"),
+    ("Tango Graz, Infos", "https://tango-graz.at/rund-um-den-tango/"),
+]
+
+# Facebook wird bewusst nicht ausgelesen, nur zum Nachsehen verlinkt.
+FACEBOOK = [
+    ("Graz", "Tango-Baustelle", "https://www.facebook.com/TangoBaustelle"),
+    ("Graz", "Tango GRAZioso", "https://www.facebook.com/TangoGRAZioso"),
+    ("Graz", "Tanzschule Iliyan Donchev", "https://www.facebook.com/TanzschuleIliyanDonchev/events"),
+    ("Kapfenberg", "Gute Geschichte", "https://www.facebook.com/profile.php?id=61569878207474"),
+    ("Maribor", "MaTango", "https://www.facebook.com/MaTango.si/"),
+    ("Maribor", "Plesna šola Pingi", "https://www.facebook.com/pingislovenia"),
+    ("Celje", "Tango Objem Celje (Gruppe)", "https://www.facebook.com/groups/626272809734589"),
+    ("Celje", "Milonguero?Sí!", "https://www.facebook.com/milonguerosi.celje"),
+    ("Ljubljana", "Calesita Tango", "https://www.facebook.com/tangoljubljana/"),
+    ("Ljubljana", "Tango.si", "https://www.facebook.com/www.tango.si/"),
+    ("Ljubljana", "Tango DJ Alenka (La Milonguita)", "https://www.facebook.com/TangoDJAlenka"),
+    ("Ljubljana", "Vija Vaja", "https://www.facebook.com/vijavajatangodance"),
+    ("Ljubljana", "Ljubljana Tango Festival", "https://www.facebook.com/Ljubljana.Tango.Festival/"),
+]
+
+
+# ------------------------------------------------------------ Zusammenführen
+
+FUELLWOERTER = set("tango argentino mit und the der die das in im de del la el slovenia international "
+                   "ljubljana graz rural".split())
+
+
+def woerter(titel):
+    w = {x for x in re.findall(r"\w+", ohne_akzente(titel)) if not re.fullmatch(r"(20\d\d|\d+(th|st|nd|rd))", x)}
+    return (w - FUELLWOERTER) or w
+
+
+def ist_gleich(a, b):
+    if region(a["stadt"]) != region(b["stadt"]):
+        return False
+    wa, wb = woerter(a["titel"]), woerter(b["titel"])
+    if a["art"] == b["art"] == "Festival" and len(a["start"]) == len(b["start"]) == 10:
+        ueberlappt = a["start"] <= (b["ende"] or b["start"]) and b["start"] <= (a["ende"] or a["start"])
+        return ueberlappt and bool(wa & wb)
+    if a["start"][:10] != b["start"][:10] or "Kurs" in (a["art"], b["art"]):
+        return False
+    if len(a["start"]) > 10 and len(b["start"]) > 10:
+        diff = datetime.fromisoformat(a["start"]) - datetime.fromisoformat(b["start"])
+        if abs(diff) > timedelta(hours=1):
+            return False
+    return wa <= wb or wb <= wa
+
+
+def de_datum(s):
+    return "%d.%d.%s" % (int(s[8:10]), int(s[5:7]), s[:4]) + (" " + s[11:] if len(s) > 10 else "")
+
+
+def zusammenfuehren(gruppen):
+    """gruppen: Liste (Quellenname, Termine) nach Vorrang geordnet."""
+    ergebnis = []
+    for name, termine in gruppen:
+        for t in termine:
+            t = dict(t, hinweise=list(t["hinweise"]), quellen=[{"name": name, "url": t["url"]}])
+            treffer = next((x for x in ergebnis if ist_gleich(x, t)), None)
+            if not treffer:
+                ergebnis.append(t)
+                continue
+            if t["start"] != treffer["start"] or (len(t["start"]) == 10 and t["ende"] != treffer["ende"]):
+                bis = " bis " + de_datum(t["ende"]) if t["ende"] and len(t["start"]) == 10 else ""
+                treffer["hinweise"].append("Abweichende Angabe bei %s: %s%s." % (name, de_datum(t["start"]), bis))
+            for feld in ("ort", "adresse", "kontakt", "preis", "ende"):
+                if not treffer[feld]:
+                    treffer[feld] = t[feld]
+            if t["beschreibung"] and t["beschreibung"] not in treffer["beschreibung"]:
+                treffer["beschreibung"] = (treffer["beschreibung"] + "\n" + t["beschreibung"]).strip()
+            if len(t["titel"]) > len(treffer["titel"]):
+                treffer["titel"] = t["titel"]
+            if "abgesagt" in (t["status"], treffer["status"]) and t["status"] != treffer["status"]:
+                treffer["hinweise"].append("Achtung: Eine Quelle meldet diesen Termin als abgesagt.")
+            elif treffer["status"] == "unbestaetigt" and t["status"] == "laut_quelle":
+                treffer["status"] = "laut_quelle"
+            if name not in [q["name"] for q in treffer["quellen"]]:
+                treffer["quellen"].append({"name": name, "url": t["url"]})
+    orte = {}
+    for t in ergebnis:
+        if t["ort"]:
+            orte.setdefault((t["titel"], t["stadt"]), set()).add((t["ort"], t["adresse"]))
+    for t in ergebnis:
+        bekannt = orte.get((t["titel"], t["stadt"]), ())
+        if not t["ort"] and len(bekannt) == 1:
+            t["ort"], t["adresse"] = next(iter(bekannt))
+            t["hinweise"].append("Ort in der Quelle nicht angegeben, übernommen von gleichnamigen Terminen.")
+        elif not t["ort"]:
+            t["hinweise"].append("Die Quelle nennt keinen genauen Ort.")
+        t.pop("url", None)
+        t["region"] = region(t["stadt"])
+        t["hinweise"] = list(dict.fromkeys(t["hinweise"]))
+        t["id"] = hashlib.md5((t["start"] + t["titel"] + t["stadt"]).encode()).hexdigest()[:10]
+    return sorted(ergebnis, key=lambda t: (t["start"], t["titel"]))
+
+
+def manuell_lesen(meldungen):
+    try:
+        with open(MANUELL, encoding="utf-8") as f:
+            eintraege = json.load(f).get("termine", [])
+    except FileNotFoundError:
+        return []
+    except (ValueError, AttributeError) as fehler:
+        meldungen.append("manuell.json ist fehlerhaft und wurde übersprungen: %s" % fehler)
+        return []
+    gut = []
+    for nr, e in enumerate(eintraege, 1):
+        try:
+            for feld in ("start", "ende"):
+                if e.get(feld):
+                    datetime.fromisoformat(e[feld])
+            t = termin(e["titel"], e.get("art") or art_erkennen(e["titel"]), e["start"])
+            t.update({k: v for k, v in e.items() if k in t and v is not None})
+            if t["status"] not in ("laut_quelle", "unbestaetigt", "abgesagt"):
+                raise ValueError("unbekannter Status " + str(t["status"]))
+            t["hinweise"] = list(t["hinweise"])
+            gut.append(t)
+        except (KeyError, TypeError, ValueError) as fehler:
+            meldungen.append("manuell.json, Eintrag %d wurde übersprungen: %s" % (nr, fehler))
+    return gut
+
+
+# ----------------------------------------------------------------- Hauptteil
+
+def schreibe(pfad, text):
+    """Erst vollständig schreiben, dann ersetzen: So bleibt nie eine halbe Datei zurück."""
+    tmp = pfad + ".neu"
+    with open(tmp, "w", encoding="utf-8") as f:
+        f.write(text)
+    os.replace(tmp, pfad)
+
+
+def abrufen(quelle):
+    schluessel, _, _, funktion = quelle
+    try:
+        termine, anzahl = funktion()
+        if not anzahl:
+            raise ValueError("Seite erreichbar, aber keine Termine erkannt (vermutlich umgebaut)")
+        return schluessel, termine, None
+    except Exception as fehler:
+        return schluessel, None, "%s: %s" % (type(fehler).__name__, fehler)
+
+
+def fuer_alle(t):
+    """Nur Eckdaten behalten: keine fremden Texte, keine Kontaktdaten."""
+    def ohne_kontakt(x):
+        return re.sub(r"\S+@\S+|(?:\+|\b00?)\d[\d /-]{6,}\d", "", x).strip(" ,;")
+    t = dict(t, beschreibung="", kontakt="", hinweise=[ohne_kontakt(h) for h in t["hinweise"]])
+    for feld in ("titel", "ort", "adresse", "preis"):
+        t[feld] = ohne_kontakt(t[feld])
+    t["preis"] = t["preis"].replace("siehe Beschreibung", "siehe Quelle")
+    return t
+
+
+def beobachten(eintrag, alt):
+    name, url = eintrag
+    neu = dict(alt or {}, name=name, url=url)
+    try:
+        summe = hashlib.sha256(re.sub(r"\s+", " ", als_text(hole(url))).encode()).hexdigest()
+        if neu.get("summe") and neu["summe"] != summe:
+            neu["geaendert"] = HEUTE.isoformat()
+        neu.update(summe=summe, fehler=None)
+    except Exception as fehler:
+        neu["fehler"] = "%s: %s" % (type(fehler).__name__, fehler)
+    return neu
+
+
+def main():
+    jetzt = datetime.now().strftime("%Y-%m-%dT%H:%M")
+    meldungen = []
+    try:
+        with open(DATEN, encoding="utf-8") as f:
+            stand = json.load(f)
+    except FileNotFoundError:
+        stand = {}
+    except ValueError:
+        meldungen.append("daten.json war beschädigt, ältere Daten fehlen.")
+        stand = {}
+    alt = stand.get("quellen", {})
+    CACHE.update(stand.get("cache", {}))
+
+    aktiv = [q for q in QUELLEN if not (OEFFENTLICH and q[0] in NUR_PRIVAT)]
+    with ThreadPoolExecutor(6) as pool:
+        ergebnisse = list(pool.map(abrufen, aktiv))
+        beobachtet = list(pool.map(lambda b: beobachten(b, stand.get("beobachtet", {}).get(b[1])), BEOBACHTET))
+
+    quellen, gruppen, anzeige = {}, [], []
+    manuell = manuell_lesen(meldungen)
+    if manuell:
+        gruppen.append(("Von Hand eingetragen", manuell))
+    for (schluessel, name, url, _), (_, termine, fehler) in zip(aktiv, ergebnisse):
+        eintrag = dict(alt.get(schluessel, {}))
+        if fehler is None:
+            eintrag = {"termine": termine, "stand": jetzt}
+        eintrag["fehler"] = fehler
+        if OEFFENTLICH:                  # auch daten.json liegt öffentlich im Projekt
+            eintrag["termine"] = [fuer_alle(t) for t in eintrag.get("termine", [])]
+        quellen[schluessel] = eintrag
+        bereich = [t for t in eintrag.get("termine", [])
+                   if (t["ende"] or t["start"])[:10] >= AB.isoformat() and t["start"][:10] <= BIS.isoformat()]
+        gruppen.append((name, bereich))
+        kommend = sum((t["ende"] or t["start"])[:10] >= HEUTE.isoformat() for t in bereich)
+        anzeige.append({"name": name, "url": url, "stand": eintrag.get("stand"), "fehler": fehler, "kommend": kommend})
+        print("%-34s %4d kommende Termine  %s" % (name, kommend, "FEHLER " + fehler if fehler else "ok"))
+
+    termine = zusammenfuehren(gruppen)
+    cache_ab = (HEUTE - timedelta(days=30)).isoformat()
+    schreibe(DATEN, json.dumps({
+        "quellen": quellen, "beobachtet": {b["url"]: b for b in beobachtet},
+        "cache": {k: v for k, v in CACHE.items() if v["stand"] >= cache_ab and not OEFFENTLICH}}, ensure_ascii=False, indent=1))
+
+    seite = {"abruf": os.environ.get("TANGO_ABRUF", "/aktualisieren"), "erstellt": jetzt, "termine": termine, "quellen": anzeige, "meldungen": meldungen,
+             "beobachtet": [{k: b.get(k) for k in ("name", "url", "geaendert", "fehler")} for b in beobachtet],
+             "facebook": [{"stadt": s, "name": n, "url": u} for s, n, u in FACEBOOK]}
+    if OEFFENTLICH:
+        seite["oeffentlich"] = [{"name": n, "url": u} for k, n, u, _ in QUELLEN if k in NUR_PRIVAT]
+        try:
+            with open(BETREIBER, encoding="utf-8") as f:
+                seite["betreiber"] = " ".join(z.strip() for z in f if z.strip() and not z.startswith("#"))
+        except FileNotFoundError:
+            pass
+    with open(VORLAGE, encoding="utf-8") as f:
+        vorlage = f.read()
+    if "/*DATEN*/null" not in vorlage:
+        raise SystemExit("vorlage.html enthält die Stelle /*DATEN*/null nicht mehr.")
+    schreibe(AUSGABE, vorlage.replace(
+        "/*DATEN*/null", json.dumps(seite, ensure_ascii=False).replace("<", "\\u003c"), 1))
+    for m in meldungen:
+        print("Hinweis:", m)
+    print("%s: %d Termine in kalender.html, %d Quellen mit Fehler" % (
+        jetzt, len(termine), sum(bool(q["fehler"]) for q in anzeige)))
+
+
+if __name__ == "__main__":
+    sys.exit(main())

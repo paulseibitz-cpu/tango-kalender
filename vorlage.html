@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-title" content="Tango">
+<title>Tango-Kalender Steiermark und Slowenien</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --grund: #f5f6f4; --flaeche: #ffffff; --tinte: #1d2422; --leise: #5b6662; --linie: #d9deda;
+  --akzent: #8f1d3f; --auf-akzent: #ffffff; --warn-grund: #fdf1d6; --warn-tinte: #6b4700;
+  --milonga: #8f1d3f; --practica: #0f6b6b; --kurs: #3b5b92; --workshop: #96590a;
+  --festival: #6a3d9a; --konzert: #2f6f36; --show: #a83279; --sonstiges: #5f6864;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --grund: #151a19; --flaeche: #1e2523; --tinte: #e8ecea; --leise: #a3aeaa; --linie: #35403c;
+    --akzent: #ec8ba6; --auf-akzent: #2a0a14; --warn-grund: #3a2e12; --warn-tinte: #f3d48d;
+    --milonga: #ec8ba6; --practica: #6cc9c5; --kurs: #9db8ea; --workshop: #e6b066;
+    --festival: #c6a4ec; --konzert: #8fce96; --show: #ee9ccb; --sonstiges: #b0bab6;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--grund); color: var(--tinte);
+  font: 16px/1.5 "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+main, header { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 28px; }
+h1 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 4px; letter-spacing: -.01em; text-wrap: balance; }
+h2 { font-size: 1.2rem; margin: 0; }
+h3 { font-size: 1rem; margin: 20px 0 6px; }
+p { margin: 0 0 8px; }
+a { color: var(--akzent); }
+#legende { margin-top: 8px; }
+.leise { color: var(--leise); font-size: .9rem; }
+button, select, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--akzent); outline-offset: 2px; }
+.knopf, select, input[type=search] { background: var(--flaeche); border: 1px solid var(--linie);
+  border-radius: 6px; padding: 7px 12px; min-height: 40px; }
+a.knopf { text-decoration: none; display: inline-flex; align-items: center; }
+.knopf:hover { border-color: var(--leise); }
+.knopf[aria-pressed=true] { background: var(--akzent); color: var(--auf-akzent); border-color: var(--akzent); }
+.stand { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 10px; }
+.haupt { background: var(--akzent); color: var(--auf-akzent); border-color: var(--akzent); }
+.haupt:disabled { opacity: .6; cursor: progress; }
+.hinweis { background: var(--warn-grund); color: var(--warn-tinte); border-radius: 6px; padding: 10px 14px; margin: 12px 0; }
+.hinweis a { color: inherit; }
+.leiste { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 16px 0 10px; }
+.leiste h2 { min-width: 11.5rem; padding: 0 4px; }
+.leiste .rechts { margin-left: auto; display: flex; gap: 8px; }
+.arten { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.arten button { border: 1px solid var(--linie); background: var(--flaeche); border-radius: 999px;
+  padding: 5px 13px; min-height: 36px; display: inline-flex; align-items: center; gap: 7px; }
+.arten button[aria-pressed=false] { opacity: .55; text-decoration: line-through; }
+.punkt { width: 10px; height: 10px; border-radius: 50%; background: var(--farbe); flex: none; }
+#suche { width: 270px; }
+.schalter { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; }
+.schalter input { width: 18px; height: 18px; accent-color: var(--akzent); }
+
+.gitter { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 1px;
+  background: var(--linie); border: 1px solid var(--linie); border-radius: 8px; overflow: hidden; }
+.wt { background: var(--grund); padding: 6px 8px; font-size: .85rem; color: var(--leise); }
+.tag { background: var(--flaeche); min-height: 122px; padding: 4px; min-width: 0; }
+.tag.fremd { background: var(--grund); }
+.tag.fremd .zahl { color: var(--leise); }
+.zahl { border: 0; background: none; padding: 2px 6px; border-radius: 5px; font-variant-numeric: tabular-nums; }
+.zahl:hover { background: var(--grund); }
+.heute .zahl { background: var(--akzent); color: var(--auf-akzent); }
+.ev { display: block; width: 100%; text-align: left; border: 0; border-radius: 4px; padding: 2px 6px; margin-top: 3px;
+  font-size: .8rem; line-height: 1.35; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  background: color-mix(in srgb, var(--farbe) 13%, var(--flaeche)); color: var(--tinte); }
+.ev:hover { background: color-mix(in srgb, var(--farbe) 26%, var(--flaeche)); }
+.ev b { color: var(--farbe); font-weight: 600; font-variant-numeric: tabular-nums; }
+.ev.unbestaetigt { background: none; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--farbe) 45%, var(--flaeche)); }
+.abgesagt .name { text-decoration: line-through; }
+.mehr { border: 0; background: none; color: var(--leise); font-size: .8rem; padding: 3px 6px; }
+.punkte { display: none; }
+
+.liste { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 8px; }
+.listentag { padding: 12px 16px; border-top: 1px solid var(--linie); display: grid; grid-template-columns: 9rem 1fr; gap: 4px 16px; }
+.listentag:first-child { border-top: 0; }
+.listentag > h3 { margin: 6px 0; }
+.zeile { display: grid; grid-template-columns: 6.6rem 1fr auto; gap: 2px 12px; width: 100%; text-align: left;
+  border: 0; background: none; padding: 6px 8px; border-radius: 6px; }
+.zeile:hover { background: var(--grund); }
+.zeile .uhr { font-variant-numeric: tabular-nums; color: var(--leise); }
+.zeile .wo { color: var(--leise); font-size: .9rem; }
+.marke { font-size: .82rem; color: var(--farbe); white-space: nowrap; }
+.unsicher { font-size: .82rem; color: var(--warn-tinte); background: var(--warn-grund); border-radius: 4px; padding: 1px 7px; }
+.leer { padding: 28px 16px; color: var(--leise); }
+
+details { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 8px; margin: 14px 0; padding: 0 16px; }
+summary { cursor: pointer; padding: 13px 0; font-weight: 600; }
+details > div { padding-bottom: 14px; }
+.tabelle { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+th, td { text-align: left; padding: 7px 14px 7px 0; border-top: 1px solid var(--linie); vertical-align: top; }
+th { color: var(--leise); font-weight: 500; border-top: 0; }
+td.zahlspalte { font-variant-numeric: tabular-nums; }
+.fb { columns: 3 240px; padding: 0; list-style: none; margin: 8px 0 0; }
+.fb li { break-inside: avoid; padding: 4px 0; }
+
+dialog { border: 0; border-radius: 10px; background: var(--flaeche); color: var(--tinte); padding: 0;
+  width: min(620px, calc(100vw - 24px)); max-height: calc(100vh - 32px); box-shadow: 0 18px 60px rgb(0 0 0 / .35); }
+dialog::backdrop { background: rgb(10 16 14 / .5); }
+.inhalt { padding: 20px 24px 24px; }
+.kopf { display: flex; gap: 12px; align-items: flex-start; justify-content: space-between; margin-bottom: 8px; }
+.kopf h2 { font-size: 1.35rem; line-height: 1.25; overflow-wrap: anywhere; }
+dl { display: grid; grid-template-columns: 7rem 1fr; gap: 7px 14px; margin: 14px 0 0; }
+dt { color: var(--leise); }
+dd { margin: 0; overflow-wrap: anywhere; white-space: pre-line; }
+footer { padding: 6px 0 40px; }
+
+@media (max-width: 760px) {
+  main, header { padding-left: 12px; padding-right: 12px; }
+  .leiste h2 { min-width: 0; flex: 1; text-align: center; }
+  .leiste .rechts { margin-left: 0; width: 100%; }
+  .leiste .rechts .knopf { flex: 1; }
+  .leiste select, .leiste input[type=search] { flex: 1 1 100%; width: 100%; }
+  .tag { min-height: 58px; text-align: center; }
+  .tag .ev, .tag .mehr { display: none; }
+  .zahl { min-height: 40px; width: 100%; }
+  .punkte { display: flex; gap: 3px; justify-content: center; flex-wrap: wrap; }
+  .punkte .punkt { width: 7px; height: 7px; }
+  .wt { padding: 6px 2px; text-align: center; }
+  .listentag { grid-template-columns: 1fr; padding: 10px 8px; }
+  .listentag > h3 { margin: 4px 8px; }
+  .zeile { grid-template-columns: 1fr auto; }
+  .zeile .uhr { grid-column: 1 / -1; }
+  dl { grid-template-columns: 1fr; gap: 0; }
+  dd { margin-bottom: 8px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Tango-Kalender Steiermark und Slowenien</h1>
+  <div class="stand"><button class="knopf haupt" id="aktualisieren">Daten aktualisieren</button>
+    <span class="leise" id="stand"></span></div>
+  <div id="laufmeldung" role="status"></div>
+  <div id="meldungen" role="status"></div>
+</header>
+<main>
+  <div class="leiste">
+    <button class="knopf" id="zurueck" aria-label="Vorheriger Monat">←</button>
+    <h2 id="monat" aria-live="polite"></h2>
+    <button class="knopf" id="vor" aria-label="Nächster Monat">→</button>
+    <button class="knopf" id="heute">Heute</button>
+    <div class="rechts">
+      <button class="knopf" id="ansicht-monat" aria-pressed="true">Monat</button>
+      <button class="knopf" id="ansicht-liste" aria-pressed="false">Liste</button>
+    </div>
+  </div>
+  <div class="leiste">
+    <select id="region" aria-label="Region"><option value="">Alle Regionen</option></select>
+    <input type="search" id="suche" placeholder="Titel, Ort oder DJ suchen" aria-label="Suche">
+    <label class="schalter"><input type="checkbox" id="unbestaetigt" checked> Unbestätigte Termine zeigen</label>
+  </div>
+  <div class="arten" id="arten" role="group" aria-label="Arten von Veranstaltungen"></div>
+  <div id="kalender"></div>
+  <p class="leise" id="legende">Nur umrandete Einträge sind unbestätigt: Sie sind aus Wochenplänen hochgerechnet oder stehen nur in Sammelkalendern.</p>
+
+  <details id="fb-bereich">
+    <summary>Facebook-Seiten zum Nachsehen</summary>
+    <div>
+      <p>Facebook wird nicht automatisch ausgelesen. Kurzfristige Termine und Absagen stehen oft nur dort.
+      <span id="eintragen">Was du findest, kannst du in <code>manuell.json</code> eintragen.</span></p>
+      <ul class="fb" id="facebook"></ul>
+    </div>
+  </details>
+  <details id="q-bereich">
+    <summary>Quellen und ihr Stand</summary>
+    <div>
+      <div class="tabelle"><table><thead><tr><th>Quelle</th><th>Kommende Termine</th><th>Zuletzt gelesen</th><th>Zustand</th></tr></thead>
+      <tbody id="quellen"></tbody></table></div>
+      <h3>Beobachtete Seiten</h3>
+      <p class="leise">Diese Seiten haben keine verlässlich auslesbaren Termine. Hier steht nur, ob sich ihr Text geändert hat.</p>
+      <ul class="fb" id="beobachtet"></ul>
+    </div>
+  </details>
+  <footer class="leise"><p id="weitere"></p>Alle Angaben stammen aus den verlinkten Quellen und sind ohne Gewähr. Bitte vor einer längeren Anfahrt beim Veranstalter nachsehen.<p id="betreiber"></p></footer>
+</main>
+<dialog id="fenster" aria-labelledby="fenster-titel"><div class="inhalt" id="fenster-inhalt"></div></dialog>
+
+<script>
+"use strict";
+const DATEN = /*DATEN*/null;
+const MONATE = ["Jänner","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
+const TAGE = ["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
+const ARTEN = ["Milonga","Practica","Kurs","Workshop","Festival","Konzert","Show","Sonstiges"];
+const REGIONEN = ["Graz","Steiermark außerhalb von Graz","Maribor","Celje und Umgebung","Ljubljana","Übriges Slowenien"];
+const $ = id => document.getElementById(id);
+
+function el(name, eigenschaften = {}, ...kinder) {
+  const e = document.createElement(name);
+  for (const [k, v] of Object.entries(eigenschaften)) {
+    if (k === "class") e.className = v;
+    else if (k === "farbe") e.style.setProperty("--farbe", `var(--${v.toLowerCase()})`);
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else if (v !== null && v !== undefined) e.setAttribute(k, v);
+  }
+  e.append(...kinder.filter(k => k !== null && k !== undefined));
+  return e;
+}
+const link = (url, text) => /^https?:\/\//.test(url || "")
+  ? el("a", {href: url, target: "_blank", rel: "noopener noreferrer"}, text) : document.createTextNode(text);
+const schluessel = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+const alsDatum = s => new Date(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10));
+const langesDatum = s => { const d = alsDatum(s); return `${TAGE[d.getDay()]}, ${d.getDate()}. ${MONATE[d.getMonth()]} ${d.getFullYear()}`; };
+const uhr = s => s && s.length > 10 ? s.slice(11, 16) : "";
+
+const HEUTE = schluessel(new Date());
+let monat = new Date(new Date().getFullYear(), new Date().getMonth(), 1);
+let ansicht = window.innerWidth < 760 ? "liste" : "monat";
+const aktiveArten = new Set(ARTEN);
+
+/* Mehrtägige Veranstaltungen ohne Uhrzeit laufen über alle Tage; ein Ende nach Mitternacht zählt zum Starttag. */
+function tageVon(t) {
+  const erster = t.start.slice(0, 10);
+  if (t.start.length > 10 || !t.ende) return [erster];
+  const tage = [];
+  for (let d = alsDatum(erster); schluessel(d) <= t.ende && tage.length < 31; d.setDate(d.getDate() + 1)) tage.push(schluessel(d));
+  return tage;
+}
+
+function gefiltert() {
+  const r = $("region").value, q = $("suche").value.trim().toLowerCase(), u = $("unbestaetigt").checked;
+  return DATEN.termine.filter(t => aktiveArten.has(t.art) && (!r || t.region === r) && (u || t.status !== "unbestaetigt") &&
+    (!q || [t.titel, t.ort, t.adresse, t.stadt, t.beschreibung].join(" ").toLowerCase().includes(q)));
+}
+
+function nachTagen() {
+  const m = new Map();
+  for (const t of gefiltert()) for (const tag of tageVon(t)) { if (!m.has(tag)) m.set(tag, []); m.get(tag).push(t); }
+  return m;
+}
+
+function eintragKlein(t) {
+  const vorne = uhr(t.start);
+  return el("button", {class: `ev ${t.status}`, farbe: t.art, title: `${t.titel}, ${t.stadt}`, onclick: () => zeigeTermin(t)},
+    vorne ? el("b", {}, vorne + " ") : null, el("span", {class: "name"}, t.titel));
+}
+
+function zeile(t) {
+  const zeit = uhr(t.start) ? uhr(t.start) + (uhr(t.ende) ? "–" + uhr(t.ende) : "") : t.ende ? "mehrtägig" : "ohne Uhrzeit";
+  const wo = [t.ort, t.stadt].filter((x, i, a) => x && a.indexOf(x) === i).join(", ");
+  return el("button", {class: `zeile ${t.status}`, farbe: t.art, onclick: () => zeigeTermin(t)},
+    el("span", {class: "uhr"}, zeit),
+    el("span", {}, el("span", {class: "name"}, t.titel), " ", zustand(t), el("br"), el("span", {class: "wo"}, wo)),
+    el("span", {class: "marke"}, t.art));
+}
+const zustand = t => t.status === "abgesagt" ? el("span", {class: "unsicher"}, "abgesagt")
+  : t.status === "unbestaetigt" ? el("span", {class: "unsicher"}, "unbestätigt")
+  : t.hinweise.some(h => /prüfen|Achtung|Abweichend/.test(h)) ? el("span", {class: "unsicher"}, "Angaben prüfen") : null;
+
+function zeichneMonat(ziel) {
+  const tage = nachTagen(), gitter = el("div", {class: "gitter"});
+  for (const n of ["Mo","Di","Mi","Do","Fr","Sa","So"]) gitter.append(el("div", {class: "wt"}, n));
+  const d = new Date(monat); d.setDate(1 - (d.getDay() + 6) % 7);
+  do {
+    for (let i = 0; i < 7; i++) {
+      const k = schluessel(d), liste = tage.get(k) || [], platz = liste.length > 5 ? 4 : 5;
+      const zelle = el("div", {class: "tag" + (d.getMonth() !== monat.getMonth() ? " fremd" : "") + (k === HEUTE ? " heute" : "")},
+        el("button", {class: "zahl", onclick: () => zeigeTag(k, liste),
+          "aria-label": `${langesDatum(k)}, ${liste.length} ${liste.length === 1 ? "Termin" : "Termine"}`}, String(d.getDate())));
+      liste.slice(0, platz).forEach(t => zelle.append(eintragKlein(t)));
+      if (liste.length > platz) zelle.append(el("button", {class: "mehr", onclick: () => zeigeTag(k, liste)}, `+ ${liste.length - platz} weitere`));
+      zelle.append(el("div", {class: "punkte"}, ...liste.slice(0, 6).map(t => el("span", {class: "punkt", farbe: t.art}))));
+      gitter.append(zelle);
+      d.setDate(d.getDate() + 1);
+    }
+  } while (d.getMonth() === monat.getMonth());
+  ziel.append(gitter);
+}
+
+function zeichneListe(ziel) {
+  const praefix = schluessel(monat).slice(0, 7), kasten = el("div", {class: "liste"});
+  const tage = [...nachTagen()].filter(([k]) => k.startsWith(praefix) && (k >= HEUTE || praefix < HEUTE.slice(0, 7))).sort((a, b) => a[0] < b[0] ? -1 : 1);
+  for (const [k, liste] of tage) {
+    const d = alsDatum(k);
+    kasten.append(el("section", {class: "listentag"},
+      el("h3", {}, `${TAGE[d.getDay()].slice(0, 2)}, ${d.getDate()}. ${MONATE[d.getMonth()]}`), el("div", {}, ...liste.map(zeile))));
+  }
+  if (!tage.length) kasten.append(el("p", {class: "leer"}, "Keine Termine für diese Auswahl. Ein anderer Monat oder weniger Filter helfen vielleicht weiter."));
+  ziel.append(kasten);
+}
+
+function zeichne() {
+  $("monat").textContent = `${MONATE[monat.getMonth()]} ${monat.getFullYear()}`;
+  $("ansicht-monat").setAttribute("aria-pressed", ansicht === "monat");
+  $("ansicht-liste").setAttribute("aria-pressed", ansicht === "liste");
+  $("legende").hidden = ansicht !== "monat" || window.innerWidth < 760;
+  const ziel = $("kalender"); ziel.replaceChildren();
+  (ansicht === "monat" ? zeichneMonat : zeichneListe)(ziel);
+}
+
+function oeffne(titel, ...inhalt) {
+  $("fenster-inhalt").replaceChildren(el("div", {class: "kopf"}, el("h2", {id: "fenster-titel"}, titel),
+    el("button", {class: "knopf", onclick: () => $("fenster").close()}, "Schließen")), ...inhalt);
+  if (!$("fenster").open) $("fenster").showModal();
+  $("fenster").scrollTop = 0;
+}
+const zeigeTag = (k, liste) => oeffne(langesDatum(k), ...(liste.length ? liste.map(zeile) : [el("p", {class: "leise"}, "Keine Termine für diese Auswahl.")]));
+
+function zeigeTermin(t) {
+  const dl = el("dl"), feld = (name, ...wert) => { if (wert.some(Boolean)) dl.append(el("dt", {}, name), el("dd", {}, ...wert)); };
+  feld("Datum", langesDatum(t.start) + (t.start.length === 10 && t.ende ? ` bis ${langesDatum(t.ende)}` : ""));
+  feld("Uhrzeit", uhr(t.start) ? `${uhr(t.start)}${uhr(t.ende) ? " bis " + uhr(t.ende) : ""} Uhr` : "nicht angegeben");
+  feld("Ort", [t.ort, t.adresse, t.adresse.includes(t.stadt) || t.ort === t.stadt ? "" : t.stadt].filter((x, i, a) => x && a.indexOf(x) === i).join("\n") || "nicht angegeben");
+  feld("Art", t.art);
+  feld("Preis", t.preis || "nicht angegeben");
+  feld("Kontakt", t.kontakt || "siehe Quelle");
+  feld("Beschreibung", t.beschreibung);
+  const quellen = t.quellen.flatMap((q, i) => [i ? "\n" : "", link(q.url, q.name)]);
+  feld("Quelle", ...quellen);
+  const oben = [];
+  if (t.status === "abgesagt") oben.push("Dieser Termin ist laut Quelle abgesagt.");
+  if (t.status === "unbestaetigt") oben.push("Dieser Termin ist unbestätigt.");
+  oeffne(t.titel, ...[...oben, ...t.hinweise].map(h => el("p", {class: "hinweis"}, h)), dl);
+}
+
+function zeichneRahmen() {
+  const e = DATEN.erstellt;
+  $("stand").textContent = `Aktualisiert am ${langesDatum(e)} um ${uhr(e)} Uhr`;
+  const meldungen = $("meldungen"), melde = (...x) => meldungen.append(el("p", {class: "hinweis"}, ...x));
+  const alter = Math.round((alsDatum(HEUTE) - alsDatum(e)) / 864e5);
+  if (alter > 0) $("stand").textContent += alter === 1 ? " (gestern)" : ` (vor ${alter} Tagen)`;
+  for (const q of DATEN.quellen.filter(q => q.fehler))
+    melde("Derzeit nicht lesbar: ", link(q.url, q.name), q.stand ? `. Gezeigt werden die Daten vom ${langesDatum(q.stand)}.` : ". Es gibt noch keine älteren Daten.");
+  for (const b of DATEN.beobachtet.filter(b => b.geaendert && (Date.now() - alsDatum(b.geaendert)) / 864e5 < 8))
+    melde("Neuer Inhalt auf ", link(b.url, b.name), `, bemerkt am ${langesDatum(b.geaendert)}. Bitte selbst nachsehen.`);
+  DATEN.meldungen.forEach(m => melde(m));
+
+  for (const r of REGIONEN) $("region").append(el("option", {value: r}, r));
+  for (const a of ARTEN.filter(a => DATEN.termine.some(t => t.art === a))) {
+    const knopf = el("button", {farbe: a, "aria-pressed": "true", onclick: () => {
+      aktiveArten.has(a) ? aktiveArten.delete(a) : aktiveArten.add(a);
+      knopf.setAttribute("aria-pressed", aktiveArten.has(a)); zeichne(); }}, el("span", {class: "punkt"}), a);
+    $("arten").append(knopf);
+  }
+  for (const f of DATEN.facebook) $("facebook").append(el("li", {}, link(f.url, f.name), el("span", {class: "leise"}, ` ${f.stadt}`)));
+  for (const q of DATEN.quellen) $("quellen").append(el("tr", {}, el("td", {}, link(q.url, q.name)),
+    el("td", {class: "zahlspalte"}, q.kommend ? String(q.kommend) : "derzeit keine"),
+    el("td", {}, q.stand ? `${langesDatum(q.stand)}, ${uhr(q.stand)}` : "noch nie"), el("td", {}, q.fehler ? `Fehler: ${q.fehler}` : "in Ordnung")));
+  for (const b of DATEN.beobachtet) $("beobachtet").append(el("li", {}, link(b.url, b.name),
+    el("span", {class: "leise"}, b.fehler ? " nicht erreichbar" : b.geaendert ? ` geändert am ${langesDatum(b.geaendert)}` : " unverändert")));
+}
+
+/* Am Mac bedient das Startprogramm den Button, online der Webspace. Direkt als Datei geöffnet, darf die Seite nichts abrufen. */
+function laufmeldung(text) { $("laufmeldung").replaceChildren(...(text ? [el("p", {class: "hinweis"}, text)] : [])); }
+$("aktualisieren").onclick = async () => {
+  const online = DATEN.abruf !== "/aktualisieren";
+  const starten = "Bitte den Kalender über „kalender-starten.command“ öffnen, dann funktioniert dieser Button.";
+  if (!/^https?:$/.test(location.protocol)) return laufmeldung(starten);
+  const knopf = $("aktualisieren");
+  knopf.disabled = true; knopf.textContent = "Wird aktualisiert …"; laufmeldung("");
+  try {
+    const antwort = await fetch(DATEN.abruf, {method: "POST", headers: {"X-Tango-Kalender": "1"}});
+    const ergebnis = await antwort.json();
+    if (ergebnis.ok) {
+      try { sessionStorage.setItem("ansicht", JSON.stringify([schluessel(monat), ansicht])); } catch {}
+      return location.reload();
+    }
+    laufmeldung(ergebnis.meldung);
+  } catch {
+    laufmeldung(online ? "Keine brauchbare Antwort vom Webspace. Bitte Internetverbindung prüfen und es später noch einmal versuchen."
+                       : "Das Startprogramm antwortet nicht. " + starten);
+  }
+  knopf.disabled = false; knopf.textContent = "Daten aktualisieren";
+};
+/* Öffentliche Fassung: GitHub Pages kann nichts ausführen, der Button führt daher zur Aktion auf GitHub. */
+if (DATEN.oeffentlich) {
+  $("aktualisieren").replaceWith(el("a", {class: "knopf", href: DATEN.abruf, target: "_blank", rel: "noopener",
+    title: "Nur für den Betreiber, Anmeldung bei GitHub nötig",
+    onclick: () => laufmeldung("Nur für den Betreiber: Auf GitHub anmelden und zweimal „Run workflow“ antippen. Sobald dort ein grüner Haken erscheint, diese Seite neu laden.")},
+    "Daten aktualisieren"));
+  $("eintragen").remove();
+  $("weitere").append("Weitere Termine: ", ...DATEN.oeffentlich.flatMap((q, i) => [i ? ", " : "", link(q.url, q.name)]));
+  if (DATEN.betreiber) $("betreiber").append("Betreiber: " + DATEN.betreiber);
+}
+try {   /* nach dem Aktualisieren im selben Monat bleiben */
+  const gemerkt = JSON.parse(sessionStorage.getItem("ansicht"));
+  sessionStorage.removeItem("ansicht");
+  if (gemerkt) { monat = alsDatum(gemerkt[0]); ansicht = gemerkt[1]; }
+} catch {}
+
+const blaettern = n => { monat = new Date(monat.getFullYear(), monat.getMonth() + n, 1); zeichne(); };
+$("zurueck").onclick = () => blaettern(-1);
+$("vor").onclick = () => blaettern(1);
+$("heute").onclick = () => { const d = new Date(); monat = new Date(d.getFullYear(), d.getMonth(), 1); zeichne(); };
+$("ansicht-monat").onclick = () => { ansicht = "monat"; zeichne(); };
+$("ansicht-liste").onclick = () => { ansicht = "liste"; zeichne(); };
+$("region").onchange = $("suche").oninput = $("unbestaetigt").onchange = zeichne;
+$("fenster").addEventListener("click", ev => { if (ev.target === $("fenster")) $("fenster").close(); });
+zeichneRahmen();
+zeichne();
+</script>
+</body>
+</html>
