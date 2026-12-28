@@ -4412,6 +4412,15 @@
   },
   {
    "start": "2027-01-17T18:00",
+   "ende": "2027-01-17T18:55",
+   "titel": "Tango Argentino Level 2 – Einheit 1/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-17|Tango Argentino Level 2 – Einheit 1/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-17T18:00",
    "ende": "2027-01-17T22:00",
    "titel": "Tango Cafe- Some Like it Hot SUNDAY MILONGA – LET’S DANCE TANGO!",
    "stadt": "Wien",
@@ -5024,6 +5033,15 @@
   },
   {
    "start": "2027-01-24T18:00",
+   "ende": "2027-01-24T18:55",
+   "titel": "Tango Argentino Level 2 – Einheit 2/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-24|Tango Argentino Level 2 – Einheit 2/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-24T18:00",
    "ende": "2027-01-24T22:00",
    "titel": "Tango Cafe- Some Like it Hot SUNDAY MILONGA – LET’S DANCE TANGO!",
    "stadt": "Wien",
@@ -5618,6 +5636,15 @@
   },
   {
    "start": "2027-01-31T18:00",
+   "ende": "2027-01-31T18:55",
+   "titel": "Tango Argentino Level 2 – Einheit 3/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-31|Tango Argentino Level 2 – Einheit 3/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-31T18:00",
    "ende": "2027-01-31T22:00",
    "titel": "Tango Cafe- Some Like it Hot SUNDAY MILONGA – LET’S DANCE TANGO!",
    "stadt": "Wien",
@@ -6046,6 +6073,15 @@
    "stadt": "Wien",
    "art": "Kurs",
    "kennung": "2027-02-07|TANGO MANGO | Tango Basics (L3) - Giro Variations|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-02-07T18:00",
+   "ende": "2027-02-07T18:55",
+   "titel": "Tango Argentino Level 2 – Einheit 4/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-07|Tango Argentino Level 2 – Einheit 4/4|Graz",
    "neu": null
   },
   {
@@ -7120,12 +7156,30 @@
    "neu": null
   },
   {
+   "start": "2027-02-22T17:30",
+   "ende": "2027-02-22T18:25",
+   "titel": "Tango Nuevo Level 2 – Einheit 1/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-22|Tango Nuevo Level 2 – Einheit 1/16|Graz",
+   "neu": null
+  },
+  {
    "start": "2027-02-22T18:00",
    "ende": "2027-02-22T19:15",
    "titel": "TANGO MANGO | Tango Anfängerkurs II (L2) - Cross & Acceleration",
    "stadt": "Wien",
    "art": "Kurs",
    "kennung": "2027-02-22|TANGO MANGO | Tango Anfängerkurs II (L2) - Cross & Acceleration|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-02-22T18:30",
+   "ende": "2027-02-22T19:25",
+   "titel": "Tango Nuevo Level 3 – Einheit 1/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-22|Tango Nuevo Level 3 – Einheit 1/16|Graz",
    "neu": null
   },
   {
@@ -7225,6 +7279,15 @@
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-02-23|TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-02-23T19:00",
+   "ende": "2027-02-23T19:55",
+   "titel": "Tango Argentino Level 3&4 – Einheit 1/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-23|Tango Argentino Level 3&4 – Einheit 1/8|Graz",
    "neu": null
   },
   {
@@ -7508,6 +7571,15 @@
   },
   {
    "start": "2027-02-28T18:00",
+   "ende": "2027-02-28T18:55",
+   "titel": "Tango Argentino Level 1 – Einheit 1/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-28|Tango Argentino Level 1 – Einheit 1/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-28T18:00",
    "ende": "2027-02-28T22:00",
    "titel": "Tango Cafe- Some Like it Hot SUNDAY MILONGA – LET’S DANCE TANGO!",
    "stadt": "Wien",
@@ -7535,11 +7607,56 @@
   },
   {
    "start": "2027-02-28T19:00",
+   "ende": "2027-02-28T19:55",
+   "titel": "Tango Argentino Level 2&3 – Einheit 1/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-28|Tango Argentino Level 2&3 – Einheit 1/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-28T19:00",
    "ende": "2027-02-28T21:00",
    "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-02-28|Tango mit Traude begleitete Praktika im Stil von Luciano Rios|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-02-28T20:00",
+   "ende": "2027-02-28T20:55",
+   "titel": "Tango Argentino Level 3 – Einheit 1/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-28|Tango Argentino Level 3 – Einheit 1/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-02-28T21:00",
+   "ende": "2027-02-28T21:55",
+   "titel": "Tango Vals & Milonga – Einheit 1/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-28|Tango Vals & Milonga – Einheit 1/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-01T17:30",
+   "ende": "2027-03-01T18:25",
+   "titel": "Tango Nuevo Level 2 – Einheit 2/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-01|Tango Nuevo Level 2 – Einheit 2/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-01T18:30",
+   "ende": "2027-03-01T19:25",
+   "titel": "Tango Nuevo Level 3 – Einheit 2/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-01|Tango Nuevo Level 3 – Einheit 2/16|Graz",
    "neu": null
   },
   {
@@ -7630,6 +7747,15 @@
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-03-02|TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-03-02T19:00",
+   "ende": "2027-03-02T19:55",
+   "titel": "Tango Argentino Level 3&4 – Einheit 2/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-02|Tango Argentino Level 3&4 – Einheit 2/8|Graz",
    "neu": null
   },
   {
@@ -7886,6 +8012,15 @@
   },
   {
    "start": "2027-03-07T18:00",
+   "ende": "2027-03-07T18:55",
+   "titel": "Tango Argentino Level 1 – Einheit 2/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-07|Tango Argentino Level 1 – Einheit 2/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-07T18:00",
    "ende": "2027-03-07T22:00",
    "titel": "Tango Cafe- Some Like it Hot SUNDAY MILONGA – LET’S DANCE TANGO!",
    "stadt": "Wien",
@@ -7904,11 +8039,56 @@
   },
   {
    "start": "2027-03-07T19:00",
+   "ende": "2027-03-07T19:55",
+   "titel": "Tango Argentino Level 2&3 – Einheit 2/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-07|Tango Argentino Level 2&3 – Einheit 2/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-07T19:00",
    "ende": "2027-03-07T21:00",
    "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-03-07|Tango mit Traude begleitete Praktika im Stil von Luciano Rios|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-03-07T20:00",
+   "ende": "2027-03-07T20:55",
+   "titel": "Tango Argentino Level 3 – Einheit 2/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-07|Tango Argentino Level 3 – Einheit 2/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-07T21:00",
+   "ende": "2027-03-07T21:55",
+   "titel": "Tango Vals & Milonga – Einheit 2/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-07|Tango Vals & Milonga – Einheit 2/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-08T17:30",
+   "ende": "2027-03-08T18:25",
+   "titel": "Tango Nuevo Level 2 – Einheit 3/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-08|Tango Nuevo Level 2 – Einheit 3/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-08T18:30",
+   "ende": "2027-03-08T19:25",
+   "titel": "Tango Nuevo Level 3 – Einheit 3/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-08|Tango Nuevo Level 3 – Einheit 3/16|Graz",
    "neu": null
   },
   {
@@ -7999,6 +8179,15 @@
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-03-09|TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-03-09T19:00",
+   "ende": "2027-03-09T19:55",
+   "titel": "Tango Argentino Level 3&4 – Einheit 3/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-09|Tango Argentino Level 3&4 – Einheit 3/8|Graz",
    "neu": null
   },
   {
@@ -8219,6 +8408,15 @@
   },
   {
    "start": "2027-03-14T18:00",
+   "ende": "2027-03-14T18:55",
+   "titel": "Tango Argentino Level 1 – Einheit 3/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-14|Tango Argentino Level 1 – Einheit 3/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-14T18:00",
    "ende": "2027-03-14T22:00",
    "titel": "Tango Cafe- Some Like it Hot SUNDAY MILONGA – LET’S DANCE TANGO!",
    "stadt": "Wien",
@@ -8237,11 +8435,56 @@
   },
   {
    "start": "2027-03-14T19:00",
+   "ende": "2027-03-14T19:55",
+   "titel": "Tango Argentino Level 2&3 – Einheit 3/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-14|Tango Argentino Level 2&3 – Einheit 3/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-14T19:00",
    "ende": "2027-03-14T21:00",
    "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-03-14|Tango mit Traude begleitete Praktika im Stil von Luciano Rios|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-03-14T20:00",
+   "ende": "2027-03-14T20:55",
+   "titel": "Tango Argentino Level 3 – Einheit 3/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-14|Tango Argentino Level 3 – Einheit 3/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-14T21:00",
+   "ende": "2027-03-14T21:55",
+   "titel": "Tango Vals & Milonga – Einheit 3/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-14|Tango Vals & Milonga – Einheit 3/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-15T17:30",
+   "ende": "2027-03-15T18:25",
+   "titel": "Tango Nuevo Level 2 – Einheit 4/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-15|Tango Nuevo Level 2 – Einheit 4/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-15T18:30",
+   "ende": "2027-03-15T19:25",
+   "titel": "Tango Nuevo Level 3 – Einheit 4/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-15|Tango Nuevo Level 3 – Einheit 4/16|Graz",
    "neu": null
   },
   {
@@ -8332,6 +8575,15 @@
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-03-16|TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-03-16T19:00",
+   "ende": "2027-03-16T19:55",
+   "titel": "Tango Argentino Level 3&4 – Einheit 4/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-16|Tango Argentino Level 3&4 – Einheit 4/8|Graz",
    "neu": null
   },
   {
@@ -8552,6 +8804,15 @@
   },
   {
    "start": "2027-03-21T18:00",
+   "ende": "2027-03-21T18:55",
+   "titel": "Tango Argentino Level 1 – Einheit 4/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-21|Tango Argentino Level 1 – Einheit 4/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-21T18:00",
    "ende": "2027-03-21T22:00",
    "titel": "Tango Cafe- Some Like it Hot SUNDAY MILONGA – LET’S DANCE TANGO!",
    "stadt": "Wien",
@@ -8570,11 +8831,56 @@
   },
   {
    "start": "2027-03-21T19:00",
+   "ende": "2027-03-21T19:55",
+   "titel": "Tango Argentino Level 2&3 – Einheit 4/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-21|Tango Argentino Level 2&3 – Einheit 4/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-21T19:00",
    "ende": "2027-03-21T21:00",
    "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-03-21|Tango mit Traude begleitete Praktika im Stil von Luciano Rios|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-03-21T20:00",
+   "ende": "2027-03-21T20:55",
+   "titel": "Tango Argentino Level 3 – Einheit 4/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-21|Tango Argentino Level 3 – Einheit 4/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-21T21:00",
+   "ende": "2027-03-21T21:55",
+   "titel": "Tango Vals & Milonga – Einheit 4/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-21|Tango Vals & Milonga – Einheit 4/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-22T17:30",
+   "ende": "2027-03-22T18:25",
+   "titel": "Tango Nuevo Level 2 – Einheit 5/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-22|Tango Nuevo Level 2 – Einheit 5/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-03-22T18:30",
+   "ende": "2027-03-22T19:25",
+   "titel": "Tango Nuevo Level 3 – Einheit 5/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-22|Tango Nuevo Level 3 – Einheit 5/16|Graz",
    "neu": null
   },
   {
@@ -8947,6 +9253,15 @@
    "neu": null
   },
   {
+   "start": "2027-03-30T19:00",
+   "ende": "2027-03-30T19:55",
+   "titel": "Tango Argentino Level 3&4 – Einheit 5/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-03-30|Tango Argentino Level 3&4 – Einheit 5/8|Graz",
+   "neu": null
+  },
+  {
    "start": "2027-03-30T19:30",
    "ende": "2027-03-30T21:00",
    "titel": "Deepen your tango",
@@ -9164,6 +9479,15 @@
   },
   {
    "start": "2027-04-04T18:00",
+   "ende": "2027-04-04T18:55",
+   "titel": "Tango Argentino Level 2 – Einheit 1/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-04|Tango Argentino Level 2 – Einheit 1/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-04T18:00",
    "ende": "2027-04-04T22:00",
    "titel": "Tango Cafe- Some Like it Hot SUNDAY MILONGA – LET’S DANCE TANGO!",
    "stadt": "Wien",
@@ -9182,11 +9506,38 @@
   },
   {
    "start": "2027-04-04T19:00",
+   "ende": "2027-04-04T19:55",
+   "titel": "Tango Argentino Level 2&3 – Einheit 5/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-04|Tango Argentino Level 2&3 – Einheit 5/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-04T19:00",
    "ende": "2027-04-04T21:00",
    "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-04-04|Tango mit Traude begleitete Praktika im Stil von Luciano Rios|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-04-04T20:00",
+   "ende": "2027-04-04T20:55",
+   "titel": "Tango Argentino Level 3 – Einheit 5/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-04|Tango Argentino Level 3 – Einheit 5/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-04T21:00",
+   "ende": "2027-04-04T21:55",
+   "titel": "Tango Vals & Milonga – Einheit 5/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-04|Tango Vals & Milonga – Einheit 5/16|Graz",
    "neu": null
   },
   {
@@ -9196,6 +9547,24 @@
    "stadt": "Wien",
    "art": "Workshop",
    "kennung": "2027-04-05|ACOSTANGO STUDIO PRESENTS Intensive Tango week with Maestra Gisela Natoli|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-04-05T17:30",
+   "ende": "2027-04-05T18:25",
+   "titel": "Tango Nuevo Level 2 – Einheit 6/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-05|Tango Nuevo Level 2 – Einheit 6/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-05T18:30",
+   "ende": "2027-04-05T19:25",
+   "titel": "Tango Nuevo Level 3 – Einheit 6/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-05|Tango Nuevo Level 3 – Einheit 6/16|Graz",
    "neu": null
   },
   {
@@ -9286,6 +9655,15 @@
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-04-06|TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-04-06T19:00",
+   "ende": "2027-04-06T19:55",
+   "titel": "Tango Argentino Level 3&4 – Einheit 6/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-06|Tango Argentino Level 3&4 – Einheit 6/8|Graz",
    "neu": null
   },
   {
@@ -9515,6 +9893,15 @@
   },
   {
    "start": "2027-04-11T18:00",
+   "ende": "2027-04-11T18:55",
+   "titel": "Tango Argentino Level 2 – Einheit 2/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-11|Tango Argentino Level 2 – Einheit 2/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-11T18:00",
    "ende": "2027-04-11T22:00",
    "titel": "Tango Cafe- Some Like it Hot SUNDAY MILONGA – LET’S DANCE TANGO!",
    "stadt": "Wien",
@@ -9533,11 +9920,56 @@
   },
   {
    "start": "2027-04-11T19:00",
+   "ende": "2027-04-11T19:55",
+   "titel": "Tango Argentino Level 2&3 – Einheit 6/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-11|Tango Argentino Level 2&3 – Einheit 6/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-11T19:00",
    "ende": "2027-04-11T21:00",
    "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-04-11|Tango mit Traude begleitete Praktika im Stil von Luciano Rios|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-04-11T20:00",
+   "ende": "2027-04-11T20:55",
+   "titel": "Tango Argentino Level 3 – Einheit 6/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-11|Tango Argentino Level 3 – Einheit 6/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-11T21:00",
+   "ende": "2027-04-11T21:55",
+   "titel": "Tango Vals & Milonga – Einheit 6/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-11|Tango Vals & Milonga – Einheit 6/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-12T17:30",
+   "ende": "2027-04-12T18:25",
+   "titel": "Tango Nuevo Level 2 – Einheit 7/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-12|Tango Nuevo Level 2 – Einheit 7/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-12T18:30",
+   "ende": "2027-04-12T19:25",
+   "titel": "Tango Nuevo Level 3 – Einheit 7/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-12|Tango Nuevo Level 3 – Einheit 7/16|Graz",
    "neu": null
   },
   {
@@ -9574,6 +10006,15 @@
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-04-13|TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-04-13T19:00",
+   "ende": "2027-04-13T19:55",
+   "titel": "Tango Argentino Level 3&4 – Einheit 7/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-13|Tango Argentino Level 3&4 – Einheit 7/8|Graz",
    "neu": null
   },
   {
@@ -9749,6 +10190,15 @@
   },
   {
    "start": "2027-04-18T18:00",
+   "ende": "2027-04-18T18:55",
+   "titel": "Tango Argentino Level 2 – Einheit 3/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-18|Tango Argentino Level 2 – Einheit 3/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-18T18:00",
    "ende": "2027-04-18T22:00",
    "titel": "Tango Cafe- Some Like it Hot SUNDAY MILONGA – LET’S DANCE TANGO!",
    "stadt": "Wien",
@@ -9767,11 +10217,56 @@
   },
   {
    "start": "2027-04-18T19:00",
+   "ende": "2027-04-18T19:55",
+   "titel": "Tango Argentino Level 2&3 – Einheit 7/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-18|Tango Argentino Level 2&3 – Einheit 7/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-18T19:00",
    "ende": "2027-04-18T21:00",
    "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-04-18|Tango mit Traude begleitete Praktika im Stil von Luciano Rios|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-04-18T20:00",
+   "ende": "2027-04-18T20:55",
+   "titel": "Tango Argentino Level 3 – Einheit 7/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-18|Tango Argentino Level 3 – Einheit 7/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-18T21:00",
+   "ende": "2027-04-18T21:55",
+   "titel": "Tango Vals & Milonga – Einheit 7/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-18|Tango Vals & Milonga – Einheit 7/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-19T17:30",
+   "ende": "2027-04-19T18:25",
+   "titel": "Tango Nuevo Level 2 – Einheit 8/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-19|Tango Nuevo Level 2 – Einheit 8/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-19T18:30",
+   "ende": "2027-04-19T19:25",
+   "titel": "Tango Nuevo Level 3 – Einheit 8/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-19|Tango Nuevo Level 3 – Einheit 8/16|Graz",
    "neu": null
   },
   {
@@ -9808,6 +10303,15 @@
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-04-20|TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-04-20T19:00",
+   "ende": "2027-04-20T19:55",
+   "titel": "Tango Argentino Level 3&4 – Einheit 8/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-20|Tango Argentino Level 3&4 – Einheit 8/8|Graz",
    "neu": null
   },
   {
@@ -10100,6 +10604,15 @@
   },
   {
    "start": "2027-04-25T18:00",
+   "ende": "2027-04-25T18:55",
+   "titel": "Tango Argentino Level 2 – Einheit 4/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-25|Tango Argentino Level 2 – Einheit 4/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-25T18:00",
    "ende": "2027-04-25T22:00",
    "titel": "Tango Cafe- Some Like it Hot SUNDAY MILONGA – LET’S DANCE TANGO!",
    "stadt": "Wien",
@@ -10118,11 +10631,56 @@
   },
   {
    "start": "2027-04-25T19:00",
+   "ende": "2027-04-25T19:55",
+   "titel": "Tango Argentino Level 2&3 – Einheit 8/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-25|Tango Argentino Level 2&3 – Einheit 8/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-25T19:00",
    "ende": "2027-04-25T21:00",
    "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-04-25|Tango mit Traude begleitete Praktika im Stil von Luciano Rios|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-04-25T20:00",
+   "ende": "2027-04-25T20:55",
+   "titel": "Tango Argentino Level 3 – Einheit 8/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-25|Tango Argentino Level 3 – Einheit 8/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-25T21:00",
+   "ende": "2027-04-25T21:55",
+   "titel": "Tango Vals & Milonga – Einheit 8/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-25|Tango Vals & Milonga – Einheit 8/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-26T17:30",
+   "ende": "2027-04-26T18:25",
+   "titel": "Tango Nuevo Level 2 – Einheit 9/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-26|Tango Nuevo Level 2 – Einheit 9/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-04-26T18:30",
+   "ende": "2027-04-26T19:25",
+   "titel": "Tango Nuevo Level 3 – Einheit 9/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-26|Tango Nuevo Level 3 – Einheit 9/16|Graz",
    "neu": null
   },
   {
@@ -10159,6 +10717,15 @@
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-04-27|TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-04-27T19:00",
+   "ende": "2027-04-27T19:55",
+   "titel": "Tango Argentino Level 3&4 – Einheit 1/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-04-27|Tango Argentino Level 3&4 – Einheit 1/8|Graz",
    "neu": null
   },
   {
@@ -10333,6 +10900,15 @@
    "neu": null
   },
   {
+   "start": "2027-05-02T18:00",
+   "ende": "2027-05-02T18:55",
+   "titel": "Tango Argentino Level 1 – Einheit 1/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-02|Tango Argentino Level 1 – Einheit 1/4|Graz",
+   "neu": null
+  },
+  {
    "start": "2027-05-02T19:00",
    "ende": "2027-05-02T22:00",
    "titel": "MILONGA TRES MIL. Organiza Jessica Gerdel · Abrazatango",
@@ -10343,11 +10919,56 @@
   },
   {
    "start": "2027-05-02T19:00",
+   "ende": "2027-05-02T19:55",
+   "titel": "Tango Argentino Level 2&3 – Einheit 1/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-02|Tango Argentino Level 2&3 – Einheit 1/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-02T19:00",
    "ende": "2027-05-02T21:00",
    "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-05-02|Tango mit Traude begleitete Praktika im Stil von Luciano Rios|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-05-02T20:00",
+   "ende": "2027-05-02T20:55",
+   "titel": "Tango Argentino Level 3 – Einheit 1/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-02|Tango Argentino Level 3 – Einheit 1/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-02T21:00",
+   "ende": "2027-05-02T21:55",
+   "titel": "Tango Vals & Milonga – Einheit 9/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-02|Tango Vals & Milonga – Einheit 9/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-03T17:30",
+   "ende": "2027-05-03T18:25",
+   "titel": "Tango Nuevo Level 2 – Einheit 10/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-03|Tango Nuevo Level 2 – Einheit 10/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-03T18:30",
+   "ende": "2027-05-03T19:25",
+   "titel": "Tango Nuevo Level 3 – Einheit 10/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-03|Tango Nuevo Level 3 – Einheit 10/16|Graz",
    "neu": null
   },
   {
@@ -10612,6 +11233,15 @@
    "neu": null
   },
   {
+   "start": "2027-05-11T19:00",
+   "ende": "2027-05-11T19:55",
+   "titel": "Tango Argentino Level 3&4 – Einheit 2/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-11|Tango Argentino Level 3&4 – Einheit 2/8|Graz",
+   "neu": null
+  },
+  {
    "start": "2027-05-11T19:30",
    "ende": "2027-05-11T21:00",
    "titel": "Deepen your tango",
@@ -10819,6 +11449,15 @@
    "neu": null
   },
   {
+   "start": "2027-05-18T19:00",
+   "ende": "2027-05-18T19:55",
+   "titel": "Tango Argentino Level 3&4 – Einheit 3/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-18|Tango Argentino Level 3&4 – Einheit 3/8|Graz",
+   "neu": null
+  },
+  {
    "start": "2027-05-18T19:30",
    "ende": "2027-05-18T21:00",
    "titel": "Deepen your tango",
@@ -10999,6 +11638,15 @@
    "neu": null
   },
   {
+   "start": "2027-05-23T18:00",
+   "ende": "2027-05-23T18:55",
+   "titel": "Tango Argentino Level 1 – Einheit 2/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-23|Tango Argentino Level 1 – Einheit 2/4|Graz",
+   "neu": null
+  },
+  {
    "start": "2027-05-23T19:00",
    "ende": "2027-05-23T22:00",
    "titel": "MILONGA TRES MIL. Organiza Jessica Gerdel · Abrazatango",
@@ -11009,11 +11657,56 @@
   },
   {
    "start": "2027-05-23T19:00",
+   "ende": "2027-05-23T19:55",
+   "titel": "Tango Argentino Level 2&3 – Einheit 2/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-23|Tango Argentino Level 2&3 – Einheit 2/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-23T19:00",
    "ende": "2027-05-23T21:00",
    "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-05-23|Tango mit Traude begleitete Praktika im Stil von Luciano Rios|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-05-23T20:00",
+   "ende": "2027-05-23T20:55",
+   "titel": "Tango Argentino Level 3 – Einheit 2/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-23|Tango Argentino Level 3 – Einheit 2/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-23T21:00",
+   "ende": "2027-05-23T21:55",
+   "titel": "Tango Vals & Milonga – Einheit 10/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-23|Tango Vals & Milonga – Einheit 10/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-24T17:30",
+   "ende": "2027-05-24T18:25",
+   "titel": "Tango Nuevo Level 2 – Einheit 11/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-24|Tango Nuevo Level 2 – Einheit 11/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-24T18:30",
+   "ende": "2027-05-24T19:25",
+   "titel": "Tango Nuevo Level 3 – Einheit 11/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-24|Tango Nuevo Level 3 – Einheit 11/16|Graz",
    "neu": null
   },
   {
@@ -11050,6 +11743,15 @@
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-05-25|TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-05-25T19:00",
+   "ende": "2027-05-25T19:55",
+   "titel": "Tango Argentino Level 3&4 – Einheit 4/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-25|Tango Argentino Level 3&4 – Einheit 4/8|Graz",
    "neu": null
   },
   {
@@ -11215,6 +11917,15 @@
    "neu": null
   },
   {
+   "start": "2027-05-30T18:00",
+   "ende": "2027-05-30T18:55",
+   "titel": "Tango Argentino Level 1 – Einheit 3/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-30|Tango Argentino Level 1 – Einheit 3/4|Graz",
+   "neu": null
+  },
+  {
    "start": "2027-05-30T19:00",
    "ende": "2027-05-30T22:00",
    "titel": "MILONGA TRES MIL. Organiza Jessica Gerdel · Abrazatango",
@@ -11225,11 +11936,56 @@
   },
   {
    "start": "2027-05-30T19:00",
+   "ende": "2027-05-30T19:55",
+   "titel": "Tango Argentino Level 2&3 – Einheit 3/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-30|Tango Argentino Level 2&3 – Einheit 3/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-30T19:00",
    "ende": "2027-05-30T21:00",
    "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-05-30|Tango mit Traude begleitete Praktika im Stil von Luciano Rios|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-05-30T20:00",
+   "ende": "2027-05-30T20:55",
+   "titel": "Tango Argentino Level 3 – Einheit 3/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-30|Tango Argentino Level 3 – Einheit 3/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-30T21:00",
+   "ende": "2027-05-30T21:55",
+   "titel": "Tango Vals & Milonga – Einheit 11/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-30|Tango Vals & Milonga – Einheit 11/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-31T17:30",
+   "ende": "2027-05-31T18:25",
+   "titel": "Tango Nuevo Level 2 – Einheit 12/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-31|Tango Nuevo Level 2 – Einheit 12/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-05-31T18:30",
+   "ende": "2027-05-31T19:25",
+   "titel": "Tango Nuevo Level 3 – Einheit 12/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-05-31|Tango Nuevo Level 3 – Einheit 12/16|Graz",
    "neu": null
   },
   {
@@ -11266,6 +12022,15 @@
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-06-01|TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-06-01T19:00",
+   "ende": "2027-06-01T19:55",
+   "titel": "Tango Argentino Level 3&4 – Einheit 5/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-01|Tango Argentino Level 3&4 – Einheit 5/8|Graz",
    "neu": null
   },
   {
@@ -11467,6 +12232,15 @@
    "neu": null
   },
   {
+   "start": "2027-06-06T18:00",
+   "ende": "2027-06-06T18:55",
+   "titel": "Tango Argentino Level 1 – Einheit 4/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-06|Tango Argentino Level 1 – Einheit 4/4|Graz",
+   "neu": null
+  },
+  {
    "start": "2027-06-06T19:00",
    "ende": "2027-06-06T22:00",
    "titel": "MILONGA TRES MIL. Organiza Jessica Gerdel · Abrazatango",
@@ -11477,11 +12251,56 @@
   },
   {
    "start": "2027-06-06T19:00",
+   "ende": "2027-06-06T19:55",
+   "titel": "Tango Argentino Level 2&3 – Einheit 4/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-06|Tango Argentino Level 2&3 – Einheit 4/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-06T19:00",
    "ende": "2027-06-06T21:00",
    "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-06-06|Tango mit Traude begleitete Praktika im Stil von Luciano Rios|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-06-06T20:00",
+   "ende": "2027-06-06T20:55",
+   "titel": "Tango Argentino Level 3 – Einheit 4/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-06|Tango Argentino Level 3 – Einheit 4/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-06T21:00",
+   "ende": "2027-06-06T21:55",
+   "titel": "Tango Vals & Milonga – Einheit 12/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-06|Tango Vals & Milonga – Einheit 12/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-07T17:30",
+   "ende": "2027-06-07T18:25",
+   "titel": "Tango Nuevo Level 2 – Einheit 13/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-07|Tango Nuevo Level 2 – Einheit 13/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-07T18:30",
+   "ende": "2027-06-07T19:25",
+   "titel": "Tango Nuevo Level 3 – Einheit 13/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-07|Tango Nuevo Level 3 – Einheit 13/16|Graz",
    "neu": null
   },
   {
@@ -11527,6 +12346,15 @@
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-06-08|TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-06-08T19:00",
+   "ende": "2027-06-08T19:55",
+   "titel": "Tango Argentino Level 3&4 – Einheit 6/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-08|Tango Argentino Level 3&4 – Einheit 6/8|Graz",
    "neu": null
   },
   {
@@ -11683,6 +12511,15 @@
    "neu": null
   },
   {
+   "start": "2027-06-13T18:00",
+   "ende": "2027-06-13T18:55",
+   "titel": "Tango Argentino Level 2 – Einheit 1/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-13|Tango Argentino Level 2 – Einheit 1/4|Graz",
+   "neu": null
+  },
+  {
    "start": "2027-06-13T19:00",
    "ende": "2027-06-13T22:00",
    "titel": "MILONGA TRES MIL. Organiza Jessica Gerdel · Abrazatango",
@@ -11693,11 +12530,56 @@
   },
   {
    "start": "2027-06-13T19:00",
+   "ende": "2027-06-13T19:55",
+   "titel": "Tango Argentino Level 2&3 – Einheit 5/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-13|Tango Argentino Level 2&3 – Einheit 5/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-13T19:00",
    "ende": "2027-06-13T21:00",
    "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-06-13|Tango mit Traude begleitete Praktika im Stil von Luciano Rios|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-06-13T20:00",
+   "ende": "2027-06-13T20:55",
+   "titel": "Tango Argentino Level 3 – Einheit 5/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-13|Tango Argentino Level 3 – Einheit 5/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-13T21:00",
+   "ende": "2027-06-13T21:55",
+   "titel": "Tango Vals & Milonga – Einheit 13/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-13|Tango Vals & Milonga – Einheit 13/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-14T17:30",
+   "ende": "2027-06-14T18:25",
+   "titel": "Tango Nuevo Level 2 – Einheit 14/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-14|Tango Nuevo Level 2 – Einheit 14/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-14T18:30",
+   "ende": "2027-06-14T19:25",
+   "titel": "Tango Nuevo Level 3 – Einheit 14/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-14|Tango Nuevo Level 3 – Einheit 14/16|Graz",
    "neu": null
   },
   {
@@ -11743,6 +12625,15 @@
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-06-15|TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-06-15T19:00",
+   "ende": "2027-06-15T19:55",
+   "titel": "Tango Argentino Level 3&4 – Einheit 7/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-15|Tango Argentino Level 3&4 – Einheit 7/8|Graz",
    "neu": null
   },
   {
@@ -11890,6 +12781,15 @@
    "neu": null
   },
   {
+   "start": "2027-06-20T18:00",
+   "ende": "2027-06-20T18:55",
+   "titel": "Tango Argentino Level 2 – Einheit 2/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-20|Tango Argentino Level 2 – Einheit 2/4|Graz",
+   "neu": null
+  },
+  {
    "start": "2027-06-20T19:00",
    "ende": "2027-06-20T22:00",
    "titel": "MILONGA TRES MIL. Organiza Jessica Gerdel · Abrazatango",
@@ -11900,11 +12800,56 @@
   },
   {
    "start": "2027-06-20T19:00",
+   "ende": "2027-06-20T19:55",
+   "titel": "Tango Argentino Level 2&3 – Einheit 6/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-20|Tango Argentino Level 2&3 – Einheit 6/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-20T19:00",
    "ende": "2027-06-20T21:00",
    "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-06-20|Tango mit Traude begleitete Praktika im Stil von Luciano Rios|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-06-20T20:00",
+   "ende": "2027-06-20T20:55",
+   "titel": "Tango Argentino Level 3 – Einheit 6/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-20|Tango Argentino Level 3 – Einheit 6/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-20T21:00",
+   "ende": "2027-06-20T21:55",
+   "titel": "Tango Vals & Milonga – Einheit 14/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-20|Tango Vals & Milonga – Einheit 14/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-21T17:30",
+   "ende": "2027-06-21T18:25",
+   "titel": "Tango Nuevo Level 2 – Einheit 15/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-21|Tango Nuevo Level 2 – Einheit 15/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-21T18:30",
+   "ende": "2027-06-21T19:25",
+   "titel": "Tango Nuevo Level 3 – Einheit 15/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-21|Tango Nuevo Level 3 – Einheit 15/16|Graz",
    "neu": null
   },
   {
@@ -11950,6 +12895,15 @@
    "stadt": "Wien",
    "art": "Practica",
    "kennung": "2027-06-22|TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-06-22T19:00",
+   "ende": "2027-06-22T19:55",
+   "titel": "Tango Argentino Level 3&4 – Einheit 8/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-22|Tango Argentino Level 3&4 – Einheit 8/8|Graz",
    "neu": null
   },
   {
@@ -12106,6 +13060,60 @@
    "neu": null
   },
   {
+   "start": "2027-06-27T18:00",
+   "ende": "2027-06-27T18:55",
+   "titel": "Tango Argentino Level 2 – Einheit 3/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-27|Tango Argentino Level 2 – Einheit 3/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-27T19:00",
+   "ende": "2027-06-27T19:55",
+   "titel": "Tango Argentino Level 2&3 – Einheit 7/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-27|Tango Argentino Level 2&3 – Einheit 7/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-27T20:00",
+   "ende": "2027-06-27T20:55",
+   "titel": "Tango Argentino Level 3 – Einheit 7/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-27|Tango Argentino Level 3 – Einheit 7/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-27T21:00",
+   "ende": "2027-06-27T21:55",
+   "titel": "Tango Vals & Milonga – Einheit 15/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-27|Tango Vals & Milonga – Einheit 15/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-28T17:30",
+   "ende": "2027-06-28T18:25",
+   "titel": "Tango Nuevo Level 2 – Einheit 16/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-28|Tango Nuevo Level 2 – Einheit 16/16|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-28T18:30",
+   "ende": "2027-06-28T19:25",
+   "titel": "Tango Nuevo Level 3 – Einheit 16/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-06-28|Tango Nuevo Level 3 – Einheit 16/16|Graz",
+   "neu": null
+  },
+  {
    "start": "2027-06-28T19:30",
    "ende": "2027-06-28T21:45",
    "titel": "Tango Practilonga",
@@ -12139,6 +13147,42 @@
    "stadt": "Graz",
    "art": "Practica",
    "kennung": "2027-07-03|Practilonga Recuerda|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-04T18:00",
+   "ende": "2027-07-04T18:55",
+   "titel": "Tango Argentino Level 2 – Einheit 4/4",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-07-04|Tango Argentino Level 2 – Einheit 4/4|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-04T19:00",
+   "ende": "2027-07-04T19:55",
+   "titel": "Tango Argentino Level 2&3 – Einheit 8/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-07-04|Tango Argentino Level 2&3 – Einheit 8/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-04T20:00",
+   "ende": "2027-07-04T20:55",
+   "titel": "Tango Argentino Level 3 – Einheit 8/8",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-07-04|Tango Argentino Level 3 – Einheit 8/8|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-07-04T21:00",
+   "ende": "2027-07-04T21:55",
+   "titel": "Tango Vals & Milonga – Einheit 16/16",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-07-04|Tango Vals & Milonga – Einheit 16/16|Graz",
    "neu": null
   },
   {
@@ -14193,7 +15237,1869 @@
      "url": "https://donchev.at/events"
     }
    ],
-   "stand": "2026-12-28T06:53",
+   "stand": "2026-12-28T17:11",
+   "fehler": null
+  },
+  "connydado": {
+   "termine": [
+    {
+     "titel": "Tango Argentino Level 1 – Einheit 1/4",
+     "art": "Kurs",
+     "start": "2027-02-28T18:00",
+     "ende": "2027-02-28T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3057"
+    },
+    {
+     "titel": "Tango Argentino Level 1 – Einheit 2/4",
+     "art": "Kurs",
+     "start": "2027-03-07T18:00",
+     "ende": "2027-03-07T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3057"
+    },
+    {
+     "titel": "Tango Argentino Level 1 – Einheit 3/4",
+     "art": "Kurs",
+     "start": "2027-03-14T18:00",
+     "ende": "2027-03-14T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3057"
+    },
+    {
+     "titel": "Tango Argentino Level 1 – Einheit 4/4",
+     "art": "Kurs",
+     "start": "2027-03-21T18:00",
+     "ende": "2027-03-21T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3057"
+    },
+    {
+     "titel": "Tango Argentino Level 1 – Einheit 1/4",
+     "art": "Kurs",
+     "start": "2027-05-02T18:00",
+     "ende": "2027-05-02T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3058"
+    },
+    {
+     "titel": "Tango Argentino Level 1 – Einheit 2/4",
+     "art": "Kurs",
+     "start": "2027-05-23T18:00",
+     "ende": "2027-05-23T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3058"
+    },
+    {
+     "titel": "Tango Argentino Level 1 – Einheit 3/4",
+     "art": "Kurs",
+     "start": "2027-05-30T18:00",
+     "ende": "2027-05-30T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3058"
+    },
+    {
+     "titel": "Tango Argentino Level 1 – Einheit 4/4",
+     "art": "Kurs",
+     "start": "2027-06-06T18:00",
+     "ende": "2027-06-06T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3058"
+    },
+    {
+     "titel": "Tango Argentino Level 2 – Einheit 1/4",
+     "art": "Kurs",
+     "start": "2027-01-17T18:00",
+     "ende": "2027-01-17T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2758"
+    },
+    {
+     "titel": "Tango Argentino Level 2 – Einheit 2/4",
+     "art": "Kurs",
+     "start": "2027-01-24T18:00",
+     "ende": "2027-01-24T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2758"
+    },
+    {
+     "titel": "Tango Argentino Level 2 – Einheit 3/4",
+     "art": "Kurs",
+     "start": "2027-01-31T18:00",
+     "ende": "2027-01-31T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2758"
+    },
+    {
+     "titel": "Tango Argentino Level 2 – Einheit 4/4",
+     "art": "Kurs",
+     "start": "2027-02-07T18:00",
+     "ende": "2027-02-07T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2758"
+    },
+    {
+     "titel": "Tango Argentino Level 2 – Einheit 1/4",
+     "art": "Kurs",
+     "start": "2027-04-04T18:00",
+     "ende": "2027-04-04T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3059"
+    },
+    {
+     "titel": "Tango Argentino Level 2 – Einheit 2/4",
+     "art": "Kurs",
+     "start": "2027-04-11T18:00",
+     "ende": "2027-04-11T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3059"
+    },
+    {
+     "titel": "Tango Argentino Level 2 – Einheit 3/4",
+     "art": "Kurs",
+     "start": "2027-04-18T18:00",
+     "ende": "2027-04-18T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3059"
+    },
+    {
+     "titel": "Tango Argentino Level 2 – Einheit 4/4",
+     "art": "Kurs",
+     "start": "2027-04-25T18:00",
+     "ende": "2027-04-25T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3059"
+    },
+    {
+     "titel": "Tango Argentino Level 2 – Einheit 1/4",
+     "art": "Kurs",
+     "start": "2027-06-13T18:00",
+     "ende": "2027-06-13T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3060"
+    },
+    {
+     "titel": "Tango Argentino Level 2 – Einheit 2/4",
+     "art": "Kurs",
+     "start": "2027-06-20T18:00",
+     "ende": "2027-06-20T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3060"
+    },
+    {
+     "titel": "Tango Argentino Level 2 – Einheit 3/4",
+     "art": "Kurs",
+     "start": "2027-06-27T18:00",
+     "ende": "2027-06-27T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3060"
+    },
+    {
+     "titel": "Tango Argentino Level 2 – Einheit 4/4",
+     "art": "Kurs",
+     "start": "2027-07-04T18:00",
+     "ende": "2027-07-04T18:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "75 € pro Person für 4 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3060"
+    },
+    {
+     "titel": "Tango Argentino Level 2&3 – Einheit 1/8",
+     "art": "Kurs",
+     "start": "2027-02-28T19:00",
+     "ende": "2027-02-28T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3043"
+    },
+    {
+     "titel": "Tango Argentino Level 2&3 – Einheit 2/8",
+     "art": "Kurs",
+     "start": "2027-03-07T19:00",
+     "ende": "2027-03-07T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3043"
+    },
+    {
+     "titel": "Tango Argentino Level 2&3 – Einheit 3/8",
+     "art": "Kurs",
+     "start": "2027-03-14T19:00",
+     "ende": "2027-03-14T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3043"
+    },
+    {
+     "titel": "Tango Argentino Level 2&3 – Einheit 4/8",
+     "art": "Kurs",
+     "start": "2027-03-21T19:00",
+     "ende": "2027-03-21T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3043"
+    },
+    {
+     "titel": "Tango Argentino Level 2&3 – Einheit 5/8",
+     "art": "Kurs",
+     "start": "2027-04-04T19:00",
+     "ende": "2027-04-04T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3043"
+    },
+    {
+     "titel": "Tango Argentino Level 2&3 – Einheit 6/8",
+     "art": "Kurs",
+     "start": "2027-04-11T19:00",
+     "ende": "2027-04-11T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3043"
+    },
+    {
+     "titel": "Tango Argentino Level 2&3 – Einheit 7/8",
+     "art": "Kurs",
+     "start": "2027-04-18T19:00",
+     "ende": "2027-04-18T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3043"
+    },
+    {
+     "titel": "Tango Argentino Level 2&3 – Einheit 8/8",
+     "art": "Kurs",
+     "start": "2027-04-25T19:00",
+     "ende": "2027-04-25T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3043"
+    },
+    {
+     "titel": "Tango Argentino Level 2&3 – Einheit 1/8",
+     "art": "Kurs",
+     "start": "2027-05-02T19:00",
+     "ende": "2027-05-02T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3044"
+    },
+    {
+     "titel": "Tango Argentino Level 2&3 – Einheit 2/8",
+     "art": "Kurs",
+     "start": "2027-05-23T19:00",
+     "ende": "2027-05-23T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3044"
+    },
+    {
+     "titel": "Tango Argentino Level 2&3 – Einheit 3/8",
+     "art": "Kurs",
+     "start": "2027-05-30T19:00",
+     "ende": "2027-05-30T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3044"
+    },
+    {
+     "titel": "Tango Argentino Level 2&3 – Einheit 4/8",
+     "art": "Kurs",
+     "start": "2027-06-06T19:00",
+     "ende": "2027-06-06T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3044"
+    },
+    {
+     "titel": "Tango Argentino Level 2&3 – Einheit 5/8",
+     "art": "Kurs",
+     "start": "2027-06-13T19:00",
+     "ende": "2027-06-13T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3044"
+    },
+    {
+     "titel": "Tango Argentino Level 2&3 – Einheit 6/8",
+     "art": "Kurs",
+     "start": "2027-06-20T19:00",
+     "ende": "2027-06-20T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3044"
+    },
+    {
+     "titel": "Tango Argentino Level 2&3 – Einheit 7/8",
+     "art": "Kurs",
+     "start": "2027-06-27T19:00",
+     "ende": "2027-06-27T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3044"
+    },
+    {
+     "titel": "Tango Argentino Level 2&3 – Einheit 8/8",
+     "art": "Kurs",
+     "start": "2027-07-04T19:00",
+     "ende": "2027-07-04T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3044"
+    },
+    {
+     "titel": "Tango Argentino Level 3 – Einheit 1/8",
+     "art": "Kurs",
+     "start": "2027-02-28T20:00",
+     "ende": "2027-02-28T20:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3045"
+    },
+    {
+     "titel": "Tango Argentino Level 3 – Einheit 2/8",
+     "art": "Kurs",
+     "start": "2027-03-07T20:00",
+     "ende": "2027-03-07T20:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3045"
+    },
+    {
+     "titel": "Tango Argentino Level 3 – Einheit 3/8",
+     "art": "Kurs",
+     "start": "2027-03-14T20:00",
+     "ende": "2027-03-14T20:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3045"
+    },
+    {
+     "titel": "Tango Argentino Level 3 – Einheit 4/8",
+     "art": "Kurs",
+     "start": "2027-03-21T20:00",
+     "ende": "2027-03-21T20:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3045"
+    },
+    {
+     "titel": "Tango Argentino Level 3 – Einheit 5/8",
+     "art": "Kurs",
+     "start": "2027-04-04T20:00",
+     "ende": "2027-04-04T20:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3045"
+    },
+    {
+     "titel": "Tango Argentino Level 3 – Einheit 6/8",
+     "art": "Kurs",
+     "start": "2027-04-11T20:00",
+     "ende": "2027-04-11T20:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3045"
+    },
+    {
+     "titel": "Tango Argentino Level 3 – Einheit 7/8",
+     "art": "Kurs",
+     "start": "2027-04-18T20:00",
+     "ende": "2027-04-18T20:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3045"
+    },
+    {
+     "titel": "Tango Argentino Level 3 – Einheit 8/8",
+     "art": "Kurs",
+     "start": "2027-04-25T20:00",
+     "ende": "2027-04-25T20:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3045"
+    },
+    {
+     "titel": "Tango Argentino Level 3 – Einheit 1/8",
+     "art": "Kurs",
+     "start": "2027-05-02T20:00",
+     "ende": "2027-05-02T20:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3046"
+    },
+    {
+     "titel": "Tango Argentino Level 3 – Einheit 2/8",
+     "art": "Kurs",
+     "start": "2027-05-23T20:00",
+     "ende": "2027-05-23T20:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3046"
+    },
+    {
+     "titel": "Tango Argentino Level 3 – Einheit 3/8",
+     "art": "Kurs",
+     "start": "2027-05-30T20:00",
+     "ende": "2027-05-30T20:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3046"
+    },
+    {
+     "titel": "Tango Argentino Level 3 – Einheit 4/8",
+     "art": "Kurs",
+     "start": "2027-06-06T20:00",
+     "ende": "2027-06-06T20:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3046"
+    },
+    {
+     "titel": "Tango Argentino Level 3 – Einheit 5/8",
+     "art": "Kurs",
+     "start": "2027-06-13T20:00",
+     "ende": "2027-06-13T20:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3046"
+    },
+    {
+     "titel": "Tango Argentino Level 3 – Einheit 6/8",
+     "art": "Kurs",
+     "start": "2027-06-20T20:00",
+     "ende": "2027-06-20T20:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3046"
+    },
+    {
+     "titel": "Tango Argentino Level 3 – Einheit 7/8",
+     "art": "Kurs",
+     "start": "2027-06-27T20:00",
+     "ende": "2027-06-27T20:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3046"
+    },
+    {
+     "titel": "Tango Argentino Level 3 – Einheit 8/8",
+     "art": "Kurs",
+     "start": "2027-07-04T20:00",
+     "ende": "2027-07-04T20:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3046"
+    },
+    {
+     "titel": "Tango Vals & Milonga – Einheit 1/16",
+     "art": "Kurs",
+     "start": "2027-02-28T21:00",
+     "ende": "2027-02-28T21:55",
+     "ort": "Tanzschule Conny & Dado, Saal 1",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3056"
+    },
+    {
+     "titel": "Tango Vals & Milonga – Einheit 2/16",
+     "art": "Kurs",
+     "start": "2027-03-07T21:00",
+     "ende": "2027-03-07T21:55",
+     "ort": "Tanzschule Conny & Dado, Saal 1",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3056"
+    },
+    {
+     "titel": "Tango Vals & Milonga – Einheit 3/16",
+     "art": "Kurs",
+     "start": "2027-03-14T21:00",
+     "ende": "2027-03-14T21:55",
+     "ort": "Tanzschule Conny & Dado, Saal 1",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3056"
+    },
+    {
+     "titel": "Tango Vals & Milonga – Einheit 4/16",
+     "art": "Kurs",
+     "start": "2027-03-21T21:00",
+     "ende": "2027-03-21T21:55",
+     "ort": "Tanzschule Conny & Dado, Saal 1",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3056"
+    },
+    {
+     "titel": "Tango Vals & Milonga – Einheit 5/16",
+     "art": "Kurs",
+     "start": "2027-04-04T21:00",
+     "ende": "2027-04-04T21:55",
+     "ort": "Tanzschule Conny & Dado, Saal 1",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3056"
+    },
+    {
+     "titel": "Tango Vals & Milonga – Einheit 6/16",
+     "art": "Kurs",
+     "start": "2027-04-11T21:00",
+     "ende": "2027-04-11T21:55",
+     "ort": "Tanzschule Conny & Dado, Saal 1",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3056"
+    },
+    {
+     "titel": "Tango Vals & Milonga – Einheit 7/16",
+     "art": "Kurs",
+     "start": "2027-04-18T21:00",
+     "ende": "2027-04-18T21:55",
+     "ort": "Tanzschule Conny & Dado, Saal 1",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3056"
+    },
+    {
+     "titel": "Tango Vals & Milonga – Einheit 8/16",
+     "art": "Kurs",
+     "start": "2027-04-25T21:00",
+     "ende": "2027-04-25T21:55",
+     "ort": "Tanzschule Conny & Dado, Saal 1",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3056"
+    },
+    {
+     "titel": "Tango Vals & Milonga – Einheit 9/16",
+     "art": "Kurs",
+     "start": "2027-05-02T21:00",
+     "ende": "2027-05-02T21:55",
+     "ort": "Tanzschule Conny & Dado, Saal 1",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3056"
+    },
+    {
+     "titel": "Tango Vals & Milonga – Einheit 10/16",
+     "art": "Kurs",
+     "start": "2027-05-23T21:00",
+     "ende": "2027-05-23T21:55",
+     "ort": "Tanzschule Conny & Dado, Saal 1",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3056"
+    },
+    {
+     "titel": "Tango Vals & Milonga – Einheit 11/16",
+     "art": "Kurs",
+     "start": "2027-05-30T21:00",
+     "ende": "2027-05-30T21:55",
+     "ort": "Tanzschule Conny & Dado, Saal 1",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3056"
+    },
+    {
+     "titel": "Tango Vals & Milonga – Einheit 12/16",
+     "art": "Kurs",
+     "start": "2027-06-06T21:00",
+     "ende": "2027-06-06T21:55",
+     "ort": "Tanzschule Conny & Dado, Saal 1",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3056"
+    },
+    {
+     "titel": "Tango Vals & Milonga – Einheit 13/16",
+     "art": "Kurs",
+     "start": "2027-06-13T21:00",
+     "ende": "2027-06-13T21:55",
+     "ort": "Tanzschule Conny & Dado, Saal 1",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3056"
+    },
+    {
+     "titel": "Tango Vals & Milonga – Einheit 14/16",
+     "art": "Kurs",
+     "start": "2027-06-20T21:00",
+     "ende": "2027-06-20T21:55",
+     "ort": "Tanzschule Conny & Dado, Saal 1",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3056"
+    },
+    {
+     "titel": "Tango Vals & Milonga – Einheit 15/16",
+     "art": "Kurs",
+     "start": "2027-06-27T21:00",
+     "ende": "2027-06-27T21:55",
+     "ort": "Tanzschule Conny & Dado, Saal 1",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3056"
+    },
+    {
+     "titel": "Tango Vals & Milonga – Einheit 16/16",
+     "art": "Kurs",
+     "start": "2027-07-04T21:00",
+     "ende": "2027-07-04T21:55",
+     "ort": "Tanzschule Conny & Dado, Saal 1",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "3056"
+    },
+    {
+     "titel": "Tango Argentino Level 3&4 – Einheit 1/8",
+     "art": "Kurs",
+     "start": "2027-02-23T19:00",
+     "ende": "2027-02-23T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2955"
+    },
+    {
+     "titel": "Tango Argentino Level 3&4 – Einheit 2/8",
+     "art": "Kurs",
+     "start": "2027-03-02T19:00",
+     "ende": "2027-03-02T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2955"
+    },
+    {
+     "titel": "Tango Argentino Level 3&4 – Einheit 3/8",
+     "art": "Kurs",
+     "start": "2027-03-09T19:00",
+     "ende": "2027-03-09T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2955"
+    },
+    {
+     "titel": "Tango Argentino Level 3&4 – Einheit 4/8",
+     "art": "Kurs",
+     "start": "2027-03-16T19:00",
+     "ende": "2027-03-16T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2955"
+    },
+    {
+     "titel": "Tango Argentino Level 3&4 – Einheit 5/8",
+     "art": "Kurs",
+     "start": "2027-03-30T19:00",
+     "ende": "2027-03-30T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2955"
+    },
+    {
+     "titel": "Tango Argentino Level 3&4 – Einheit 6/8",
+     "art": "Kurs",
+     "start": "2027-04-06T19:00",
+     "ende": "2027-04-06T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2955"
+    },
+    {
+     "titel": "Tango Argentino Level 3&4 – Einheit 7/8",
+     "art": "Kurs",
+     "start": "2027-04-13T19:00",
+     "ende": "2027-04-13T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2955"
+    },
+    {
+     "titel": "Tango Argentino Level 3&4 – Einheit 8/8",
+     "art": "Kurs",
+     "start": "2027-04-20T19:00",
+     "ende": "2027-04-20T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2955"
+    },
+    {
+     "titel": "Tango Argentino Level 3&4 – Einheit 1/8",
+     "art": "Kurs",
+     "start": "2027-04-27T19:00",
+     "ende": "2027-04-27T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2956"
+    },
+    {
+     "titel": "Tango Argentino Level 3&4 – Einheit 2/8",
+     "art": "Kurs",
+     "start": "2027-05-11T19:00",
+     "ende": "2027-05-11T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2956"
+    },
+    {
+     "titel": "Tango Argentino Level 3&4 – Einheit 3/8",
+     "art": "Kurs",
+     "start": "2027-05-18T19:00",
+     "ende": "2027-05-18T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2956"
+    },
+    {
+     "titel": "Tango Argentino Level 3&4 – Einheit 4/8",
+     "art": "Kurs",
+     "start": "2027-05-25T19:00",
+     "ende": "2027-05-25T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2956"
+    },
+    {
+     "titel": "Tango Argentino Level 3&4 – Einheit 5/8",
+     "art": "Kurs",
+     "start": "2027-06-01T19:00",
+     "ende": "2027-06-01T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2956"
+    },
+    {
+     "titel": "Tango Argentino Level 3&4 – Einheit 6/8",
+     "art": "Kurs",
+     "start": "2027-06-08T19:00",
+     "ende": "2027-06-08T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2956"
+    },
+    {
+     "titel": "Tango Argentino Level 3&4 – Einheit 7/8",
+     "art": "Kurs",
+     "start": "2027-06-15T19:00",
+     "ende": "2027-06-15T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2956"
+    },
+    {
+     "titel": "Tango Argentino Level 3&4 – Einheit 8/8",
+     "art": "Kurs",
+     "start": "2027-06-22T19:00",
+     "ende": "2027-06-22T19:55",
+     "ort": "Tanzschule Conny & Dado, Saal 2",
+     "adresse": "Körösistraße 81, 8010 Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "149 € pro Person für 8 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2956"
+    },
+    {
+     "titel": "Tango Nuevo Level 2 – Einheit 1/16",
+     "art": "Kurs",
+     "start": "2027-02-22T17:30",
+     "ende": "2027-02-22T18:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2944"
+    },
+    {
+     "titel": "Tango Nuevo Level 2 – Einheit 2/16",
+     "art": "Kurs",
+     "start": "2027-03-01T17:30",
+     "ende": "2027-03-01T18:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2944"
+    },
+    {
+     "titel": "Tango Nuevo Level 2 – Einheit 3/16",
+     "art": "Kurs",
+     "start": "2027-03-08T17:30",
+     "ende": "2027-03-08T18:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2944"
+    },
+    {
+     "titel": "Tango Nuevo Level 2 – Einheit 4/16",
+     "art": "Kurs",
+     "start": "2027-03-15T17:30",
+     "ende": "2027-03-15T18:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2944"
+    },
+    {
+     "titel": "Tango Nuevo Level 2 – Einheit 5/16",
+     "art": "Kurs",
+     "start": "2027-03-22T17:30",
+     "ende": "2027-03-22T18:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2944"
+    },
+    {
+     "titel": "Tango Nuevo Level 2 – Einheit 6/16",
+     "art": "Kurs",
+     "start": "2027-04-05T17:30",
+     "ende": "2027-04-05T18:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2944"
+    },
+    {
+     "titel": "Tango Nuevo Level 2 – Einheit 7/16",
+     "art": "Kurs",
+     "start": "2027-04-12T17:30",
+     "ende": "2027-04-12T18:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2944"
+    },
+    {
+     "titel": "Tango Nuevo Level 2 – Einheit 8/16",
+     "art": "Kurs",
+     "start": "2027-04-19T17:30",
+     "ende": "2027-04-19T18:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2944"
+    },
+    {
+     "titel": "Tango Nuevo Level 2 – Einheit 9/16",
+     "art": "Kurs",
+     "start": "2027-04-26T17:30",
+     "ende": "2027-04-26T18:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2944"
+    },
+    {
+     "titel": "Tango Nuevo Level 2 – Einheit 10/16",
+     "art": "Kurs",
+     "start": "2027-05-03T17:30",
+     "ende": "2027-05-03T18:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2944"
+    },
+    {
+     "titel": "Tango Nuevo Level 2 – Einheit 11/16",
+     "art": "Kurs",
+     "start": "2027-05-24T17:30",
+     "ende": "2027-05-24T18:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2944"
+    },
+    {
+     "titel": "Tango Nuevo Level 2 – Einheit 12/16",
+     "art": "Kurs",
+     "start": "2027-05-31T17:30",
+     "ende": "2027-05-31T18:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2944"
+    },
+    {
+     "titel": "Tango Nuevo Level 2 – Einheit 13/16",
+     "art": "Kurs",
+     "start": "2027-06-07T17:30",
+     "ende": "2027-06-07T18:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2944"
+    },
+    {
+     "titel": "Tango Nuevo Level 2 – Einheit 14/16",
+     "art": "Kurs",
+     "start": "2027-06-14T17:30",
+     "ende": "2027-06-14T18:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2944"
+    },
+    {
+     "titel": "Tango Nuevo Level 2 – Einheit 15/16",
+     "art": "Kurs",
+     "start": "2027-06-21T17:30",
+     "ende": "2027-06-21T18:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2944"
+    },
+    {
+     "titel": "Tango Nuevo Level 2 – Einheit 16/16",
+     "art": "Kurs",
+     "start": "2027-06-28T17:30",
+     "ende": "2027-06-28T18:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2944"
+    },
+    {
+     "titel": "Tango Nuevo Level 3 – Einheit 1/16",
+     "art": "Kurs",
+     "start": "2027-02-22T18:30",
+     "ende": "2027-02-22T19:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2945"
+    },
+    {
+     "titel": "Tango Nuevo Level 3 – Einheit 2/16",
+     "art": "Kurs",
+     "start": "2027-03-01T18:30",
+     "ende": "2027-03-01T19:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2945"
+    },
+    {
+     "titel": "Tango Nuevo Level 3 – Einheit 3/16",
+     "art": "Kurs",
+     "start": "2027-03-08T18:30",
+     "ende": "2027-03-08T19:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2945"
+    },
+    {
+     "titel": "Tango Nuevo Level 3 – Einheit 4/16",
+     "art": "Kurs",
+     "start": "2027-03-15T18:30",
+     "ende": "2027-03-15T19:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2945"
+    },
+    {
+     "titel": "Tango Nuevo Level 3 – Einheit 5/16",
+     "art": "Kurs",
+     "start": "2027-03-22T18:30",
+     "ende": "2027-03-22T19:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2945"
+    },
+    {
+     "titel": "Tango Nuevo Level 3 – Einheit 6/16",
+     "art": "Kurs",
+     "start": "2027-04-05T18:30",
+     "ende": "2027-04-05T19:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2945"
+    },
+    {
+     "titel": "Tango Nuevo Level 3 – Einheit 7/16",
+     "art": "Kurs",
+     "start": "2027-04-12T18:30",
+     "ende": "2027-04-12T19:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2945"
+    },
+    {
+     "titel": "Tango Nuevo Level 3 – Einheit 8/16",
+     "art": "Kurs",
+     "start": "2027-04-19T18:30",
+     "ende": "2027-04-19T19:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2945"
+    },
+    {
+     "titel": "Tango Nuevo Level 3 – Einheit 9/16",
+     "art": "Kurs",
+     "start": "2027-04-26T18:30",
+     "ende": "2027-04-26T19:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2945"
+    },
+    {
+     "titel": "Tango Nuevo Level 3 – Einheit 10/16",
+     "art": "Kurs",
+     "start": "2027-05-03T18:30",
+     "ende": "2027-05-03T19:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2945"
+    },
+    {
+     "titel": "Tango Nuevo Level 3 – Einheit 11/16",
+     "art": "Kurs",
+     "start": "2027-05-24T18:30",
+     "ende": "2027-05-24T19:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2945"
+    },
+    {
+     "titel": "Tango Nuevo Level 3 – Einheit 12/16",
+     "art": "Kurs",
+     "start": "2027-05-31T18:30",
+     "ende": "2027-05-31T19:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2945"
+    },
+    {
+     "titel": "Tango Nuevo Level 3 – Einheit 13/16",
+     "art": "Kurs",
+     "start": "2027-06-07T18:30",
+     "ende": "2027-06-07T19:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2945"
+    },
+    {
+     "titel": "Tango Nuevo Level 3 – Einheit 14/16",
+     "art": "Kurs",
+     "start": "2027-06-14T18:30",
+     "ende": "2027-06-14T19:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2945"
+    },
+    {
+     "titel": "Tango Nuevo Level 3 – Einheit 15/16",
+     "art": "Kurs",
+     "start": "2027-06-21T18:30",
+     "ende": "2027-06-21T19:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2945"
+    },
+    {
+     "titel": "Tango Nuevo Level 3 – Einheit 16/16",
+     "art": "Kurs",
+     "start": "2027-06-28T18:30",
+     "ende": "2027-06-28T19:25",
+     "ort": "Tanzvilla am Geidorfplatz",
+     "adresse": "Geidorfplatz, Graz",
+     "stadt": "Graz",
+     "kontakt": "",
+     "preis": "249 € pro Person für 16 Einheiten",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.connydado.at/kurse/tango-argentino/",
+     "kurs": "2945"
+    }
+   ],
+   "stand": "2026-12-28T17:11",
    "fehler": null
   },
   "tangofestival": {
@@ -14214,7 +17120,7 @@
      "url": "https://tangofestival.si/EN"
     }
    ],
-   "stand": "2026-12-28T06:53",
+   "stand": "2026-12-28T17:11",
    "fehler": null
   },
   "festivalito": {
@@ -14235,7 +17141,7 @@
      "url": "https://www.milonguero.si/index.php?page=en"
     }
    ],
-   "stand": "2026-12-28T06:53",
+   "stand": "2026-12-28T17:11",
    "fehler": null
   },
   "milonguita": {
@@ -15981,7 +18887,7 @@
      "url": "https://tangodjalenka.eu/la-milonguita/"
     }
    ],
-   "stand": "2026-12-28T06:53",
+   "stand": "2026-12-28T17:11",
    "fehler": null
   },
   "calesita": {
@@ -16094,7 +19000,7 @@
      "url": "https://www.calesitatango.si/event/milonga-la-calesita-sobota-22-7-2023/"
     }
    ],
-   "stand": "2026-12-28T06:53",
+   "stand": "2026-12-28T17:11",
    "fehler": null
   },
   "tangosi": {
@@ -16345,7 +19251,7 @@
      "url": "https://tango.si/zacetni-tecaj/"
     }
    ],
-   "stand": "2026-12-28T06:53",
+   "stand": "2026-12-28T17:11",
    "fehler": null
   },
   "vijavaja": {
@@ -16859,7 +19765,7 @@
      "url": "https://www.vija-vaja.org/"
     }
    ],
-   "stand": "2026-12-28T06:53",
+   "stand": "2026-12-28T17:11",
    "fehler": null
   },
   "matango": {
@@ -16880,7 +19786,7 @@
      "url": "https://www.matango.si/"
     }
    ],
-   "stand": "2026-12-28T06:53",
+   "stand": "2026-12-28T17:11",
    "fehler": null
   },
   "pingi": {
@@ -17124,12 +20030,12 @@
      "url": "https://pingi.si/tango-argentino/"
     }
    ],
-   "stand": "2026-12-28T06:53",
+   "stand": "2026-12-28T17:11",
    "fehler": null
   },
   "gutegeschichte": {
    "termine": [],
-   "stand": "2026-12-28T06:53",
+   "stand": "2026-12-28T17:11",
    "fehler": null
   },
   "tangosur": {
@@ -17584,7 +20490,7 @@
      "url": "https://tango-sur.wixsite.com/tango-sur/events"
     }
    ],
-   "stand": "2026-12-28T06:53",
+   "stand": "2026-12-28T17:11",
    "fehler": null
   },
   "tangograz": {
@@ -21719,7 +24625,7 @@
      "url": "https://tango-graz.at/veranstaltungskalender/"
     }
    ],
-   "stand": "2026-12-28T06:53",
+   "stand": "2026-12-28T17:11",
    "fehler": null
   },
   "tangoslovenija": {
@@ -22880,7 +25786,7 @@
      "url": "https://tangoslovenija.si/"
     }
    ],
-   "stand": "2026-12-28T06:53",
+   "stand": "2026-12-28T17:11",
    "fehler": null
   },
   "wien": {
@@ -38007,11 +40913,11 @@
     }
    ],
    "stand": "2026-12-28T06:53",
-   "fehler": null
+   "fehler": "HTTPError: HTTP Error 500: Internal Server Error"
   },
   "tangokalender": {
    "termine": [],
-   "stand": "2026-12-28T06:53",
+   "stand": "2026-12-28T17:11",
    "fehler": null
   }
  },
@@ -38044,6 +40950,12 @@
    "name": "Tango Graz, Infos",
    "url": "https://tango-graz.at/rund-um-den-tango/",
    "summe": "2aab6f7b389f18d092ca9cbffc4f0a63479340cee4eb592cc9af397515c63692",
+   "fehler": null
+  },
+  "https://www.tangograzioso.at/page/Kurs/kurse.htm": {
+   "name": "Tango GRAZioso, Unterricht (Tango-Baustelle, Graz)",
+   "url": "https://www.tangograzioso.at/page/Kurs/kurse.htm",
+   "summe": "2f909c60439998cee76318011035b1ce7f9ce98c98f056dd15dbd7077b20dcd8",
    "fehler": null
   },
   "https://tango-sur.wixsite.com/tango-sur/events": {
