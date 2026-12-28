@@ -40,7 +40,7 @@ jobs:
           python3 update.py
           mkdir -p _site
           cp kalender.html _site/index.html
-          cp symbol-*.png manifest.webmanifest _site/
+          cp symbol-*.png manifest.webmanifest leaflet.js leaflet.css _site/
 
       - name: Stand sichern, damit bei Ausfällen die alten Daten bleiben
         run: |
