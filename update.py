@@ -207,6 +207,14 @@ def region(stadt):
     return "Übriges Slowenien"
 
 
+def gruppe(stadt):
+    """Auswahl auf der Seite. Zum Erkennen doppelter Termine dient weiterhin region()."""
+    r = region(stadt)
+    if r in ("Wien und Umgebung", "Kärnten"):
+        return r
+    return "Steiermark" if r in ("Graz", "Steiermark außerhalb von Graz") else "Slowenien"
+
+
 def ort_erkennen(ort, titel, beschreibung, stadt):
     """Findet den Spielort zuerst im Ortsfeld, dann in Titel und Beschreibung."""
     for feld in (ort, titel, beschreibung):
@@ -756,6 +764,69 @@ def q_donchev():
     return termine, anzahl
 
 
+VORHER = {}             # zuletzt gelesene Termine je Quelle
+
+
+def connydado_lesen(daten, vorher, jetzt):
+    """Tanzschule Conny & Dado: jeder Kurs mit allen Abenden, Zeiten in UTC.
+
+    Hat ein Kurs begonnen, kann er aus der Liste fallen, weil man sich nicht mehr anmelden kann.
+    Seine angekündigten Abende bleiben dann stehen. Fehlt ein Kurs schon vor dem Beginn, verschwindet er.
+    """
+    termine, anzahl, gelistet = [], 0, set()
+    for bereich in daten["levelCategories"]:
+        for stufe in bereich["levels"]:
+            for k in stufe["courses"]:
+                nummer = str(k["dataCourseId"]).split("-")[0]
+                abende = sorted((e["startDate"], e["endDate"]) for e in k["events"])
+                if not abende:
+                    continue
+                gelistet.add(nummer)
+                gesamt = max(int(k.get("numberOfEvents") or 0), len(abende))
+                name = einzeilig(k.get("displayName") or stufe["name"])
+                if not re.search("tango", name, re.I):
+                    name = "Tango Argentino " + name
+                preis = re.search(r"(\d+)(?:,(\d\d))?", k.get("price") or "")
+                preis = preis[1] + ("," + preis[2] if preis[2] not in (None, "00") else "") + " € pro Person" if preis else ""
+                if preis and gesamt > 1:
+                    preis += " für %d Einheiten" % gesamt
+                saal = einzeilig(k.get("floor") or "")
+                if "tanzvilla" in (k.get("location") or "").lower():
+                    ort = dict(ort="Tanzvilla am Geidorfplatz", adresse="Geidorfplatz, Graz")
+                elif (k.get("location") or "").strip().lower() == "tanzschule":
+                    ort = dict(ort="Tanzschule Conny & Dado" + (", " + saal if saal else ""), adresse="Körösistraße 81, 8010 Graz")
+                else:
+                    ort = dict(ort=einzeilig(k.get("location") or ""), hinweise=["Kursort auf der Website prüfen."])
+                for nr, (a, b) in enumerate(abende, gesamt - len(abende) + 1):
+                    anzahl += 1
+                    s, e = (iso(utc_zu_lokal(datetime.strptime(z[:16], "%Y-%m-%dT%H:%M"))) for z in (a, b))
+                    termine.append(termin(name + (" – Einheit %d/%d" % (nr, gesamt) if gesamt > 1 else ""), "Kurs", s, e,
+                                          stadt="Graz", preis=preis, kontakt="info@connydado.at, +43 664 1583322",
+                                          beschreibung="Unterricht: %s." % einzeilig(k["teacher"]).rstrip(".") if k.get("teacher") else "",
+                                          url="https://www.connydado.at/kurse/tango-argentino/", kurs=nummer, **ort))
+    da = {(t["kurs"], t["start"]) for t in termine}
+    beginn = {}
+    for t in vorher:
+        beginn[t.get("kurs")] = min(t["start"], beginn.get(t.get("kurs"), t["start"]))
+    for t in vorher:
+        if t.get("kurs") and (t["kurs"], t["start"]) not in da and (
+                t["start"] < jetzt or (t["kurs"] not in gelistet and beginn[t["kurs"]] < jetzt)):
+            t = dict(t, hinweise=list(t["hinweise"]))
+            merksatz = "Kurs läuft bereits, Termin laut Ankündigung vor Kursbeginn. Einstieg bitte bei der Tanzschule erfragen."
+            if t["kurs"] not in gelistet and merksatz not in t["hinweise"]:
+                t["hinweise"].append(merksatz)
+            termine.append(t)
+    return termine, anzahl
+
+
+def q_connydado():
+    """Kursplan, den die Tanzschule auf ihrer Seite einbindet. Typ 16 ist Tango Argentino."""
+    daten = json.loads(hole("https://tanzschule-conny-and-dado-production.up.railway.app/api/two?type=16"))
+    if daten.get("name") != "Tango Argentino":
+        raise ValueError("Kursplan enthält nicht mehr Tango Argentino")
+    return connydado_lesen(daten, VORHER.get("connydado", []), datetime.now().strftime("%Y-%m-%dT%H:%M"))
+
+
 def q_tangodanza():
     """Österreichische Einträge mit Postleitzahl 1 (Wien), 8 (Steiermark) oder 9 (Kärnten, ohne Osttirol)."""
     basis = "https://www.tangodanza.de/"
@@ -1066,6 +1137,7 @@ def q_gutegeschichte():
 
 QUELLEN = [  # Reihenfolge = Vorrang beim Zusammenführen doppelter Einträge
     ("donchev", "Tanzschule Donchev, Graz", "https://donchev.at/calendar", q_donchev),
+    ("connydado", "Tanzschule Conny & Dado, Graz", "https://www.connydado.at/kurse/tango-argentino/", q_connydado),
     ("tangofestival", "Ljubljana Tango Festival", "https://tangofestival.si/EN", q_tangofestival),
     ("festivalito", "Festivalito Rural, Veržej", "https://www.milonguero.si/index.php?page=en", q_festivalito),
     ("milonguita", "La Milonguita, Ljubljana", "https://tangodjalenka.eu/la-milonguita/", q_milonguita),
@@ -1098,11 +1170,21 @@ BEOBACHTET = [
     ("MaTango, Aktuelles (Maribor)", "https://www.matango.si/"),
     ("Tango.si, Workshops (Ljubljana)", "https://tango.si/dogodki/"),
     ("Tango Graz, Infos", "https://tango-graz.at/rund-um-den-tango/"),
+    ("Tango GRAZioso, Unterricht (Tango-Baustelle, Graz)", "https://www.tangograzioso.at/page/Kurs/kurse.htm"),
     ("Tango Sur, Veranstaltungen (Klagenfurt)", "https://tango-sur.wixsite.com/tango-sur/events"),
     ("Tangofestival Carinthia (Feldkirchen)", "https://www.tangofestival-carinthia.at/"),
 ]
 if OEFFENTLICH:                          # dort werden die Termine nicht übernommen
     BEOBACHTET.append(("kultur-forum-amthof, Tango (Feldkirchen)", "https://www.kultur-forum-amthof.at/tango.html"))
+
+# Tanzschulen, deren Unterricht nicht im Kalender steht: ohne aktuelle Termine auf der Website
+# oder mit einem Impressum, das die Übernahme von Inhalten untersagt.
+TANZSCHULEN = [
+    ("Graz", "Tango-Baustelle (Tango GRAZioso)", "https://www.tangograzioso.at/page/Kurs/kurse.htm"),
+    ("Pöllau", "Nicolás Bertucci", "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Erlebnisse/Nicolas-Betucci-Tango-Argentino_asd_57042164"),
+    ("Kärnten", "Cali-Cube Sports, Tango Argentino (Sportunion)", "https://sportunion.at/ktn/sport-angebote/tango-argentino-2/"),
+    ("Wien", "Tanzschule Lamp", "https://www.tanzschule-lamp.at/tanzkurse/specials"),
+]
 
 # Facebook wird bewusst nicht ausgelesen, nur zum Nachsehen verlinkt.
 FACEBOOK = [
@@ -1222,7 +1304,7 @@ def zusammenfuehren(gruppen):
         elif not t["ort"]:
             t["hinweise"].append("Die Quelle nennt keinen genauen Ort.")
         t.pop("url", None)
-        t["region"] = region(t["stadt"])
+        t["region"] = gruppe(t["stadt"])
         t["hinweise"] = list(dict.fromkeys(t["hinweise"]))
         t["id"] = hashlib.md5((t["start"] + t["titel"] + t["stadt"]).encode()).hexdigest()[:10]
     return sorted(ergebnis, key=lambda t: (t["start"], t["titel"]))
@@ -1398,6 +1480,7 @@ def main():
         stand = {}
     alt = stand.get("quellen", {})
     CACHE.update(stand.get("cache", {}))
+    VORHER.update({k: q.get("termine", []) for k, q in alt.items()})
 
     aktiv = [q for q in QUELLEN if not (OEFFENTLICH and q[0] in NUR_PRIVAT)]
     with ThreadPoolExecutor(6) as pool:
@@ -1439,6 +1522,7 @@ def main():
     seite = {"erstellt": jetzt,
              "neu_tage": NEU_TAGE, "zeiten": os.environ.get("TANGO_ZEITEN", ""), "termine": termine, "quellen": anzeige, "meldungen": meldungen,
              "beobachtet": [{k: b.get(k) for k in ("name", "url", "geaendert", "fehler")} for b in beobachtet],
+             "tanzschulen": [{"stadt": s, "name": n, "url": u} for s, n, u in TANZSCHULEN],
              "facebook": [{"stadt": s, "name": n, "url": u} for s, n, u in FACEBOOK]}
     if OEFFENTLICH:
         seite["oeffentlich"] = [{"name": n, "url": u} for k, n, u, _ in QUELLEN if k in NUR_PRIVAT]

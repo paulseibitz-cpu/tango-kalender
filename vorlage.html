@@ -69,7 +69,7 @@ a.knopf { text-decoration: none; display: inline-flex; align-items: center; }
 .tag.fremd .zahl { color: var(--leise); }
 .zahl { border: 0; background: none; padding: 2px 6px; border-radius: 5px; font-variant-numeric: tabular-nums; }
 .zahl:hover { background: var(--grund); }
-.heute .zahl { background: var(--akzent); color: var(--auf-akzent); }
+.tag.heute .zahl { background: var(--akzent); color: var(--auf-akzent); }
 .ev { display: block; width: 100%; text-align: left; border: 0; border-radius: 4px; padding: 2px 6px; margin-top: 3px;
   font-size: .8rem; line-height: 1.35; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
   background: color-mix(in srgb, var(--farbe) 13%, var(--flaeche)); color: var(--tinte); }
@@ -184,6 +184,13 @@ footer { padding: 6px 0 40px; }
   <div id="kalender"></div>
   <p class="leise" id="legende">Nur umrandete Einträge sind unbestätigt: Sie sind aus Wochenplänen hochgerechnet oder stehen nur in Sammelkalendern.</p>
 
+  <details id="schul-bereich">
+    <summary>Weitere Tanzschulen mit Tango-Unterricht</summary>
+    <div>
+      <p>Der Unterricht im Kalender steht unter „Kurs“ und „Workshop“. Bei diesen Tanzschulen bitte selbst nachsehen, ihre Termine lassen sich nicht übernehmen.</p>
+      <ul class="fb" id="tanzschulen"></ul>
+    </div>
+  </details>
   <details id="fb-bereich">
     <summary>Facebook-Seiten zum Nachsehen</summary>
     <div>
@@ -214,10 +221,10 @@ const DATEN = /*DATEN*/null;
 const MONATE = ["Jänner","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
 const TAGE = ["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
 const ARTEN = ["Milonga","Practica","Kurs","Workshop","Festival","Konzert","Show","Sonstiges"];
-const REGIONEN = ["Steiermark","Graz","Steiermark außerhalb von Graz","Kärnten","Wien und Umgebung","Maribor","Celje und Umgebung","Ljubljana","Übriges Slowenien"];
-/* So öffnet sich der Kalender. "Steiermark" umfasst Graz und die übrige Steiermark, "" sind alle Regionen. */
+const REGIONEN = ["Wien und Umgebung","Steiermark","Kärnten","Slowenien"];
+/* So öffnet sich der Kalender. "" sind alle Regionen. */
 const STANDARD = {region: "Steiermark", arten: ["Milonga","Practica","Festival"]};
-const inRegion = (t, r) => !r || t.region === r || (r === "Steiermark" && /^(Graz|Steiermark)/.test(t.region));
+const inRegion = (t, r) => !r || t.region === r;
 const $ = id => document.getElementById(id);
 
 function el(name, eigenschaften = {}, ...kinder) {
@@ -430,6 +437,7 @@ function zeichneRahmen() {
       knopf.setAttribute("aria-pressed", aktiveArten.has(a)); zeichne(); }}, el("span", {class: "punkt"}), a);
     $("arten").append(knopf);
   }
+  for (const s of DATEN.tanzschulen) $("tanzschulen").append(el("li", {}, link(s.url, s.name), el("span", {class: "leise"}, ` ${s.stadt}`)));
   for (const f of DATEN.facebook) $("facebook").append(el("li", {}, link(f.url, f.name), el("span", {class: "leise"}, ` ${f.stadt}`)));
   for (const q of DATEN.quellen) $("quellen").append(el("tr", {}, el("td", {}, link(q.url, q.name)),
     el("td", {class: "zahlspalte"}, q.kommend ? String(q.kommend) : "derzeit keine"),
@@ -456,7 +464,7 @@ try {
   sessionStorage.removeItem("auswahl");
   if (gemerkt) {
     anker = alsDatum(gemerkt[0]); ansicht = gemerkt[1];
-    vorwahl = {region: gemerkt[2], arten: gemerkt[3]};
+    vorwahl = {region: !gemerkt[2] || REGIONEN.includes(gemerkt[2]) ? gemerkt[2] : STANDARD.region, arten: gemerkt[3]};
     $("suche").value = gemerkt[4]; $("unbestaetigt").checked = gemerkt[5];
   }
 } catch {}
