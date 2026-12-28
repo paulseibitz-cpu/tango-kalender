@@ -4,22 +4,22 @@
   "lang": "de-AT",
   "start_url": "./",
   "display": "browser",
-  "background_color": "#f6efdb",
-  "theme_color": "#f6efdb",
+  "background_color": "#d9c3a0",
+  "theme_color": "#d9c3a0",
   "icons": [
     {
-      "src": "symbol-180.png",
+      "src": "symbol-180.png?2",
       "sizes": "180x180",
       "type": "image/png"
     },
     {
-      "src": "symbol-512.png",
+      "src": "symbol-512.png?2",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "symbol-512.png",
+      "src": "symbol-maske-512.png?2",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

@@ -1,0 +1,3 @@
+# Zählt die Seitenaufrufe über goatcounter.com, ohne Cookies.
+# In die Zeile darunter kommt der Code, den du dort beim Anmelden wählst, zum Beispiel: tango-kalender
+# Steht hier kein Code, wird nichts gezählt. Zeilen mit # werden ignoriert.

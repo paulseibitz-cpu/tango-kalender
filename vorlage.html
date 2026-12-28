@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-title" content="Tango">
-<link rel="icon" type="image/png" sizes="48x48" href="symbol-48.png">
-<link rel="icon" type="image/png" sizes="512x512" href="symbol-512.png">
-<link rel="apple-touch-icon" href="symbol-180.png">
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="48x48" href="symbol-48.png?2">
+<link rel="icon" type="image/png" sizes="512x512" href="symbol-512.png?2">
+<link rel="apple-touch-icon" href="symbol-180.png?2">
+<link rel="manifest" href="manifest.webmanifest?2">
 <title>Tango-Kalender Steiermark, Kärnten, Wien und Slowenien</title>
 <style>
 :root {
@@ -58,6 +58,9 @@ a.knopf { text-decoration: none; display: inline-flex; align-items: center; }
 .arten button[aria-pressed=false] .punkt { background: none; box-shadow: inset 0 0 0 2px var(--farbe); }
 .punkt { width: 10px; height: 10px; border-radius: 50%; background: var(--farbe); flex: none; }
 #suche { width: 270px; }
+#veranstalter { max-width: 270px; }
+#naechster:not(:empty) { margin-bottom: 14px; display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
+#naechster p { margin: 0; }
 .schalter { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; }
 .schalter input { width: 18px; height: 18px; accent-color: var(--akzent); }
 
@@ -139,6 +142,7 @@ footer { padding: 6px 0 40px; }
   .leiste .rechts { margin-left: 0; width: 100%; }
   .leiste .rechts .knopf { flex: 1; }
   .leiste select, .leiste input[type=search] { flex: 1 1 100%; width: 100%; }
+  #veranstalter { max-width: none; }
   .tag { min-height: 58px; text-align: center; }
   .tag .ev, .tag .mehr { display: none; }
   .zahl { min-height: 40px; width: 100%; }
@@ -176,11 +180,13 @@ footer { padding: 6px 0 40px; }
   </div>
   <div class="leiste">
     <select id="region" aria-label="Region"><option value="">Alle Regionen</option></select>
+    <select id="veranstalter" aria-label="Veranstalter"></select>
     <input type="search" id="suche" placeholder="Titel, Ort oder DJ suchen" aria-label="Suche">
     <label class="schalter"><input type="checkbox" id="unbestaetigt" checked> Unbestätigte Termine zeigen</label>
   </div>
   <div class="arten" id="arten" role="group" aria-label="Arten von Veranstaltungen"></div>
   <section id="neu" aria-label="Neu hinzugekommene Termine"></section>
+  <div id="naechster"></div>
   <div id="kalender"></div>
   <p class="leise" id="legende">Nur umrandete Einträge sind unbestätigt: Sie sind aus Wochenplänen hochgerechnet oder stehen nur in Sammelkalendern.</p>
 
@@ -210,7 +216,7 @@ footer { padding: 6px 0 40px; }
     </div>
   </details>
   <footer class="leise"><p id="weitere"></p><p><strong>Haftung:</strong> Die Termine stammen aus den verlinkten Quellen, werden großteils automatisch übernommen und sind ohne Gewähr. Für Richtigkeit, Vollständigkeit und Aktualität sowie für Änderungen und Absagen übernehme ich keine Haftung. Verantwortlich für die Veranstaltungen sind die Veranstalter, für verlinkte Seiten deren Betreiber. Bitte vor der Anfahrt beim Veranstalter nachsehen.</p>
-    <p id="datenschutz" hidden><strong>Datenschutz:</strong> Diese Seite verwendet keine Cookies und keine Besucherstatistik. Sie liegt bei GitHub Pages, GitHub verarbeitet dabei die IP-Adressen der Besucher. <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a></p>
+    <p id="datenschutz" hidden><strong>Datenschutz:</strong> <span id="statistik">Diese Seite verwendet keine Cookies und keine Besucherstatistik.</span> Die Seite liegt bei GitHub Pages, GitHub verarbeitet dabei die IP-Adressen der Besucher. <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a></p>
     <p id="betreiber" hidden><strong>Medieninhaber:</strong> </p></footer>
 </main>
 <dialog id="fenster" aria-labelledby="fenster-titel"><div class="inhalt" id="fenster-inhalt"></div></dialog>
@@ -261,9 +267,9 @@ function tageVon(t) {
 }
 
 function gefiltert() {
-  const r = $("region").value, q = $("suche").value.trim().toLowerCase(), u = $("unbestaetigt").checked;
-  return DATEN.termine.filter(t => aktiveArten.has(t.art) && inRegion(t, r) && (u || t.status !== "unbestaetigt") &&
-    (!q || [t.titel, t.ort, t.adresse, t.stadt, t.beschreibung].join(" ").toLowerCase().includes(q)));
+  const r = $("region").value, v = $("veranstalter").value, q = $("suche").value.trim().toLowerCase(), u = $("unbestaetigt").checked;
+  return DATEN.termine.filter(t => aktiveArten.has(t.art) && inRegion(t, r) && (!v || t.veranstalter === v) && (u || t.status !== "unbestaetigt") &&
+    (!q || [t.titel, t.ort, t.adresse, t.stadt, t.beschreibung, t.veranstalter].join(" ").toLowerCase().includes(q)));
 }
 
 function nachTagen() {
@@ -285,8 +291,54 @@ let alleNeuen = false;
 const zaehltAlsNeu = t => istNeu(t) && t.status !== "abgesagt" && (t.ende || t.start).slice(0, 10) >= HEUTE;
 function allesZeigen() {
   $("region").value = ""; $("suche").value = ""; $("unbestaetigt").checked = true;
-  for (const k of $("arten").children) { aktiveArten.add(k.dataset.art); k.setAttribute("aria-pressed", true); }
+  fuelleVeranstalter(""); artenVorher = null;
+  setzeArten(ARTEN); zeichne();
+}
+function setzeArten(arten) {
+  aktiveArten.clear();
+  for (const k of $("arten").children) {
+    if (arten.includes(k.dataset.art)) aktiveArten.add(k.dataset.art);
+    k.setAttribute("aria-pressed", aktiveArten.has(k.dataset.art));
+  }
+}
+
+/* Zur Auswahl stehen die Veranstalter der gewählten Region, die noch kommende Termine haben. */
+let artenVorher = null;        // Arten vor der Wahl eines Veranstalters
+function fuelleVeranstalter(wahl) {
+  const r = $("region").value, feld = $("veranstalter");
+  const alle = region => [...new Set(DATEN.termine.filter(t => inRegion(t, region) && (t.ende || t.start).slice(0, 10) >= HEUTE).map(t => t.veranstalter))];
+  const namen = region => alle(region).filter(n => n !== DATEN.sonstige).sort((a, b) => a.localeCompare(b, "de"));
+  const punkte = liste => liste.map(n => el("option", {value: n}, n));
+  feld.replaceChildren(el("option", {value: ""}, "Alle Veranstalter"),
+    ...(r ? punkte(namen(r)) : REGIONEN.map(x => el("optgroup", {label: x}, ...punkte(namen(x))))),
+    ...(alle(r).includes(DATEN.sonstige) ? punkte([DATEN.sonstige]) : []));
+  feld.value = wahl;
+  if (feld.selectedIndex < 0) feld.value = "";
+}
+/* Bei einem Veranstalter erscheinen alle seine Termine, auch der Unterricht. Danach gilt wieder die frühere Auswahl. */
+function veranstalterGewaehlt() {
+  if ($("veranstalter").value) {
+    if (!artenVorher) artenVorher = [...aktiveArten];
+    setzeArten(ARTEN);
+  } else if (artenVorher) { setzeArten(artenVorher); artenVorher = null; }
   zeichne();
+}
+function regionGewaehlt() {
+  fuelleVeranstalter($("veranstalter").value);
+  $("veranstalter").value ? zeichne() : veranstalterGewaehlt();
+}
+
+/* Ist der gezeigte Zeitraum leer, führt ein Button zum nächsten passenden Termin. */
+function zeichneNaechsten() {
+  const ziel = $("naechster"), erster = ansicht === "woche" ? montagVon(anker) : new Date(anker.getFullYear(), anker.getMonth(), 1);
+  const ende = ansicht === "woche" ? new Date(erster.getFullYear(), erster.getMonth(), erster.getDate() + 7) : new Date(erster.getFullYear(), erster.getMonth() + 1, 1);
+  const ab = [schluessel(erster), HEUTE].sort()[1], bis = schluessel(ende);
+  ziel.replaceChildren();
+  if (bis <= HEUTE) return;
+  const tage = [...nachTagen().keys()].filter(k => k >= ab).sort();
+  if (!tage.length || tage[0] < bis) return;
+  ziel.append(el("p", {class: "leise"}, `Hier ${ab === HEUTE ? "gibt es ab heute" : "gibt es"} keine Termine für diese Auswahl.`),
+    el("button", {class: "knopf", onclick: () => { anker = alsDatum(tage[0]); zeichne(); }}, `Zum nächsten Termin: ${langesDatum(tage[0])}`));
 }
 function zeichneNeue() {
   const gruppen = new Map();
@@ -371,6 +423,7 @@ function zeichneListe(ziel) {
     kasten.append(el("section", {class: "listentag"},
       el("h3", {}, `${TAGE[d.getDay()].slice(0, 2)}, ${d.getDate()}. ${MONATE[d.getMonth()]}`), el("div", {}, ...liste.map(t => zeile(t)))));
   }
+  if (!tage.length && $("naechster").children.length) return;      /* der Button zum nächsten Termin genügt */
   if (!tage.length) kasten.append(el("p", {class: "leer"}, "Keine Termine für diese Auswahl. Ein anderer Monat oder weniger Filter helfen vielleicht weiter."));
   ziel.append(kasten);
 }
@@ -383,6 +436,7 @@ function zeichne() {
   for (const a of ["monat", "woche", "liste"]) $("ansicht-" + a).setAttribute("aria-pressed", ansicht === a);
   $("legende").hidden = ansicht !== "monat" || window.innerWidth < 760;
   zeichneNeue();
+  zeichneNaechsten();
   const ziel = $("kalender"); ziel.replaceChildren();
   ({monat: zeichneMonat, woche: zeichneWoche, liste: zeichneListe})[ansicht](ziel);
 }
@@ -430,6 +484,7 @@ function zeichneRahmen() {
 
   for (const r of REGIONEN) $("region").append(el("option", {value: r}, r));
   $("region").value = vorwahl.region;
+  fuelleVeranstalter(vorwahl.veranstalter || "");
   vorwahl.arten.forEach(a => aktiveArten.add(a));
   for (const a of ARTEN.filter(a => DATEN.termine.some(t => t.art === a))) {
     const knopf = el("button", {farbe: a, "data-art": a, "aria-pressed": aktiveArten.has(a), onclick: () => {
@@ -451,12 +506,18 @@ if (DATEN.oeffentlich) {
   $("weitere").append("Weitere Termine: ", ...DATEN.oeffentlich.flatMap((q, i) => [i ? ", " : "", link(q.url, q.name)]));
   if (DATEN.betreiber) { $("betreiber").append(DATEN.betreiber); $("betreiber").hidden = false; }
   $("datenschutz").hidden = !DATEN.oeffentlich;
+  if (DATEN.zaehler) {         // Code aus zaehler.txt
+    $("statistik").replaceChildren("Diese Seite verwendet keine Cookies. Seitenaufrufe zählt der Dienst ",
+      link("https://www.goatcounter.com/help/privacy", "GoatCounter"),
+      ". Er erhält beim Aufruf die IP-Adresse, speichert sie laut eigener Angabe aber nicht, sondern nur Summen, etwa nach Tag, Land, Browser und verweisender Seite.");
+    document.head.append(el("script", {async: "", src: "https://gc.zgo.at/count.js", "data-goatcounter": `https://${DATEN.zaehler}.goatcounter.com/count`}));
+  }
 }
 /* Bleibt die Seite am Handy lange offen, lädt sie beim nächsten Ansehen die neuen Daten und behält die Auswahl. */
 const GELADEN = Date.now();
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState !== "visible" || Date.now() - GELADEN < 36e5 || !navigator.onLine || !/^http/.test(location.protocol)) return;
-  try { sessionStorage.setItem("auswahl", JSON.stringify([schluessel(anker), ansicht, $("region").value, [...aktiveArten], $("suche").value, $("unbestaetigt").checked])); } catch {}
+  try { sessionStorage.setItem("auswahl", JSON.stringify([schluessel(anker), ansicht, $("region").value, [...aktiveArten], $("suche").value, $("unbestaetigt").checked, $("veranstalter").value, artenVorher])); } catch {}
   location.reload();
 });
 try {
@@ -464,7 +525,8 @@ try {
   sessionStorage.removeItem("auswahl");
   if (gemerkt) {
     anker = alsDatum(gemerkt[0]); ansicht = gemerkt[1];
-    vorwahl = {region: !gemerkt[2] || REGIONEN.includes(gemerkt[2]) ? gemerkt[2] : STANDARD.region, arten: gemerkt[3]};
+    vorwahl = {region: !gemerkt[2] || REGIONEN.includes(gemerkt[2]) ? gemerkt[2] : STANDARD.region, arten: gemerkt[3], veranstalter: gemerkt[6]};
+    artenVorher = gemerkt[7] || null;
     $("suche").value = gemerkt[4]; $("unbestaetigt").checked = gemerkt[5];
   }
 } catch {}
@@ -480,7 +542,9 @@ $("zurueck").onclick = () => blaettern(-1);
 $("vor").onclick = () => blaettern(1);
 $("heute").onclick = () => { anker = alsDatum(HEUTE); zeichne(); };
 for (const a of ["monat", "woche", "liste"]) $("ansicht-" + a).onclick = () => { ansicht = a; zeichne(); };
-$("region").onchange = $("suche").oninput = $("unbestaetigt").onchange = zeichne;
+$("region").onchange = regionGewaehlt;
+$("veranstalter").onchange = veranstalterGewaehlt;
+$("suche").oninput = $("unbestaetigt").onchange = zeichne;
 $("fenster").addEventListener("click", ev => { if (ev.target === $("fenster")) $("fenster").close(); });
 zeichneRahmen();
 zeichne();

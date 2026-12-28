@@ -8,6 +8,10 @@ Milongas, Practicas, Kurse, Workshops, Festivals und Konzerte aus den Webseiten 
 
 **Aktualisieren:** automatisch täglich um 6:00 und 18:00 Uhr, bei viel Betrieb auf GitHub etwas später. Neu hinzugekommene Termine stehen drei Tage lang in einem eigenen Bereich.
 
+**Veranstalter:** Die Auswahl entsteht aus Titel, Ort und Quelle der Termine. Neue Veranstalter kommen in `update.py` in die Liste `VERANSTALTER`.
+
+**Seitenaufrufe:** werden nur gezählt, wenn in `zaehler.txt` ein Code von goatcounter.com steht.
+
 **Eigene Termine:** in `manuell.json` eintragen, Vorlage in der Datei. Alles darin ist öffentlich.
 
 Du bist Veranstalter und möchtest etwas korrigieren oder entfernen lassen? Bitte unter „Issues“ melden.

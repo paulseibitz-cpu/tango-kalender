@@ -35,6 +35,7 @@ AUSGABE = os.path.join(ORDNER, "kalender.html")
 DATEN = os.path.join(ORDNER, "daten.json")
 MANUELL = os.path.join(ORDNER, "manuell.json")
 BETREIBER = os.path.join(ORDNER, "betreiber.txt")
+ZAEHLER = os.path.join(ORDNER, "zaehler.txt")
 OEFFENTLICH = os.environ.get("TANGO_OEFFENTLICH") == "1"
 
 HEUTE = date.today()
@@ -213,6 +214,65 @@ def gruppe(stadt):
     if r in ("Wien und Umgebung", "Kärnten"):
         return r
     return "Steiermark" if r in ("Graz", "Steiermark außerhalb von Graz") else "Slowenien"
+
+
+# Veranstalter für die Auswahl auf der Seite: (Region, Muster für Titel, Ort und Quelle, Name).
+# Der erste Treffer zählt. Was nirgends passt, steht unter SONSTIGE.
+SONSTIGE = "Weitere Veranstalter"
+VERANSTALTER = [
+    ("Steiermark", r"donchev|\brecuerda\b", "Tanzschule Donchev"),
+    ("Steiermark", r"conny & dado", "Tanzschule Conny & Dado"),
+    ("Steiermark", r"tango-?\s?baustelle|viernes de milonga|milonga obra|h[eé]ctor & silvina|dúo ranas", "Tango-Baustelle"),
+    ("Steiermark", r"tanzvilla", "Tanzvilla am Geidorfplatz"),
+    ("Steiermark", r"tu graz", "Tango an der TU Graz"),
+    ("Steiermark", r"pierre.{0,2}s caf|atelier 12", "Tevango (Pierre’s Cafe, Atelier 12)"),
+    ("Steiermark", r"retzhof", "Schloss Retzhof"),
+    ("Steiermark", r"gute geschichte", "Gute Geschichte, Kapfenberg"),
+    ("Kärnten", r"tango sur\b", "Tango Sur"),
+    ("Kärnten", r"amthof", "kultur-forum-amthof"),
+    ("Slowenien", r"calesita", "Calesita Tango"),
+    ("Slowenien", r"festivalito rural|milonguero\W*s[ií]\b", "Milonguero?Sí!"),
+    ("Slowenien", r"la milonguita", "La Milonguita"),
+    ("Slowenien", r"tangofestival|ljubljana tango festival|ljubljana international tango", "Ljubljana Tango Festival"),
+    ("Slowenien", r"pingi", "Plesna šola Pingi"),
+    ("Slowenien", r"matango|vetrinj", "MaTango"),
+    ("Slowenien", r"tango\W{0,2}si\b|dijaški dom tabor", "Tango.si"),
+    ("Slowenien", r"vija vaja|dobrna tango", "Vija Vaja"),
+    ("Slowenien", r"ziva center|infinit[ao]", "Buenas Vibras"),
+    ("Slowenien", r"studio ba tango|floortech", "Studio BA Tango"),
+    ("Wien und Umgebung", r"morocha", "La Morocha"),
+    ("Wien und Umgebung", r"osvaldo", "Osvaldo Tango Marathon"),
+    ("Wien und Umgebung", r"vienna calling", "Vienna Calling"),
+    ("Wien und Umgebung", r"amigos del tango|amigos practilonga", "Amigos del Tango"),
+    ("Wien und Umgebung", r"tango mango", "Tango Mango"),
+    ("Wien und Umgebung", r"one\s?tango salon|\bone tango\b|onederful", "ONE Tango"),
+    ("Wien und Umgebung", r"lillis", "Lillis Ballroom"),
+    ("Wien und Umgebung", r"galeria ideal", "Galeria Ideal"),
+    ("Wien und Umgebung", r"abrazatango|tres mil|jessica gerdel", "Abrazatango"),
+    ("Wien und Umgebung", r"acostango|schönbrunner str\. 58", "Studio Acostango"),
+    ("Wien und Umgebung", r"sayaka", "Sayaka & Joscha"),
+    ("Wien und Umgebung", r"martin maldonado", "Martin Maldonado"),
+    ("Wien und Umgebung", r"rafael ramirez|be tango\. be art", "Nastasja Sas & Rafael Ramirez"),
+    ("Wien und Umgebung", r"tango caf[eé]", "Tango Café Vienna"),
+    ("Wien und Umgebung", r"mit traude", "Tango mit Traude"),
+    ("Wien und Umgebung", r"tangobar\b", "Tangobar"),
+    ("Wien und Umgebung", r"rote[nr]? bar", "Rote Bar im Volkstheater"),
+    ("Wien und Umgebung", r"tangoacademia|tangoloft", "Tangoacademia im Tangoloft"),
+    ("Wien und Umgebung", r"atelier sol", "Atelier SOL"),
+    ("Wien und Umgebung", r"tango interactive", "Tango Interactive"),
+    ("Wien und Umgebung", r"tango brothers", "Tango Brothers"),
+    ("Wien und Umgebung", r"ayres de tango", "Ayres de Tango"),
+    ("Wien und Umgebung", r"talquenca|malzgas+e 12", "Jorge Talquenca"),
+    ("Wien und Umgebung", r"fiferna|hernán toledo", "Anita Fiferna & Hernán Toledo"),
+    ("Wien und Umgebung", r"sylvia & bernd", "Sylvia & Bernd"),
+    ("Wien und Umgebung", r"\btando\b|neolonga", "TanDo e.V."),
+]
+
+
+def veranstalter(t):
+    """Ordnet einen Termin nach Titel, Ort und Quelle einem Veranstalter zu."""
+    text = " | ".join([t["titel"], t["ort"]] + [q["name"] for q in t["quellen"]])
+    return next((name for r, muster, name in VERANSTALTER if r == t["region"] and re.search(muster, text, re.I)), SONSTIGE)
 
 
 def ort_erkennen(ort, titel, beschreibung, stadt):
@@ -1305,6 +1365,7 @@ def zusammenfuehren(gruppen):
             t["hinweise"].append("Die Quelle nennt keinen genauen Ort.")
         t.pop("url", None)
         t["region"] = gruppe(t["stadt"])
+        t["veranstalter"] = veranstalter(t)
         t["hinweise"] = list(dict.fromkeys(t["hinweise"]))
         t["id"] = hashlib.md5((t["start"] + t["titel"] + t["stadt"]).encode()).hexdigest()[:10]
     return sorted(ergebnis, key=lambda t: (t["start"], t["titel"]))
@@ -1388,6 +1449,16 @@ def schreibe(pfad, text):
     with open(tmp, "w", encoding="utf-8") as f:
         f.write(text)
     os.replace(tmp, pfad)
+
+
+def zaehler_lesen():
+    """Code bei goatcounter.com aus zaehler.txt. Ohne Code werden keine Aufrufe gezählt."""
+    try:
+        with open(ZAEHLER, encoding="utf-8") as f:
+            code = "".join(z.strip() for z in f if not z.startswith("#")).lower()
+    except FileNotFoundError:
+        return ""
+    return code if re.fullmatch(r"[a-z0-9][a-z0-9-]*", code) else ""
 
 
 def abrufen(quelle):
@@ -1522,6 +1593,7 @@ def main():
     seite = {"erstellt": jetzt,
              "neu_tage": NEU_TAGE, "zeiten": os.environ.get("TANGO_ZEITEN", ""), "termine": termine, "quellen": anzeige, "meldungen": meldungen,
              "beobachtet": [{k: b.get(k) for k in ("name", "url", "geaendert", "fehler")} for b in beobachtet],
+             "sonstige": SONSTIGE,
              "tanzschulen": [{"stadt": s, "name": n, "url": u} for s, n, u in TANZSCHULEN],
              "facebook": [{"stadt": s, "name": n, "url": u} for s, n, u in FACEBOOK]}
     if OEFFENTLICH:
@@ -1531,6 +1603,7 @@ def main():
                 seite["betreiber"] = " ".join(z.strip() for z in f if z.strip() and not z.startswith("#"))
         except FileNotFoundError:
             pass
+        seite["zaehler"] = zaehler_lesen()
     with open(VORLAGE, encoding="utf-8") as f:
         vorlage = f.read()
     if "/*DATEN*/null" not in vorlage:
