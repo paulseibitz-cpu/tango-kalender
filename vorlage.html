@@ -110,6 +110,35 @@ a.knopf { text-decoration: none; display: inline-flex; align-items: center; }
 #neu .knopf { margin: 6px 8px 0; }
 #neu.leise { border-color: var(--linie); padding: 8px; }
 #neu.leise p { margin: 0; }
+.mitpin { display: flex; align-items: center; gap: 4px; }
+.mitpin .zeile { flex: 1; min-width: 0; }
+.pin { border: 1px solid var(--linie); background: none; color: var(--akzent); border-radius: 6px; width: 40px; height: 40px; flex: none;
+  display: inline-flex; align-items: center; justify-content: center; padding: 0; }
+.pin:hover { border-color: var(--leise); }
+.pin svg, .knopf svg { width: 20px; height: 20px; flex: none; }
+.woche .mitpin { display: block; position: relative; }
+.woche .pin { position: absolute; right: 4px; top: 4px; width: 32px; height: 32px; border: 0; }
+.woche .mitpin .uhr { padding-right: 34px; }
+#karte { height: min(68vh, 640px); min-height: 360px; border: 1px solid var(--linie); border-radius: 8px; background: var(--flaeche); z-index: 0; font: inherit; }
+.ortspunkt { overflow: visible; }
+.ortspunkt i { position: absolute; left: 0; top: 0; width: 18px; height: 18px; border-radius: 50%; background: #8f1d3f; border: 3px solid #fff; box-shadow: 0 1px 4px rgb(0 0 0 / .55); }
+.ortspunkt.ungefaehr i { background: #fff; border-color: #8f1d3f; }
+.ortspunkt span { position: absolute; top: -3px; left: 22px; white-space: nowrap; background: #fff; color: #1d2422; border-radius: 4px; padding: 1px 6px;
+  font-size: .82rem; font-weight: 600; line-height: 1.5; box-shadow: 0 1px 3px rgb(0 0 0 / .4); }
+.ortspunkt u { position: absolute; left: 9px; top: 8px; height: 2px; background: #8f1d3f; transform-origin: 0 50%; pointer-events: none; }
+.ortspunkt span.zu { visibility: hidden; }
+.ortspunkt:hover, .ortspunkt:focus-visible { z-index: 9000 !important; }
+.ortspunkt:hover span.zu, .ortspunkt:focus-visible span.zu { visibility: visible; }
+#karte .leaflet-popup-content-wrapper, #karte .leaflet-popup-tip { background: var(--flaeche); color: var(--tinte); }
+#karte .leaflet-popup-content { margin: 14px 16px; font-size: .95rem; line-height: 1.45; }
+#karte .leaflet-popup-content p { margin: 0 0 6px; }
+#karte .leaflet-popup-content a { color: var(--akzent); }
+#karte .leaflet-popup-content .zeile { --spalte: 1fr; grid-template-columns: 1fr; padding: 5px 0; }
+#karte .leaflet-popup-content .marke { display: none; }
+#karte .leaflet-popup-content .knopf { margin-top: 6px; }
+#karte .leaflet-container a.leaflet-popup-close-button { width: 32px; height: 32px; }
+.ortsliste { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 14px; }
+.ortsliste .knopf { min-height: 36px; padding: 4px 11px; font-size: .92rem; text-align: left; }
 .leer { padding: 28px 16px; color: var(--leise); }
 
 details { background: var(--flaeche); border: 1px solid var(--linie); border-radius: 8px; margin: 14px 0; padding: 0 16px; }
@@ -132,7 +161,8 @@ dialog::backdrop { background: rgb(10 16 14 / .5); }
 dl { display: grid; grid-template-columns: 7rem 1fr; gap: 7px 14px; margin: 14px 0 0; }
 dt { color: var(--leise); }
 dd { margin: 0; overflow-wrap: anywhere; white-space: pre-line; }
-.uebernehmen { margin: 18px 0 0; }
+.uebernehmen { margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.uebernehmen .knopf { display: inline-flex; align-items: center; gap: 6px; }
 .haupt { background: var(--akzent); color: var(--auf-akzent); border-color: var(--akzent); }
 footer { padding: 6px 0 40px; }
 
@@ -176,6 +206,7 @@ footer { padding: 6px 0 40px; }
       <button class="knopf" id="ansicht-monat" aria-pressed="true">Monat</button>
       <button class="knopf" id="ansicht-woche" aria-pressed="false">Woche</button>
       <button class="knopf" id="ansicht-liste" aria-pressed="false">Liste</button>
+      <button class="knopf" id="ansicht-karte" aria-pressed="false">Karte</button>
     </div>
   </div>
   <div class="leiste">
@@ -216,7 +247,7 @@ footer { padding: 6px 0 40px; }
     </div>
   </details>
   <footer class="leise"><p id="weitere"></p><p><strong>Haftung:</strong> Die Termine stammen aus den verlinkten Quellen, werden großteils automatisch übernommen und sind ohne Gewähr. Für Richtigkeit, Vollständigkeit und Aktualität sowie für Änderungen und Absagen übernehme ich keine Haftung. Verantwortlich für die Veranstaltungen sind die Veranstalter, für verlinkte Seiten deren Betreiber. Bitte vor der Anfahrt beim Veranstalter nachsehen.</p>
-    <p id="datenschutz" hidden><strong>Datenschutz:</strong> <span id="statistik">Diese Seite verwendet keine Cookies und keine Besucherstatistik.</span> Die Seite liegt bei GitHub Pages, GitHub verarbeitet dabei die IP-Adressen der Besucher. <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a></p>
+    <p id="datenschutz" hidden><strong>Datenschutz:</strong> <span id="statistik">Diese Seite verwendet keine Cookies und keine Besucherstatistik.</span> Die Seite liegt bei GitHub Pages, GitHub verarbeitet dabei die IP-Adressen der Besucher. <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>. Erst beim Öffnen der Karte lädt dein Browser Kartenbilder von OpenStreetMap, dabei erhält die OpenStreetMap Foundation deine IP-Adresse. <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">Datenschutzerklärung von OpenStreetMap</a></p>
     <p id="betreiber" hidden><strong>Medieninhaber:</strong> </p></footer>
 </main>
 <dialog id="fenster" aria-labelledby="fenster-titel"><div class="inhalt" id="fenster-inhalt"></div></dialog>
@@ -334,7 +365,7 @@ function zeichneNaechsten() {
   const ende = ansicht === "woche" ? new Date(erster.getFullYear(), erster.getMonth(), erster.getDate() + 7) : new Date(erster.getFullYear(), erster.getMonth() + 1, 1);
   const ab = [schluessel(erster), HEUTE].sort()[1], bis = schluessel(ende);
   ziel.replaceChildren();
-  if (bis <= HEUTE) return;
+  if (bis <= HEUTE || ansicht === "karte") return;
   const tage = [...nachTagen().keys()].filter(k => k >= ab).sort();
   if (!tage.length || tage[0] < bis) return;
   ziel.append(el("p", {class: "leise"}, `Hier ${ab === HEUTE ? "gibt es ab heute" : "gibt es"} keine Termine für diese Auswahl.`),
@@ -373,6 +404,16 @@ function zeile(t, wann, zusatz = "") {
       el("br"), el("span", {class: "wo"}, wo + zusatz)),
     el("span", {class: "marke"}, t.art));
 }
+const ORTE = new Map(DATEN.orte.map(o => [o.name, o]));
+function pinBild() {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg"), weg = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("aria-hidden", "true"); weg.setAttribute("fill", "currentColor");
+  weg.setAttribute("d", "M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2z");
+  svg.append(weg); return svg;
+}
+/* Eine Zeile samt Kartenbutton, sofern die Lage des Ortes bekannt ist. */
+const zeileMitPin = t => el("div", {class: "mitpin"}, zeile(t), ORTE.has(t.platz)
+  ? el("button", {class: "pin", title: "Auf der Karte zeigen", "aria-label": `${ORTE.get(t.platz).name} auf der Karte zeigen`, onclick: () => zeigeOrt(t.platz)}, pinBild()) : null);
 const zustand = t => t.status === "abgesagt" ? el("span", {class: "unsicher"}, "abgesagt")
   : t.status === "unbestaetigt" ? el("span", {class: "unsicher"}, "unbestätigt")
   : t.hinweise.some(h => /prüfen|Achtung|Abweichend/.test(h)) ? el("span", {class: "unsicher"}, "Angaben prüfen") : null;
@@ -405,7 +446,7 @@ function zeichneWoche(ziel) {
     const k = schluessel(d), liste = tage.get(k) || [];
     woche.append(el("section", {class: "wochentag" + (k === HEUTE ? " heute" : "")},
       el("h3", {}, `${TAGE[d.getDay()].slice(0, 2)}, ${d.getDate()}. ${MONATE[d.getMonth()]}`),
-      ...(liste.length ? liste.map(t => zeile(t)) : [el("p", {class: "leise"}, "keine Termine")])));
+      ...(liste.length ? liste.map(zeileMitPin) : [el("p", {class: "leise"}, "keine Termine")])));
   }
   ziel.append(woche);
 }
@@ -421,24 +462,117 @@ function zeichneListe(ziel) {
   for (const [k, liste] of tage) {
     const d = alsDatum(k);
     kasten.append(el("section", {class: "listentag"},
-      el("h3", {}, `${TAGE[d.getDay()].slice(0, 2)}, ${d.getDate()}. ${MONATE[d.getMonth()]}`), el("div", {}, ...liste.map(t => zeile(t)))));
+      el("h3", {}, `${TAGE[d.getDay()].slice(0, 2)}, ${d.getDate()}. ${MONATE[d.getMonth()]}`), el("div", {}, ...liste.map(zeileMitPin))));
   }
   if (!tage.length && $("naechster").children.length) return;      /* der Button zum nächsten Termin genügt */
   if (!tage.length) kasten.append(el("p", {class: "leer"}, "Keine Termine für diese Auswahl. Ein anderer Monat oder weniger Filter helfen vielleicht weiter."));
   ziel.append(kasten);
 }
 
+/* Karte: Leaflet und die Kartenbilder werden erst geladen, wenn jemand die Karte öffnet. */
+let karte = null, punkte = null, gewaehlterOrt = "", leaflet = null;
+const kartenfeld = el("div", {id: "karte", role: "region", "aria-label": "Karte der Tanzorte"});
+function ladeLeaflet() {
+  return leaflet ||= new Promise((gut, schlecht) => {
+    const scheitert = () => { leaflet = null; schlecht(); };
+    document.head.append(el("link", {rel: "stylesheet", href: "leaflet.css", onload: () =>
+      document.head.append(el("script", {src: "leaflet.js", onload: gut, onerror: scheitert})), onerror: scheitert}));
+  });
+}
+function zeigeOrt(name) {
+  if ($("fenster").open) $("fenster").close();
+  gewaehlterOrt = name; ansicht = "karte"; zeichne();
+  $("kalender").scrollIntoView({block: "start", behavior: "smooth"});
+}
+const kommt = t => (t.ende || t.start).slice(0, 10) >= HEUTE && t.status !== "abgesagt";
+const wegZu = o => `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(o.genau ? `${o.adresse || o.name}` : o.name)}`;
+function ortsfenster(o, termine) {
+  return el("div", {}, el("p", {}, el("strong", {}, o.name), el("br"), o.adresse),
+    o.genau ? null : el("p", {class: "leise"}, "Nur die Ortschaft ist bekannt, nicht das Haus."),
+    termine.length ? null : el("p", {}, "Keine kommenden Termine für diese Auswahl."),
+    ...termine.slice(0, 3).map(t => zeile(t, `${TAGE[alsDatum(t.start).getDay()].slice(0, 2)}, ${alsDatum(t.start).getDate()}. ${MONATE[alsDatum(t.start).getMonth()]}${uhr(t.start) ? ", " + uhr(t.start) : ""}`)),
+    termine.length > 3 ? el("button", {class: "knopf", onclick: () => zeigeAlle(o, termine)}, `Alle ${termine.length} Termine`) : null,
+    el("p", {}, link(wegZu(o), "Route in Google Maps")));
+}
+const zeigeAlle = (o, termine) => oeffne(o.name, ...termine.slice(0, 60).map(t => zeile(t, langesDatum(t.start) + (uhr(t.start) ? ", " + uhr(t.start) : ""))),
+  ...(termine.length > 60 ? [el("p", {class: "leise"}, `Dazu ${termine.length - 60} spätere Termine.`)] : []));
+function zeichneKarte(ziel) {
+  const jeOrt = new Map(), ohne = new Set();
+  for (const t of gefiltert().filter(kommt)) {
+    if (!ORTE.has(t.platz)) { if (t.ort) ohne.add(`${t.ort}, ${t.stadt}`); continue; }
+    if (!jeOrt.has(t.platz)) jeOrt.set(t.platz, []);
+    jeOrt.get(t.platz).push(t);
+  }
+  const wahl = gewaehlterOrt; gewaehlterOrt = "";
+  if (wahl && !jeOrt.has(wahl)) jeOrt.set(wahl, []);      // vom Termin aus geöffnet, auch wenn ein Filter den Ort ausblendet
+  const namen = [...jeOrt.keys()].sort((a, b) => a.localeCompare(b, "de")), hinweis = el("p", {class: "leise"}, "Die Karte wird geladen …");
+  const knoepfe = namen.map(n => el("button", {class: "knopf", onclick: () => { waehle(n); kartenfeld.scrollIntoView({block: "nearest", behavior: "smooth"}); }}, n));
+  let waehle = () => {};
+  ziel.append(hinweis, kartenfeld, el("div", {class: "ortsliste", role: "group", "aria-label": "Tanzorte"}, ...knoepfe),
+    ...(ohne.size ? [el("p", {class: "leise"}, `Ohne bekannte Lage: ${[...ohne].sort().join("; ")}.`)] : []));
+  ladeLeaflet().then(() => {
+    if (!kartenfeld.isConnected || !hinweis.isConnected) return;       // inzwischen andere Ansicht oder Auswahl
+    hinweis.textContent = namen.length ? `${namen.length === 1 ? "1 Tanzort" : namen.length + " Tanzorte"} mit kommenden Terminen für diese Auswahl. Tippe auf einen Ort, um die nächsten Termine zu sehen. Beim Vergrößern erscheinen weitere Namen.`
+      : "Für diese Auswahl gibt es keine Tanzorte mit kommenden Terminen.";
+    if (!karte) {
+      karte = L.map(kartenfeld, {maxZoom: 19}).setView([47.07, 15.44], 8);
+      L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom: 19,
+        attribution: '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-Mitwirkende'}).addTo(karte);
+      karte.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
+      punkte = L.layerGroup().addTo(karte);
+      karte.on("moveend zoomend resize", beschrifte);
+    }
+    karte.closePopup(); punkte.clearLayers(); karte.invalidateSize();
+    const marken = new Map();
+    for (const n of namen) {
+      const o = ORTE.get(n), bild = el("div", {}, el("u"), el("i"), el("span", {class: "zu"}, n));
+      marken.set(n, L.marker([o.lat, o.lon], {icon: L.divIcon({className: "ortspunkt" + (o.genau ? "" : " ungefaehr"), html: bild, iconSize: [18, 18]}), alt: n, riseOnHover: true})
+        .bindPopup(() => ortsfenster(o, jeOrt.get(n)), {maxWidth: 270, minWidth: 210, autoPanPadding: [12, 12]}).addTo(punkte));
+      marken.get(n).anzahl = jeOrt.get(n).length;
+    }
+    waehle = n => { karte.setView(marken.get(n).getLatLng(), ORTE.get(n).genau ? 16 : 12, {animate: false}); beschrifte(); marken.get(n).openPopup(); };
+    if (wahl) return waehle(wahl);
+    if (namen.length) karte.fitBounds(L.latLngBounds(namen.map(n => marken.get(n).getLatLng())).pad(.12), {maxZoom: 15, animate: false});
+    beschrifte();
+  }, () => { if (hinweis.isConnected) { hinweis.textContent = "Die Karte konnte nicht geladen werden. Bitte die Internetverbindung prüfen und die Seite neu laden."; kartenfeld.remove(); } });
+}
+/* Namen stehen dort, wo Platz ist, bei Gedränge etwas versetzt mit einer Linie zum Punkt. Orte mit vielen Terminen kommen zuerst. */
+const NAMENSPLAETZE = [15, 34, 62, 95].flatMap(a => (a === 15 ? [0] : [0, -27, 27, -54, 54, -81, 81, -108, 108]).flatMap(dy => [[a, dy, 1], [a, dy, -1]]))
+  .sort((a, b) => Math.hypot(a[0], a[1]) - Math.hypot(b[0], b[1]));
+function beschrifte() {
+  const belegt = [], marken = punkte.getLayers().filter(m => m.getElement()).sort((a, b) => b.anzahl - a.anzahl), feld = karte.getSize();
+  const lage = marken.map(m => karte.latLngToContainerPoint(m.getLatLng()));
+  const trifft = (r, a, b, c, d) => r[0] < c && a < r[2] && r[1] < d && b < r[3];
+  marken.forEach((m, i) => {
+    const {x, y} = lage[i], e = m.getElement(), name = e.querySelector("span"), linie = e.querySelector("u"), b = name.offsetWidth;
+    let platz = null;
+    if (x > -20 && y > -20 && x < feld.x + 20 && y < feld.y + 20) for (const [abstand, dy, seite] of NAMENSPLAETZE) {
+      if (Math.hypot(abstand, dy) > (feld.x < 600 ? 58 : 150)) break;        // am Handy keine langen Linien
+      const links = seite > 0 ? x + abstand : x - abstand - b, r = [links - 2, y + dy - 13, links + b + 2, y + dy + 13];
+      if (r[0] < 2 || r[2] > feld.x - 2 || r[1] < 2 || r[3] > feld.y - 20) continue;
+      if (belegt.some(k => trifft(r, ...k)) || lage.some((p, j) => j !== i && trifft(r, p.x - 10, p.y - 10, p.x + 10, p.y + 10))) continue;
+      platz = {links, dy, dx: seite * abstand}; belegt.push(r); break;
+    }
+    name.className = platz ? "" : "zu";
+    name.style.left = platz ? platz.links - x + 9 + "px" : ""; name.style.top = platz ? platz.dy - 3 + "px" : "";
+    linie.hidden = !platz || Math.abs(platz.dx) === 15;
+    if (!linie.hidden) { linie.style.width = Math.hypot(platz.dx, platz.dy) + "px"; linie.style.transform = `rotate(${Math.atan2(platz.dy, platz.dx)}rad)`; }
+  });
+}
+
 function zeichne() {
-  const woche = ansicht === "woche";
-  $("zeitraum").textContent = woche ? wochentitel() : `${MONATE[anker.getMonth()]} ${anker.getFullYear()}`;
+  const woche = ansicht === "woche", alsKarte = ansicht === "karte";
+  for (const k of ["zurueck", "vor", "heute"]) $(k).hidden = alsKarte;
+  $("zeitraum").textContent = alsKarte ? "Tanzorte" : woche ? wochentitel() : `${MONATE[anker.getMonth()]} ${anker.getFullYear()}`;
   $("zurueck").setAttribute("aria-label", woche ? "Vorherige Woche" : "Vorheriger Monat");
   $("vor").setAttribute("aria-label", woche ? "Nächste Woche" : "Nächster Monat");
-  for (const a of ["monat", "woche", "liste"]) $("ansicht-" + a).setAttribute("aria-pressed", ansicht === a);
+  for (const a of ["monat", "woche", "liste", "karte"]) $("ansicht-" + a).setAttribute("aria-pressed", ansicht === a);
   $("legende").hidden = ansicht !== "monat" || window.innerWidth < 760;
   zeichneNeue();
+  $("neu").hidden = alsKarte;
   zeichneNaechsten();
   const ziel = $("kalender"); ziel.replaceChildren();
-  ({monat: zeichneMonat, woche: zeichneWoche, liste: zeichneListe})[ansicht](ziel);
+  ({monat: zeichneMonat, woche: zeichneWoche, liste: zeichneListe, karte: zeichneKarte})[ansicht](ziel);
 }
 
 function oeffne(titel, ...inhalt) {
@@ -447,7 +581,7 @@ function oeffne(titel, ...inhalt) {
   if (!$("fenster").open) $("fenster").showModal();
   $("fenster").scrollTop = 0;
 }
-const zeigeTag = (k, liste) => oeffne(langesDatum(k), ...(liste.length ? liste.map(t => zeile(t)) : [el("p", {class: "leise"}, "Keine Termine für diese Auswahl.")]));
+const zeigeTag = (k, liste) => oeffne(langesDatum(k), ...(liste.length ? liste.map(zeileMitPin) : [el("p", {class: "leise"}, "Keine Termine für diese Auswahl.")]));
 
 function zeigeTermin(t) {
   const dl = el("dl"), feld = (name, ...wert) => { if (wert.some(Boolean)) dl.append(el("dt", {}, name), el("dd", {}, ...wert)); };
@@ -466,6 +600,9 @@ function zeigeTermin(t) {
   const datei = /^http/.test(location.protocol)
     ? el("p", {class: "uebernehmen"}, el("a", {class: "knopf haupt", href: `ics/${t.id}.ics`, type: "text/calendar"}, "In Kalender übernehmen (.ics)"))
     : el("p", {class: "leise uebernehmen"}, "Zum Übernehmen in deinen Kalender diese Seite über „kalender-starten.command“ öffnen.");
+  const o = ORTE.get(t.platz), suche = [t.ort, t.adresse, t.stadt].filter((x, i, a) => x && a.indexOf(x) === i).join(", ");
+  datei.prepend(...(o ? [el("button", {class: "knopf", onclick: () => zeigeOrt(o.name)}, pinBild(), "Auf der Karte zeigen")]
+    : t.ort && !/online/i.test(t.ort) ? [el("a", {class: "knopf", target: "_blank", rel: "noopener noreferrer", href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(suche)}`}, pinBild(), "In Google Maps suchen")] : []));
   oeffne(t.titel, ...[...oben, ...t.hinweise].map(h => el("p", {class: "hinweis"}, h)), dl, datei);
 }
 
@@ -541,7 +678,7 @@ const blaettern = n => {
 $("zurueck").onclick = () => blaettern(-1);
 $("vor").onclick = () => blaettern(1);
 $("heute").onclick = () => { anker = alsDatum(HEUTE); zeichne(); };
-for (const a of ["monat", "woche", "liste"]) $("ansicht-" + a).onclick = () => { ansicht = a; zeichne(); };
+for (const a of ["monat", "woche", "liste", "karte"]) $("ansicht-" + a).onclick = () => { ansicht = a; zeichne(); };
 $("region").onchange = regionGewaehlt;
 $("veranstalter").onchange = veranstalterGewaehlt;
 $("suche").oninput = $("unbestaetigt").onchange = zeichne;

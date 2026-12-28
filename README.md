@@ -10,6 +10,8 @@ Milongas, Practicas, Kurse, Workshops, Festivals und Konzerte aus den Webseiten 
 
 **Veranstalter:** Die Auswahl entsteht aus Titel, Ort und Quelle der Termine. Neue Veranstalter kommen in `update.py` in die Liste `VERANSTALTER`.
 
+**Karte:** Die Tanzorte stehen mit ihrer Lage in `update.py` in der Liste `TANZORTE`. Fehlt ein Ort dort, bietet der Termin eine Suche in Google Maps an. Kartenbilder und Lagedaten: © OpenStreetMap-Mitwirkende (ODbL). Kartenprogramm: Leaflet, Lizenz in `leaflet-LIZENZ.txt`.
+
 **Seitenaufrufe:** werden nur gezählt, wenn in `zaehler.txt` ein Code von goatcounter.com steht.
 
 **Eigene Termine:** in `manuell.json` eintragen, Vorlage in der Datei. Alles darin ist öffentlich.

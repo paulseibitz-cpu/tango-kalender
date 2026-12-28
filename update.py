@@ -275,6 +275,79 @@ def veranstalter(t):
     return next((name for r, muster, name in VERANSTALTER if r == t["region"] and re.search(muster, text, re.I)), SONSTIGE)
 
 
+# Tanzorte für die Karte: (Region, Muster für Ort und Adresse, Name, Adresse, Breite, Länge, genaue Lage).
+# Die Lage wurde einmalig bei OpenStreetMap nachgeschlagen (© OpenStreetMap-Mitwirkende, ODbL). False: nur die Ortschaft ist bekannt.
+# Neue Orte hier ergänzen. Fehlt ein Ort, bietet der Termin statt der Karte eine Suche in Google Maps an.
+TANZORTE = [
+    ("Steiermark", r"baustelle", "Tango-Baustelle", "Brückenkopfgasse 2, 8020 Graz", 47.06655, 15.43366, True),
+    ("Steiermark", r"donchev", "Tanzschule Donchev", "Friedrichgasse 24, 8010 Graz", 47.06402, 15.43630, True),
+    ("Steiermark", r"conny & dado|körösistraße 81", "Tanzschule Conny & Dado", "Körösistraße 81, 8010 Graz", 47.08534, 15.42938, True),
+    ("Steiermark", r"tanzvilla", "Tanzvilla am Geidorfplatz", "Körblergasse 1, 8010 Graz", 47.07869, 15.44341, True),
+    ("Steiermark", r"pierre", "Pierre’s Cafe & Bar", "Lendplatz 45, 8020 Graz", 47.07474, 15.43194, True),
+    ("Steiermark", r"atelier 12", "Atelier 12", "Münzgrabenstraße 24, 8010 Graz", 47.06414, 15.44891, True),
+    ("Steiermark", r"tu graz|inffeldgasse 13", "TU Graz, Hörsaal i8", "Inffeldgasse 13, 8010 Graz", 47.05919, 15.46330, True),
+    ("Steiermark", r"mo\.xx", "mo.xx", "Moserhofgasse 34a, 8010 Graz", 47.06047, 15.45545, True),
+    ("Steiermark", r"theater der komödie|münzgrabenstraße 36", "Theater der Komödie", "Münzgrabenstraße 36, 8010 Graz", 47.06375, 15.45020, True),
+    ("Steiermark", r"schauspielhaus", "Schauspielhaus Graz", "Hofgasse 11, 8010 Graz", 47.07271, 15.44151, True),
+    ("Steiermark", r"retzhof", "Schloss Retzhof", "Dorfstraße 17, 8435 Wagna", 46.77906, 15.56908, True),
+    ("Steiermark", r"laubegg", "Schloss Laubegg", "Laubegg 1, Ragnitz", 46.82386, 15.59620, True),
+    ("Kärnten", r"galerie anima|mondgasse 14", "Galerie Anima", "Mondgasse 14, 9020 Klagenfurt", 46.62874, 14.30668, True),
+    ("Kärnten", r"injoy|magdalener stra(ß|ss)e 29", "Injoy Villach", "St. Magdalener Straße 29, 9500 Villach", 46.61574, 13.86664, True),
+    ("Kärnten", r"^velden", "Velden am Wörthersee", "", 46.61519, 14.04506, False),
+    ("Slowenien", r"tabor|kotnikova( ulica)? 4", "Dijaški dom Tabor", "Kotnikova ulica 4, 1000 Ljubljana", 46.05374, 14.51326, True),
+    ("Slowenien", r"slovenčeva ulica 24", "Milonga Alma, Slovenčeva ulica 24", "Slovenčeva ulica 24, 1000 Ljubljana", 46.07672, 14.50695, True),
+    ("Slowenien", r"festivalna dvorana|vilharjeva( cesta)? 11", "Festivalna dvorana", "Vilharjeva cesta 11, 1000 Ljubljana", 46.06106, 14.51029, True),
+    ("Slowenien", r"moj korak|vilharjeva( cesta)? 3", "Studio Moj korak", "Vilharjeva cesta 3, 1000 Ljubljana", 46.05987, 14.50805, True),
+    ("Slowenien", r"ba tango|mesarska cesta 4", "Studio BA Tango", "Mesarska cesta 4, 1000 Ljubljana", 46.04835, 14.52380, True),
+    ("Slowenien", r"dancelife|šmartinska( cesta)? 106", "Studio Dancelife", "Šmartinska cesta 106, 1000 Ljubljana", 46.06775, 14.53746, True),
+    ("Slowenien", r"vija vaja|dolenjska( cesta)? 43", "Vija Vaja", "Dolenjska cesta 43, 1000 Ljubljana", 46.03582, 14.52478, True),
+    ("Slowenien", r"vetrinj", "Vetrinjski dvor", "Vetrinjska ulica 30, 2000 Maribor", 46.55963, 15.64860, True),
+    ("Slowenien", r"dom kulture velenje", "Kulturni dom Velenje", "Titov trg 4, 3320 Velenje", 46.35971, 15.11478, True),
+    ("Slowenien", r"dobrna", "Dobrna", "", 46.33764, 15.22592, False),
+    ("Slowenien", r"veržej", "Veržej", "", 46.58281, 16.16273, False),
+    ("Wien und Umgebung", r"amigos del tango|heiligenstädter str\S* 157", "Amigos del Tango", "Heiligenstädter Straße 157, 1190 Wien", 48.25489, 16.36537, True),
+    ("Wien und Umgebung", r"one tango|salzgries 4\b", "ONE Tango Salon", "Salzgries 4, 1010 Wien", 48.21298, 16.37312, True),
+    ("Wien und Umgebung", r"tango mango|währinger gürtel 81", "Tango Mango Studio", "Währinger Gürtel 81, 1180 Wien", 48.22427, 16.34868, True),
+    ("Wien und Umgebung", r"lillis|spittelauer lände 12", "Lillis Ballroom", "Spittelauer Lände 12, 1090 Wien", 48.23318, 16.36089, True),
+    ("Wien und Umgebung", r"galeria ideal|geibelgasse 14", "Galeria Ideal", "Geibelgasse 14–16, 1150 Wien", 48.18916, 16.33242, True),
+    ("Wien und Umgebung", r"hegelgasse 14", "Abrazatango, Hegelgasse 14", "Hegelgasse 14, 1010 Wien", 48.20287, 16.37446, True),
+    ("Wien und Umgebung", r"schönbrunner str\S* 58", "Studio Acostango", "Schönbrunner Straße 58, 1050 Wien", 48.19037, 16.35351, True),
+    ("Wien und Umgebung", r"n[uú]menes|margaretengürtel 10[02]", "Númenes", "Margaretengürtel 100–102, 1050 Wien", 48.18218, 16.34824, True),
+    ("Wien und Umgebung", r"little buenos aires|paulusgasse 4", "Studio Little Buenos Aires", "Paulusgasse 4, 1030 Wien", 48.19335, 16.40034, True),
+    ("Wien und Umgebung", r"iaspis|ross?auer\s?lände 23", "Studio Iaspis", "Rossauer Lände 23a, 1090 Wien", 48.22262, 16.36707, True),
+    ("Wien und Umgebung", r"sechshauser str\S* 9\b", "Tango Café Vienna", "Sechshauser Straße 9, 1150 Wien", 48.18913, 16.33573, True),
+    ("Wien und Umgebung", r"studio 0\.1|rienößlgasse 4", "Studio 0.1", "Rienößlgasse 4, 1040 Wien", 48.19456, 16.36619, True),
+    ("Wien und Umgebung", r"schweitzer|schwarzspanier\S* 13", "Tangobar im Albert Schweitzer Haus", "Schwarzspanierstraße 13, 1090 Wien", 48.21655, 16.35680, True),
+    ("Wien und Umgebung", r"tangoloft|cothmannstra\S* 9", "Tangoloft", "Cothmannstraße 9, 1120 Wien", 48.17231, 16.33332, True),
+    ("Wien und Umgebung", r"atelier sol|lassnig", "Atelier SOL", "Maria-Lassnig-Straße 33, 1100 Wien", 48.17797, 16.38881, True),
+    ("Wien und Umgebung", r"urania", "Urania", "Uraniastraße 1, 1010 Wien", 48.21155, 16.38375, True),
+    ("Wien und Umgebung", r"kundmanngasse 30", "Ballsaal Kundmanngasse", "Kundmanngasse 30, 1030 Wien", 48.20238, 16.39225, True),
+    ("Wien und Umgebung", r"casino baumgarten|linzer ?str\S* 297", "Casino Baumgarten", "Linzer Straße 297, 1140 Wien", 48.19688, 16.27658, True),
+    ("Wien und Umgebung", r"louis braille|hägelingasse 4", "Louis Braille Saal", "Hägelingasse 4–6, 1140 Wien", 48.19953, 16.30820, True),
+    ("Wien und Umgebung", r"robert-hamerling-gasse 1\b", "Tango Interactive", "Robert-Hamerling-Gasse 1, 1150 Wien", 48.19462, 16.33772, True),
+    ("Wien und Umgebung", r"volkstheater|rote bar", "Rote Bar im Volkstheater", "Arthur-Schnitzler-Platz 1, 1070 Wien", 48.20520, 16.35699, True),
+    ("Wien und Umgebung", r"freiraum|rennweg 79", "FREIRAUM", "Rennweg 79–81, 1030 Wien", 48.19304, 16.39259, True),
+    ("Wien und Umgebung", r"vindobona|wallensteinplatz 6", "Das Vindobona", "Wallensteinplatz 6, 1200 Wien", 48.22921, 16.37134, True),
+    ("Wien und Umgebung", r"\bmuth\b|augartenspitz 1", "MuTh", "Am Augartenspitz 1, 1020 Wien", 48.22005, 16.38004, True),
+    ("Wien und Umgebung", r"konzerthaus", "Wiener Konzerthaus", "Lothringerstraße 20, 1030 Wien", 48.20065, 16.37761, True),
+    ("Wien und Umgebung", r"hofburg", "Hofburg", "Hofburg, 1010 Wien", 48.20633, 16.36563, True),
+    ("Wien und Umgebung", r"rathaus", "Wiener Rathaus", "Rathausplatz 1, 1010 Wien", 48.21083, 16.35657, True),
+    ("Wien und Umgebung", r"ayres de tango|argentinierstra\S* 17", "Ayres de Tango", "Argentinierstraße 17, 1040 Wien", 48.19600, 16.37276, True),
+    ("Wien und Umgebung", r"malzgass?e 12", "Jorge Talquenca, Malzgasse 12A", "Malzgasse 12A, 1020 Wien", 48.21999, 16.37616, True),
+    ("Wien und Umgebung", r"vida-?dance|lange gasse 45", "VIDA-Dance Studio", "Lange Gasse 45, 1080 Wien", 48.21073, 16.35164, True),
+    ("Wien und Umgebung", r"ybbsstra\S* 15|ybbstra\S* 15", "La Morocha, Ybbsstraße 15", "Ybbsstraße 15, 1020 Wien", 48.22144, 16.39862, True),
+    ("Wien und Umgebung", r"modena|neubaugasse 40a", "TSK Modena", "Neubaugasse 40A, 1070 Wien", 48.20157, 16.34919, True),
+    ("Wien und Umgebung", r"ötk\b|bäckerstra\S* 16", "ÖTK Bäckerstraße", "Bäckerstraße 16, 1010 Wien", 48.20868, 16.37667, True),
+    ("Wien und Umgebung", r"freizeittempel", "Freizeittempel Wiener Neustadt", "Wiener Straße 109, 2700 Wiener Neustadt", 47.83475, 16.24381, True),
+]
+
+
+def platz(t):
+    """Name des Tanzortes aus TANZORTE oder "", wenn seine Lage nicht bekannt ist."""
+    text = " | ".join([t["ort"], t["adresse"]])
+    return next((o[2] for o in TANZORTE if o[0] == t["region"] and re.search(o[1], text, re.I)), "")
+
+
 def ort_erkennen(ort, titel, beschreibung, stadt):
     """Findet den Spielort zuerst im Ortsfeld, dann in Titel und Beschreibung."""
     for feld in (ort, titel, beschreibung):
@@ -1366,6 +1439,7 @@ def zusammenfuehren(gruppen):
         t.pop("url", None)
         t["region"] = gruppe(t["stadt"])
         t["veranstalter"] = veranstalter(t)
+        t["platz"] = platz(t)
         t["hinweise"] = list(dict.fromkeys(t["hinweise"]))
         t["id"] = hashlib.md5((t["start"] + t["titel"] + t["stadt"]).encode()).hexdigest()[:10]
     return sorted(ergebnis, key=lambda t: (t["start"], t["titel"]))
@@ -1594,6 +1668,8 @@ def main():
              "neu_tage": NEU_TAGE, "zeiten": os.environ.get("TANGO_ZEITEN", ""), "termine": termine, "quellen": anzeige, "meldungen": meldungen,
              "beobachtet": [{k: b.get(k) for k in ("name", "url", "geaendert", "fehler")} for b in beobachtet],
              "sonstige": SONSTIGE,
+             "orte": [{"name": n, "adresse": a, "lat": b, "lon": l, "genau": g} for _, _, n, a, b, l, g in TANZORTE
+                      if any(t["platz"] == n for t in termine)],
              "tanzschulen": [{"stadt": s, "name": n, "url": u} for s, n, u in TANZSCHULEN],
              "facebook": [{"stadt": s, "name": n, "url": u} for s, n, u in FACEBOOK]}
     if OEFFENTLICH:
