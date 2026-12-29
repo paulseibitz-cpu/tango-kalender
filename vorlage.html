@@ -3,28 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
 <meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-title" content="Tango">
 <link rel="icon" type="image/png" sizes="48x48" href="symbol-48.png?2">
 <link rel="icon" type="image/png" sizes="512x512" href="symbol-512.png?2">
 <link rel="apple-touch-icon" href="symbol-180.png?2">
-<link rel="manifest" href="manifest.webmanifest?2">
+<link rel="manifest" href="manifest.webmanifest?3">
 <title>Tango-Kalender Steiermark, Kärnten, Wien und Slowenien</title>
 <style>
-:root {
-  color-scheme: light dark;
-  --grund: #f5f6f4; --flaeche: #ffffff; --tinte: #1d2422; --leise: #5b6662; --linie: #d9deda;
-  --akzent: #8f1d3f; --auf-akzent: #ffffff; --warn-grund: #fdf1d6; --warn-tinte: #6b4700;
-  --milonga: #8f1d3f; --practica: #0f6b6b; --kurs: #3b5b92; --workshop: #96590a;
-  --festival: #6a3d9a; --konzert: #2f6f36; --show: #a83279; --sonstiges: #5f6864;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --grund: #151a19; --flaeche: #1e2523; --tinte: #e8ecea; --leise: #a3aeaa; --linie: #35403c;
-    --akzent: #ec8ba6; --auf-akzent: #2a0a14; --warn-grund: #3a2e12; --warn-tinte: #f3d48d;
-    --milonga: #ec8ba6; --practica: #6cc9c5; --kurs: #9db8ea; --workshop: #e6b066;
-    --festival: #c6a4ec; --konzert: #8fce96; --show: #ee9ccb; --sonstiges: #b0bab6;
-  }
+:root {        /* immer schwarz, unabhängig von der Einstellung am Gerät */
+  color-scheme: dark;
+  --grund: #000000; --flaeche: #000000; --schwebe: #1f2624; --tinte: #e8ecea; --leise: #a3aeaa; --linie: #35403c;
+  --akzent: #ec8ba6; --auf-akzent: #2a0a14; --warn-grund: #3a2e12; --warn-tinte: #f3d48d;
+  --milonga: #ec8ba6; --practica: #6cc9c5; --kurs: #9db8ea; --workshop: #e6b066;
+  --festival: #c6a4ec; --konzert: #8fce96; --show: #ee9ccb; --sonstiges: #b0bab6;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--grund); color: var(--tinte);
@@ -71,7 +64,7 @@ a.knopf { text-decoration: none; display: inline-flex; align-items: center; }
 .tag.fremd { background: var(--grund); }
 .tag.fremd .zahl { color: var(--leise); }
 .zahl { border: 0; background: none; padding: 2px 6px; border-radius: 5px; font-variant-numeric: tabular-nums; }
-.zahl:hover { background: var(--grund); }
+.zahl:hover { background: var(--schwebe); }
 .tag.heute .zahl { background: var(--akzent); color: var(--auf-akzent); }
 .ev { display: block; width: 100%; text-align: left; border: 0; border-radius: 4px; padding: 2px 6px; margin-top: 3px;
   font-size: .8rem; line-height: 1.35; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
@@ -98,7 +91,7 @@ a.knopf { text-decoration: none; display: inline-flex; align-items: center; }
 .listentag > h3 { margin: 6px 0; }
 .zeile { display: grid; grid-template-columns: var(--spalte, 6.6rem) 1fr auto; gap: 2px 12px; width: 100%; text-align: left;
   border: 0; background: none; padding: 6px 8px; border-radius: 6px; }
-.zeile:hover { background: var(--grund); }
+.zeile:hover { background: var(--schwebe); }
 .zeile .uhr { font-variant-numeric: tabular-nums; color: var(--leise); }
 .zeile .wo { color: var(--leise); font-size: .9rem; }
 .marke { font-size: .82rem; color: var(--farbe); white-space: nowrap; }
@@ -130,6 +123,7 @@ a.knopf { text-decoration: none; display: inline-flex; align-items: center; }
 .ortspunkt:hover, .ortspunkt:focus-visible { z-index: 9000 !important; }
 .ortspunkt:hover span.zu, .ortspunkt:focus-visible span.zu { visibility: visible; }
 #karte .leaflet-popup-content-wrapper, #karte .leaflet-popup-tip { background: var(--flaeche); color: var(--tinte); }
+#karte .leaflet-popup-content-wrapper { border: 1px solid var(--linie); }
 #karte .leaflet-popup-content { margin: 14px 16px; font-size: .95rem; line-height: 1.45; }
 #karte .leaflet-popup-content p { margin: 0 0 6px; }
 #karte .leaflet-popup-content a { color: var(--akzent); }
@@ -152,9 +146,9 @@ td.zahlspalte { font-variant-numeric: tabular-nums; }
 .fb { columns: 3 240px; padding: 0; list-style: none; margin: 8px 0 0; }
 .fb li { break-inside: avoid; padding: 4px 0; }
 
-dialog { border: 0; border-radius: 10px; background: var(--flaeche); color: var(--tinte); padding: 0;
+dialog { border: 1px solid var(--linie); border-radius: 10px; background: var(--flaeche); color: var(--tinte); padding: 0;
   width: min(620px, calc(100vw - 24px)); max-height: calc(100vh - 32px); box-shadow: 0 18px 60px rgb(0 0 0 / .35); }
-dialog::backdrop { background: rgb(10 16 14 / .5); }
+dialog::backdrop { background: rgb(0 0 0 / .65); }
 .inhalt { padding: 20px 24px 24px; }
 .kopf { display: flex; gap: 12px; align-items: flex-start; justify-content: space-between; margin-bottom: 8px; }
 .kopf h2 { font-size: 1.35rem; line-height: 1.25; overflow-wrap: anywhere; }
@@ -203,8 +197,8 @@ footer { padding: 6px 0 40px; }
     <button class="knopf" id="vor">→</button>
     <button class="knopf" id="heute">Heute</button>
     <div class="rechts">
-      <button class="knopf" id="ansicht-monat" aria-pressed="true">Monat</button>
-      <button class="knopf" id="ansicht-woche" aria-pressed="false">Woche</button>
+      <button class="knopf" id="ansicht-monat" aria-pressed="false">Monat</button>
+      <button class="knopf" id="ansicht-woche" aria-pressed="true">Woche</button>
       <button class="knopf" id="ansicht-liste" aria-pressed="false">Liste</button>
       <button class="knopf" id="ansicht-karte" aria-pressed="false">Karte</button>
     </div>
@@ -285,7 +279,7 @@ const uhr = s => s && s.length > 10 ? s.slice(11, 16) : "";
 const HEUTE = schluessel(new Date());
 let anker = alsDatum(HEUTE);   // ein Tag im gezeigten Monat oder in der gezeigten Woche
 let vorwahl = STANDARD;
-let ansicht = window.innerWidth < 760 ? "liste" : "monat";
+let ansicht = "woche";
 const aktiveArten = new Set();
 
 /* Mehrtägige Veranstaltungen ohne Uhrzeit laufen über alle Tage; ein Ende nach Mitternacht zählt zum Starttag. */
