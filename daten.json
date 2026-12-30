@@ -3502,8 +3502,8 @@
    "neu": null
   },
   {
-   "start": "2027-02-16T20:00",
-   "ende": "2027-02-16T21:15",
+   "start": "2027-02-23T20:00",
+   "ende": "2027-02-23T21:15",
    "titel": "Tango Argentino Fortsetzungskurs",
    "stadt": "Maribor",
    "art": "Kurs",
@@ -13114,12 +13114,30 @@
    "neu": null
   },
   {
+   "start": "2027-06-28T19:00",
+   "ende": "2027-06-28T20:00",
+   "titel": "AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In",
+   "stadt": "Wien",
+   "art": "Kurs",
+   "kennung": "2027-06-28|AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In|Wien",
+   "neu": null
+  },
+  {
    "start": "2027-06-28T19:30",
    "ende": "2027-06-28T21:45",
    "titel": "Tango Practilonga",
    "stadt": "Graz",
    "art": "Practica",
    "kennung": "2027-06-28|Tango Practilonga|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-06-28T20:00",
+   "ende": "2027-06-28T22:30",
+   "titel": "ONE Tango DJ TBA @ AFTERWORK CHILL & DANCE. Milonga. in unserem schönen ONE TANGO SALON im Wiens.",
+   "stadt": "Wien",
+   "art": "Milonga",
+   "kennung": "2027-06-28|ONE Tango DJ TBA @ AFTERWORK CHILL & DANCE. Milonga. in unserem schönen ONE TANGO SALON im Wiens.|Wien",
    "neu": null
   },
   {
@@ -14068,9 +14086,9 @@
    "neu": null
   }
  ],
- "gesehen_bis": "2028-02-02",
+ "gesehen_bis": "2028-02-03",
  "gesehen_fenster": {
-  "tango-vienna.com, Wien": "2027-06-27"
+  "tango-vienna.com, Wien": "2027-06-28"
  },
  "quellen": {
   "donchev": {
@@ -15246,7 +15264,7 @@
      "url": "https://donchev.at/events"
     }
    ],
-   "stand": "2026-12-29T18:37",
+   "stand": "2026-12-30T06:45",
    "fehler": null
   },
   "connydado": {
@@ -17108,7 +17126,7 @@
      "kurs": "2945"
     }
    ],
-   "stand": "2026-12-29T18:37",
+   "stand": "2026-12-30T06:45",
    "fehler": null
   },
   "tangofestival": {
@@ -17129,7 +17147,7 @@
      "url": "https://tangofestival.si/EN"
     }
    ],
-   "stand": "2026-12-29T18:37",
+   "stand": "2026-12-30T06:45",
    "fehler": null
   },
   "festivalito": {
@@ -17150,7 +17168,7 @@
      "url": "https://www.milonguero.si/index.php?page=en"
     }
    ],
-   "stand": "2026-12-29T18:37",
+   "stand": "2026-12-30T06:45",
    "fehler": null
   },
   "milonguita": {
@@ -18896,7 +18914,7 @@
      "url": "https://tangodjalenka.eu/la-milonguita/"
     }
    ],
-   "stand": "2026-12-29T18:37",
+   "stand": "2026-12-30T06:45",
    "fehler": null
   },
   "calesita": {
@@ -19009,7 +19027,7 @@
      "url": "https://www.calesitatango.si/event/milonga-la-calesita-sobota-22-7-2023/"
     }
    ],
-   "stand": "2026-12-29T18:37",
+   "stand": "2026-12-30T06:45",
    "fehler": null
   },
   "tangosi": {
@@ -19260,7 +19278,7 @@
      "url": "https://tango.si/zacetni-tecaj/"
     }
    ],
-   "stand": "2026-12-29T18:37",
+   "stand": "2026-12-30T06:45",
    "fehler": null
   },
   "vijavaja": {
@@ -19791,7 +19809,7 @@
      "url": "https://www.vija-vaja.org/"
     }
    ],
-   "stand": "2026-12-29T18:37",
+   "stand": "2026-12-30T06:45",
    "fehler": null
   },
   "matango": {
@@ -19812,7 +19830,7 @@
      "url": "https://www.matango.si/"
     }
    ],
-   "stand": "2026-12-29T18:37",
+   "stand": "2026-12-30T06:45",
    "fehler": null
   },
   "pingi": {
@@ -19924,6 +19942,23 @@
      "art": "Kurs",
      "start": "2027-02-16T20:00",
      "ende": "2027-02-16T21:15",
+     "ort": "Plesna šola Pingi",
+     "adresse": "Ulica slovenske osamosvojitve 3, Maribor",
+     "stadt": "Maribor",
+     "kontakt": "",
+     "preis": "90 € für 8 Einheiten",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://pingi.si/tango-argentino/"
+    },
+    {
+     "titel": "Tango Argentino Fortsetzungskurs",
+     "art": "Kurs",
+     "start": "2027-02-23T20:00",
+     "ende": "2027-02-23T21:15",
      "ort": "Plesna šola Pingi",
      "adresse": "Ulica slovenske osamosvojitve 3, Maribor",
      "stadt": "Maribor",
@@ -20073,12 +20108,12 @@
      "url": "https://pingi.si/tango-argentino/"
     }
    ],
-   "stand": "2026-12-29T18:37",
+   "stand": "2026-12-30T06:45",
    "fehler": null
   },
   "gutegeschichte": {
    "termine": [],
-   "stand": "2026-12-29T18:37",
+   "stand": "2026-12-30T06:45",
    "fehler": null
   },
   "tangosur": {
@@ -20550,7 +20585,7 @@
      "url": "https://tango-sur.wixsite.com/tango-sur/events"
     }
    ],
-   "stand": "2026-12-29T18:37",
+   "stand": "2026-12-30T06:45",
    "fehler": null
   },
   "tangograz": {
@@ -24700,7 +24735,7 @@
      "url": "https://tango-graz.at/veranstaltungskalender/"
     }
    ],
-   "stand": "2026-12-29T18:37",
+   "stand": "2026-12-30T06:45",
    "fehler": null
   },
   "tangoslovenija": {
@@ -25861,7 +25896,7 @@
      "url": "https://tangoslovenija.si/"
     }
    ],
-   "stand": "2026-12-29T18:37",
+   "stand": "2026-12-30T06:45",
    "fehler": null
   },
   "wien": {
@@ -40985,14 +41020,44 @@
      "status": "laut_quelle",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=14&event=101619&date=2027-06-27"
+    },
+    {
+     "titel": "AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In",
+     "art": "Kurs",
+     "start": "2027-06-28T19:00",
+     "ende": "2027-06-28T20:00",
+     "ort": "Amigos del Tango Heiligenstädter Str. 157",
+     "adresse": "1190 Wien",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "from 15 euro",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=122&event=101270&date=2027-06-28"
+    },
+    {
+     "titel": "ONE Tango DJ TBA @ AFTERWORK CHILL & DANCE. Milonga. in unserem schönen ONE TANGO SALON im Wiens.",
+     "art": "Milonga",
+     "start": "2027-06-28T20:00",
+     "ende": "2027-06-28T22:30",
+     "ort": "ONE TANGO SALON VIENNA SALZGRIES 4",
+     "adresse": "1010 Wien",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "12€ / 8€ nach Teilnahme eines Kurses / 0€ bei Teilnahme in beiden Kursen / Unter-30: 8€",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=100&event=101065&date=2027-06-28"
     }
    ],
-   "stand": "2026-12-29T18:37",
+   "stand": "2026-12-30T06:45",
    "fehler": null
   },
   "tangokalender": {
    "termine": [],
-   "stand": "2026-12-29T18:37",
+   "stand": "2026-12-30T06:45",
    "fehler": null
   }
  },
@@ -41018,8 +41083,9 @@
   "https://tango.si/dogodki/": {
    "name": "Tango.si, Workshops (Ljubljana)",
    "url": "https://tango.si/dogodki/",
-   "summe": "326c9c225ecad28f728f0dc11cb1a58b5004f403d133a49d58bd7b09b0b8736d",
-   "fehler": null
+   "summe": "e1cbc5be66960d4d679779b04fc90073f038d3f0925ef83fb48492d81c6c9c7c",
+   "fehler": null,
+   "geaendert": "2026-12-30"
   },
   "https://tango-graz.at/rund-um-den-tango/": {
    "name": "Tango Graz, Infos",
