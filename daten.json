@@ -3529,8 +3529,8 @@
    "neu": null
   },
   {
-   "start": "2027-02-17T19:00",
-   "ende": "2027-02-17T21:00",
+   "start": "2027-02-24T19:00",
+   "ende": "2027-02-24T21:00",
    "titel": "Tango Sur: Basics, Technik und Themenkurse",
    "stadt": "Klagenfurt",
    "art": "Kurs",
@@ -3556,7 +3556,7 @@
    "neu": null
   },
   {
-   "start": "2027-02-17T19:30",
+   "start": "2027-02-24T19:30",
    "ende": null,
    "titel": "Tango 1 (Fortsetzungskurs, Stufe 1)",
    "stadt": "Ljubljana",
@@ -14284,6 +14284,24 @@
    "neu": null
   },
   {
+   "start": "2027-06-29T18:00",
+   "ende": "2027-06-29T19:00",
+   "titel": "ONE Tango 4-wöchiger ANFÄNGER KURS-START, aufbauend. Für alle, die komplett neu einsteigen möchten. Tamara Molnar & Rosa Ginger Berg",
+   "stadt": "Wien",
+   "art": "Kurs",
+   "kennung": "2027-06-29|ONE Tango 4-wöchiger ANFÄNGER KURS-START, aufbauend. Für alle, die komplett neu einsteigen möchten. Tamara Molnar & Rosa Ginger Berg|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-06-29T19:00",
+   "ende": "2027-06-29T22:00",
+   "titel": "TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00",
+   "stadt": "Wien",
+   "art": "Practica",
+   "kennung": "2027-06-29|TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00|Wien",
+   "neu": null
+  },
+  {
    "start": "2027-06-29T20:15",
    "ende": "2027-06-29T22:15",
    "titel": "Práctica 'Viva el Tango'",
@@ -15346,9 +15364,9 @@
    "neu": null
   }
  ],
- "gesehen_bis": "2028-02-03",
+ "gesehen_bis": "2028-02-04",
  "gesehen_fenster": {
-  "tango-vienna.com, Wien": "2027-06-28"
+  "tango-vienna.com, Wien": "2027-06-29"
  },
  "quellen": {
   "donchev": {
@@ -16524,7 +16542,7 @@
      "url": "https://donchev.at/events"
     }
    ],
-   "stand": "2026-12-30T18:37",
+   "stand": "2026-12-31T06:45",
    "fehler": null
   },
   "connydado": {
@@ -18386,7 +18404,7 @@
      "kurs": "2945"
     }
    ],
-   "stand": "2026-12-30T18:37",
+   "stand": "2026-12-31T06:45",
    "fehler": null
   },
   "tangofestival": {
@@ -18407,7 +18425,7 @@
      "url": "https://tangofestival.si/EN"
     }
    ],
-   "stand": "2026-12-30T18:37",
+   "stand": "2026-12-31T06:45",
    "fehler": null
   },
   "festivalito": {
@@ -18429,7 +18447,7 @@
     }
    ],
    "stand": "2026-12-30T18:37",
-   "fehler": null
+   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
   },
   "milonguita": {
    "termine": [
@@ -20174,7 +20192,7 @@
      "url": "https://tangodjalenka.eu/la-milonguita/"
     }
    ],
-   "stand": "2026-12-30T18:37",
+   "stand": "2026-12-31T06:45",
    "fehler": null
   },
   "calesita": {
@@ -20288,7 +20306,7 @@
     }
    ],
    "stand": "2026-12-30T18:37",
-   "fehler": null
+   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
   },
   "tangosi": {
    "termine": [
@@ -20539,7 +20557,7 @@
     }
    ],
    "stand": "2026-12-30T18:37",
-   "fehler": null
+   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
   },
   "vijavaja": {
    "termine": [
@@ -20814,6 +20832,23 @@
      "url": "https://www.vija-vaja.org/"
     },
     {
+     "titel": "Tango 1 (Fortsetzungskurs, Stufe 1)",
+     "art": "Kurs",
+     "start": "2027-02-24T19:30",
+     "ende": null,
+     "ort": "Vija Vaja",
+     "adresse": "Dolenjska 43, Ljubljana",
+     "stadt": "Ljubljana",
+     "kontakt": "",
+     "preis": "110 € für 8 Einheiten, 16 € einzeln",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://www.vija-vaja.org/"
+    },
+    {
      "titel": "Tango 2 (Fortsetzungskurs, Stufe 2)",
      "art": "Kurs",
      "start": "2027-01-04T19:15",
@@ -21069,7 +21104,7 @@
      "url": "https://www.vija-vaja.org/"
     }
    ],
-   "stand": "2026-12-30T18:37",
+   "stand": "2026-12-31T06:45",
    "fehler": null
   },
   "matango": {
@@ -21090,7 +21125,7 @@
      "url": "https://www.matango.si/"
     }
    ],
-   "stand": "2026-12-30T18:37",
+   "stand": "2026-12-31T06:45",
    "fehler": null
   },
   "pingi": {
@@ -21368,12 +21403,12 @@
      "url": "https://pingi.si/tango-argentino/"
     }
    ],
-   "stand": "2026-12-30T18:37",
+   "stand": "2026-12-31T06:45",
    "fehler": null
   },
   "gutegeschichte": {
    "termine": [],
-   "stand": "2026-12-30T18:37",
+   "stand": "2026-12-31T06:45",
    "fehler": null
   },
   "tangosur": {
@@ -21485,6 +21520,23 @@
      "art": "Kurs",
      "start": "2027-02-17T19:00",
      "ende": "2027-02-17T21:00",
+     "ort": "Galerie Anima",
+     "adresse": "Mondgasse 14, 9020 Klagenfurt",
+     "stadt": "Klagenfurt",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
+     "titel": "Tango Sur: Basics, Technik und Themenkurse",
+     "art": "Kurs",
+     "start": "2027-02-24T19:00",
+     "ende": "2027-02-24T21:00",
      "ort": "Galerie Anima",
      "adresse": "Mondgasse 14, 9020 Klagenfurt",
      "stadt": "Klagenfurt",
@@ -21845,7 +21897,7 @@
      "url": "https://tango-sur.wixsite.com/tango-sur/events"
     }
    ],
-   "stand": "2026-12-30T18:37",
+   "stand": "2026-12-31T06:45",
    "fehler": null
   },
   "tangograz": {
@@ -25995,7 +26047,7 @@
      "url": "https://tango-graz.at/veranstaltungskalender/"
     }
    ],
-   "stand": "2026-12-30T18:37",
+   "stand": "2026-12-31T06:45",
    "fehler": null
   },
   "tangoslovenija": {
@@ -27156,7 +27208,7 @@
      "url": "https://tangoslovenija.si/"
     }
    ],
-   "stand": "2026-12-30T18:37",
+   "stand": "2026-12-31T06:45",
    "fehler": null
   },
   "wien": {
@@ -44215,14 +44267,44 @@
      "status": "laut_quelle",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=100&event=101065&date=2027-06-28"
+    },
+    {
+     "titel": "ONE Tango 4-wöchiger ANFÄNGER KURS-START, aufbauend. Für alle, die komplett neu einsteigen möchten. Tamara Molnar & Rosa Ginger Berg",
+     "art": "Kurs",
+     "start": "2027-06-29T18:00",
+     "ende": "2027-06-29T19:00",
+     "ort": "ONE TANGO SALON VIENNA SALZGRIES 4",
+     "adresse": "1010 Wien",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "25€ Einheit / 90€ Kurs Einzel / 160€ Kurs Paare",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=100&event=101522&date=2027-06-29"
+    },
+    {
+     "titel": "TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00",
+     "art": "Practica",
+     "start": "2027-06-29T19:00",
+     "ende": "2027-06-29T22:00",
+     "ort": "Galeria Ideal",
+     "adresse": "",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "10 €",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=118&event=101550&date=2027-06-29"
     }
    ],
-   "stand": "2026-12-30T18:37",
+   "stand": "2026-12-31T06:45",
    "fehler": null
   },
   "tangokalender": {
    "termine": [],
-   "stand": "2026-12-30T18:37",
+   "stand": "2026-12-31T06:45",
    "fehler": null
   }
  },
@@ -44231,25 +44313,25 @@
    "name": "Tango Objem Celje",
    "url": "https://www.tangoembracecelje.si/",
    "summe": "bd39fc0cc0a64018ca143c142f75d0739188f8f23e637fd4049e5ec1a4d8f86a",
-   "fehler": null
+   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
   },
   "https://www.milonguero.si/index.php?page=sl-celje": {
    "name": "Milonguero?Sí!, Celje",
    "url": "https://www.milonguero.si/index.php?page=sl-celje",
    "summe": "e442aa5d7fccdf6553a908db49d3166aa2bdda04ac37a77c0ca26b69637d0ffb",
-   "fehler": null
+   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
   },
   "https://www.matango.si/": {
    "name": "MaTango, Aktuelles (Maribor)",
    "url": "https://www.matango.si/",
    "summe": "d9eac8e9bbe696f7d50456f98c32756ce02eca60eb6756a522b848c23e1ef591",
-   "fehler": null
+   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
   },
   "https://tango.si/dogodki/": {
    "name": "Tango.si, Workshops (Ljubljana)",
    "url": "https://tango.si/dogodki/",
    "summe": "e1cbc5be66960d4d679779b04fc90073f038d3f0925ef83fb48492d81c6c9c7c",
-   "fehler": null,
+   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung",
    "geaendert": "2026-12-30"
   },
   "https://tango-graz.at/rund-um-den-tango/": {
@@ -44262,7 +44344,7 @@
    "name": "Tango GRAZioso, Unterricht (Tango-Baustelle, Graz)",
    "url": "https://www.tangograzioso.at/page/Kurs/kurse.htm",
    "summe": "2f909c60439998cee76318011035b1ce7f9ce98c98f056dd15dbd7077b20dcd8",
-   "fehler": null
+   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
   },
   "https://tango-sur.wixsite.com/tango-sur/events": {
    "name": "Tango Sur, Veranstaltungen (Klagenfurt)",
