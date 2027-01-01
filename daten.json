@@ -785,20 +785,20 @@
   },
   {
    "start": "2027-01-07T19:00",
+   "ende": "2027-01-07T20:00",
+   "titel": "Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"",
+   "stadt": "Wien",
+   "art": "Workshop",
+   "kennung": "2027-01-07|Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"|Wien",
+   "neu": "2027-01-01T14:23"
+  },
+  {
+   "start": "2027-01-07T19:00",
    "ende": "2027-01-07T20:15",
    "titel": "Molinete für Vals & Milonga – Einheit 3/4",
    "stadt": "Graz",
    "art": "Kurs",
    "kennung": "2027-01-07|Molinete für Vals & Milonga – Einheit 3/4|Graz",
-   "neu": null
-  },
-  {
-   "start": "2027-01-07T19:00",
-   "ende": "2027-01-07T20:00",
-   "titel": "TANGOBAR Workshop mit Ana & Jorge \"All Levels\"",
-   "stadt": "Wien",
-   "art": "Workshop",
-   "kennung": "2027-01-07|TANGOBAR Workshop mit Ana & Jorge \"All Levels\"|Wien",
    "neu": null
   },
   {
@@ -3431,6 +3431,15 @@
   },
   {
    "start": "2027-02-04T19:00",
+   "ende": "2027-02-04T20:00",
+   "titel": "Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"",
+   "stadt": "Wien",
+   "art": "Workshop",
+   "kennung": "2027-02-04|Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"|Wien",
+   "neu": "2027-01-01T14:23"
+  },
+  {
+   "start": "2027-02-04T19:00",
    "ende": "2027-02-04T20:15",
    "titel": "Patadas – Einheit 3/4",
    "stadt": "Graz",
@@ -5673,6 +5682,15 @@
   {
    "start": "2027-03-04T19:00",
    "ende": "2027-03-04T20:00",
+   "titel": "Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"",
+   "stadt": "Wien",
+   "art": "Workshop",
+   "kennung": "2027-03-04|Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"|Wien",
+   "neu": "2027-01-01T14:23"
+  },
+  {
+   "start": "2027-03-04T19:00",
+   "ende": "2027-03-04T20:00",
    "titel": "TANGOBAR Workshop mit Ana & Jorge \"All Levels\"",
    "stadt": "Wien",
    "art": "Workshop",
@@ -7437,6 +7455,15 @@
   {
    "start": "2027-04-01T19:00",
    "ende": "2027-04-01T20:00",
+   "titel": "Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"",
+   "stadt": "Wien",
+   "art": "Workshop",
+   "kennung": "2027-04-01|Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"|Wien",
+   "neu": "2027-01-01T14:23"
+  },
+  {
+   "start": "2027-04-01T19:00",
+   "ende": "2027-04-01T20:00",
    "titel": "TANGOBAR Workshop mit Ana & Jorge \"All Levels\"",
    "stadt": "Wien",
    "art": "Workshop",
@@ -9091,6 +9118,15 @@
    "neu": null
   },
   {
+   "start": "2027-04-29T19:30",
+   "ende": "2027-05-02T11:00",
+   "titel": "11. Tango & Wellness Wochenende Rogaška Slatina",
+   "stadt": "Rogaška Slatina",
+   "art": "Festival",
+   "kennung": "2027-04-29|11. Tango & Wellness Wochenende Rogaška Slatina|Rogaška Slatina",
+   "neu": "2027-01-01T14:23"
+  },
+  {
    "start": "2027-04-30",
    "ende": "2027-05-02",
    "titel": "Abrazos de Corazón – Encuentro Milonguero",
@@ -9467,6 +9503,15 @@
    "art": "Kurs",
    "kennung": "2027-05-06|AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In|Wien",
    "neu": null
+  },
+  {
+   "start": "2027-05-06T19:00",
+   "ende": "2027-05-06T20:00",
+   "titel": "Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"",
+   "stadt": "Wien",
+   "art": "Workshop",
+   "kennung": "2027-05-06|Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"|Wien",
+   "neu": "2027-01-01T14:23"
   },
   {
    "start": "2027-05-07T20:00",
@@ -10709,6 +10754,15 @@
    "art": "Kurs",
    "kennung": "2027-06-03|AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In|Wien",
    "neu": null
+  },
+  {
+   "start": "2027-06-03T19:00",
+   "ende": "2027-06-03T20:00",
+   "titel": "Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"",
+   "stadt": "Wien",
+   "art": "Workshop",
+   "kennung": "2027-06-03|Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"|Wien",
+   "neu": "2027-01-01T14:23"
   },
   {
    "start": "2027-06-03T19:00",
@@ -12769,6 +12823,15 @@
    "stadt": "Graz",
    "art": "Practica",
    "kennung": "2028-02-02|Práctica 'Bailemos'|Graz",
+   "neu": null
+  },
+  {
+   "start": "2027-01-07T19:00",
+   "ende": "2027-01-07T20:00",
+   "titel": "TANGOBAR Workshop mit Ana & Jorge \"All Levels\"",
+   "stadt": "Wien",
+   "art": "Workshop",
+   "kennung": "2027-01-07|TANGOBAR Workshop mit Ana & Jorge \"All Levels\"|Wien",
    "neu": null
   },
   {
@@ -16956,7 +17019,7 @@
      "url": "https://donchev.at/events"
     }
    ],
-   "stand": "2027-01-01T14:18",
+   "stand": "2027-01-01T14:23",
    "fehler": null
   },
   "connydado": {
@@ -18818,7 +18881,7 @@
      "kurs": "2945"
     }
    ],
-   "stand": "2027-01-01T14:18",
+   "stand": "2027-01-01T14:23",
    "fehler": null
   },
   "tangofestival": {
@@ -18839,7 +18902,7 @@
      "url": "https://tangofestival.si/EN"
     }
    ],
-   "stand": "2027-01-01T14:18",
+   "stand": "2027-01-01T14:23",
    "fehler": null
   },
   "festivalito": {
@@ -18860,7 +18923,7 @@
      "url": "https://www.milonguero.si/index.php?page=en"
     }
    ],
-   "stand": "2027-01-01T14:18",
+   "stand": "2027-01-01T14:23",
    "fehler": null
   },
   "milonguita": {
@@ -20606,7 +20669,7 @@
      "url": "https://tangodjalenka.eu/la-milonguita/"
     }
    ],
-   "stand": "2027-01-01T14:18",
+   "stand": "2027-01-01T14:23",
    "fehler": null
   },
   "calesita": {
@@ -20719,7 +20782,7 @@
      "url": "https://www.calesitatango.si/event/milonga-la-calesita-sobota-22-7-2023/"
     }
    ],
-   "stand": "2027-01-01T14:18",
+   "stand": "2027-01-01T14:23",
    "fehler": null
   },
   "tangosi": {
@@ -20970,7 +21033,7 @@
      "url": "https://tango.si/zacetni-tecaj/"
     }
    ],
-   "stand": "2027-01-01T14:18",
+   "stand": "2027-01-01T14:23",
    "fehler": null
   },
   "vijavaja": {
@@ -21535,7 +21598,7 @@
      "url": "https://www.vija-vaja.org/"
     }
    ],
-   "stand": "2027-01-01T14:18",
+   "stand": "2027-01-01T14:23",
    "fehler": null
   },
   "matango": {
@@ -21556,7 +21619,7 @@
      "url": "https://www.matango.si/"
     }
    ],
-   "stand": "2027-01-01T14:18",
+   "stand": "2027-01-01T14:23",
    "fehler": null
   },
   "pingi": {
@@ -21834,12 +21897,12 @@
      "url": "https://pingi.si/tango-argentino/"
     }
    ],
-   "stand": "2027-01-01T14:18",
+   "stand": "2027-01-01T14:23",
    "fehler": null
   },
   "gutegeschichte": {
    "termine": [],
-   "stand": "2027-01-01T14:18",
+   "stand": "2027-01-01T14:23",
    "fehler": null
   },
   "tangosur": {
@@ -22328,7 +22391,7 @@
      "url": "https://tango-sur.wixsite.com/tango-sur/events"
     }
    ],
-   "stand": "2027-01-01T14:18",
+   "stand": "2027-01-01T14:23",
    "fehler": null
   },
   "tangograz": {
@@ -26101,7 +26164,7 @@
      "url": "https://tango-graz.at/veranstaltungskalender/"
     }
    ],
-   "stand": "2027-01-01T14:18",
+   "stand": "2027-01-01T14:23",
    "fehler": null
   },
   "tangoslovenija": {
@@ -27262,7 +27325,7 @@
      "url": "https://tangoslovenija.si/"
     }
    ],
-   "stand": "2027-01-01T14:18",
+   "stand": "2027-01-01T14:23",
    "fehler": null
   },
   "wien": {
@@ -27688,7 +27751,7 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=122&event=101303&date=2027-01-07"
     },
     {
-     "titel": "TANGOBAR Workshop mit Ana & Jorge \"All Levels\"",
+     "titel": "Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"",
      "art": "Workshop",
      "start": "2027-01-07T19:00",
      "ende": "2027-01-07T20:00",
@@ -27696,7 +27759,7 @@
      "adresse": "",
      "stadt": "Wien",
      "kontakt": "",
-     "preis": "24 €",
+     "preis": "17 €",
      "beschreibung": "",
      "status": "laut_quelle",
      "hinweise": [],
@@ -30448,19 +30511,19 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=97&event=101440&date=2027-02-01"
     },
     {
-     "titel": "Tango Grundlagen @Atelier SOL mit Iris & Gottfried",
+     "titel": "DROP IN! 19.00-20.00 | ALLE LEVELS | Tango Salon für die Milonga mit Rafael Ramirez & Nastasja Sas",
      "art": "Kurs",
      "start": "2027-02-01T19:00",
-     "ende": "2027-02-01T20:10",
-     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
-     "adresse": "",
+     "ende": "2027-02-01T20:00",
+     "ort": "Studio Iaspis, Rossauerlände 23 a, linke Tür",
+     "adresse": "1090 Wien",
      "stadt": "Wien",
      "kontakt": "",
-     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
+     "preis": "20€ pro Person| 15€ ermäßigt",
      "beschreibung": "",
      "status": "laut_quelle",
      "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102074&date=2027-02-01"
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=16&event=99473&date=2027-02-01"
     },
     {
      "titel": "AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In",
@@ -30478,19 +30541,19 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=122&event=101249&date=2027-02-01"
     },
     {
-     "titel": "DROP IN! 19.00-20.00 | ALLE LEVELS | Tango Salon für die Milonga mit Rafael Ramirez & Nastasja Sas",
+     "titel": "Tango Grundlagen @Atelier SOL mit Iris & Gottfried",
      "art": "Kurs",
      "start": "2027-02-01T19:00",
-     "ende": "2027-02-01T20:00",
-     "ort": "Studio Iaspis, Rossauerlände 23 a, linke Tür",
-     "adresse": "1090 Wien",
+     "ende": "2027-02-01T20:10",
+     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
+     "adresse": "",
      "stadt": "Wien",
      "kontakt": "",
-     "preis": "20€ pro Person| 15€ ermäßigt",
+     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
      "beschreibung": "",
      "status": "laut_quelle",
      "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=16&event=99473&date=2027-02-01"
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102074&date=2027-02-01"
     },
     {
      "titel": "ONE Tango DJ TBA @ AFTERWORK CHILL & DANCE. Milonga. in unserem schönen ONE TANGO SALON im Wiens.",
@@ -30553,21 +30616,6 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=97&event=101491&date=2027-02-02"
     },
     {
-     "titel": "Tango Mittelstufe im Atelier SOL mit Iris & Gottfried",
-     "art": "Kurs",
-     "start": "2027-02-02T19:00",
-     "ende": "2027-02-02T20:10",
-     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
-     "adresse": "",
-     "stadt": "Wien",
-     "kontakt": "",
-     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
-     "beschreibung": "",
-     "status": "laut_quelle",
-     "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102120&date=2027-02-02"
-    },
-    {
      "titel": "TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00",
      "art": "Practica",
      "start": "2027-02-02T19:00",
@@ -30581,6 +30629,21 @@
      "status": "laut_quelle",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=118&event=101570&date=2027-02-02"
+    },
+    {
+     "titel": "Tango Mittelstufe im Atelier SOL mit Iris & Gottfried",
+     "art": "Kurs",
+     "start": "2027-02-02T19:00",
+     "ende": "2027-02-02T20:10",
+     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
+     "adresse": "",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102120&date=2027-02-02"
     },
     {
      "titel": "Martin Maldonado regular classes",
@@ -30598,19 +30661,19 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=80&event=101909&date=2027-02-02"
     },
     {
-     "titel": "Tango Fortgeschrittene im Atelier SOL mit Iris, Gottfried & Helmut",
+     "titel": "Tango Beginner LILLIS BALLROOM mit Ana & Maria-Theresia",
      "art": "Kurs",
      "start": "2027-02-02T20:15",
      "ende": "2027-02-02T21:30",
-     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
-     "adresse": "",
+     "ort": "Lillis Ballroom, Spittelauer Lände 12, Bögen 326 - 329",
+     "adresse": "1090 Wien",
      "stadt": "Wien",
      "kontakt": "",
-     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
+     "preis": "€ 220,- /Person",
      "beschreibung": "",
      "status": "laut_quelle",
      "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102143&date=2027-02-02"
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=97&event=101453&date=2027-02-02"
     },
     {
      "titel": "Tango Basics LILLIS BALLROOM mit Lucia & Tim",
@@ -30628,34 +30691,34 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=97&event=101465&date=2027-02-02"
     },
     {
-     "titel": "Tango Beginner LILLIS BALLROOM mit Ana & Maria-Theresia",
+     "titel": "Tango Fortgeschrittene im Atelier SOL mit Iris, Gottfried & Helmut",
      "art": "Kurs",
      "start": "2027-02-02T20:15",
      "ende": "2027-02-02T21:30",
-     "ort": "Lillis Ballroom, Spittelauer Lände 12, Bögen 326 - 329",
-     "adresse": "1090 Wien",
+     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
+     "adresse": "",
      "stadt": "Wien",
      "kontakt": "",
-     "preis": "€ 220,- /Person",
+     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
      "beschreibung": "",
      "status": "laut_quelle",
      "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=97&event=101453&date=2027-02-02"
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102143&date=2027-02-02"
     },
     {
-     "titel": "DROP IN! 19.00-20.00 | ALLE LEVELS | Tango Salon für die Milonga mit Rafael Ramirez & Nastasja Sas danach PRACTICA",
+     "titel": "Tango Anfänger im Atelier SOL mit Iris & Gottfried",
      "art": "Kurs",
      "start": "2027-02-03T19:00",
-     "ende": "2027-02-03T20:00",
-     "ort": "Studio Little Buenos Aires, Paulusgasse 4",
-     "adresse": "1030 Wien",
+     "ende": "2027-02-03T20:10",
+     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
+     "adresse": "",
      "stadt": "Wien",
      "kontakt": "",
-     "preis": "10€ Schnupperstunde | 20€ pro Person| 15€ ermäßigt | 10er Block 180€",
+     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
      "beschreibung": "",
      "status": "laut_quelle",
      "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=16&event=99506&date=2027-02-03"
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102166&date=2027-02-03"
     },
     {
      "titel": "Tango w/Sayaka & Joscha ALL LEVELS: Fundamentals & concepts for social dancing",
@@ -30673,19 +30736,19 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=80&event=101725&date=2027-02-03"
     },
     {
-     "titel": "Tango Anfänger im Atelier SOL mit Iris & Gottfried",
+     "titel": "DROP IN! 19.00-20.00 | ALLE LEVELS | Tango Salon für die Milonga mit Rafael Ramirez & Nastasja Sas danach PRACTICA",
      "art": "Kurs",
      "start": "2027-02-03T19:00",
-     "ende": "2027-02-03T20:10",
-     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
-     "adresse": "",
+     "ende": "2027-02-03T20:00",
+     "ort": "Studio Little Buenos Aires, Paulusgasse 4",
+     "adresse": "1030 Wien",
      "stadt": "Wien",
      "kontakt": "",
-     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
+     "preis": "10€ Schnupperstunde | 20€ pro Person| 15€ ermäßigt | 10er Block 180€",
      "beschreibung": "",
      "status": "laut_quelle",
      "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102166&date=2027-02-03"
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=16&event=99506&date=2027-02-03"
     },
     {
      "titel": "TANGO IMPROVER: MOLINETES with Jessica Gerdel",
@@ -30793,21 +30856,6 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=100&event=101969&date=2027-02-04"
     },
     {
-     "titel": "AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In",
-     "art": "Kurs",
-     "start": "2027-02-04T19:00",
-     "ende": "2027-02-04T20:00",
-     "ort": "Amigos del Tango Heiligenstädter Str. 157",
-     "adresse": "1190 Wien",
-     "stadt": "Wien",
-     "kontakt": "",
-     "preis": "from 15 euro",
-     "beschreibung": "",
-     "status": "laut_quelle",
-     "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=122&event=101307&date=2027-02-04"
-    },
-    {
      "titel": "TANGOBAR Workshop mit Ana & Jorge \"All Levels\"",
      "art": "Workshop",
      "start": "2027-02-04T19:00",
@@ -30821,6 +30869,36 @@
      "status": "laut_quelle",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=21&event=98745&date=2027-02-04"
+    },
+    {
+     "titel": "Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"",
+     "art": "Workshop",
+     "start": "2027-02-04T19:00",
+     "ende": "2027-02-04T20:00",
+     "ort": "Tangobar im Albert Schweitzer Haus 1090 Wien, Schwarzspanierstr. 13",
+     "adresse": "",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "17 €",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=21&event=102209&date=2027-02-04"
+    },
+    {
+     "titel": "AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In",
+     "art": "Kurs",
+     "start": "2027-02-04T19:00",
+     "ende": "2027-02-04T20:00",
+     "ort": "Amigos del Tango Heiligenstädter Str. 157",
+     "adresse": "1190 Wien",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "from 15 euro",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=122&event=101307&date=2027-02-04"
     },
     {
      "titel": "Tangobar Milonga mit dem Cuarteto Rotterdam DJ Helmut Höllriegl",
@@ -31318,6 +31396,21 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=94&event=101006&date=2027-02-10"
     },
     {
+     "titel": "Tango Anfänger im Atelier SOL mit Iris & Gottfried",
+     "art": "Kurs",
+     "start": "2027-02-10T19:00",
+     "ende": "2027-02-10T20:10",
+     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
+     "adresse": "",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102167&date=2027-02-10"
+    },
+    {
      "titel": "DROP IN! 19.00-20.00 | ALLE LEVELS | Tango Salon für die Milonga mit Rafael Ramirez & Nastasja Sas danach PRACTICA",
      "art": "Kurs",
      "start": "2027-02-10T19:00",
@@ -31346,21 +31439,6 @@
      "status": "laut_quelle",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=80&event=101726&date=2027-02-10"
-    },
-    {
-     "titel": "Tango Anfänger im Atelier SOL mit Iris & Gottfried",
-     "art": "Kurs",
-     "start": "2027-02-10T19:00",
-     "ende": "2027-02-10T20:10",
-     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
-     "adresse": "",
-     "stadt": "Wien",
-     "kontakt": "",
-     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
-     "beschreibung": "",
-     "status": "laut_quelle",
-     "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102167&date=2027-02-10"
     },
     {
      "titel": "Lorena & Gianpiero - Double Workshop No2: Close Embrace @Atelier SOL",
@@ -31438,21 +31516,6 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=100942&date=2027-02-11"
     },
     {
-     "titel": "TANGO MANGO | Tango Anfängerkurs I (L1) - ohne Vorkenntnisse",
-     "art": "Kurs",
-     "start": "2027-02-11T18:00",
-     "ende": "2027-02-11T19:15",
-     "ort": "Tango Mango Studio Währinger Gürtel 81",
-     "adresse": "1180 Wien",
-     "stadt": "Wien",
-     "kontakt": "",
-     "preis": "160/125€ U30 (6 Einheiten)",
-     "beschreibung": "",
-     "status": "laut_quelle",
-     "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=94&event=101012&date=2027-02-11"
-    },
-    {
      "titel": "ONE Tango ADVANCED CONCEPTS & ELEMENTS, offene KLASSE, INTERMEDIATE+/ ADVANCED, Rosa Ginger BERG",
      "art": "Kurs",
      "start": "2027-02-11T18:00",
@@ -31481,6 +31544,21 @@
      "status": "laut_quelle",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=122&event=101137&date=2027-02-11"
+    },
+    {
+     "titel": "TANGO MANGO | Tango Anfängerkurs I (L1) - ohne Vorkenntnisse",
+     "art": "Kurs",
+     "start": "2027-02-11T18:00",
+     "ende": "2027-02-11T19:15",
+     "ort": "Tango Mango Studio Währinger Gürtel 81",
+     "adresse": "1180 Wien",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "160/125€ U30 (6 Einheiten)",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=94&event=101012&date=2027-02-11"
     },
     {
      "titel": "AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In",
@@ -31558,21 +31636,6 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=100943&date=2027-02-12"
     },
     {
-     "titel": "TANGO MANGO | Tango Anfängerkurs II (L2) - Rebound & Ocho Cortado",
-     "art": "Kurs",
-     "start": "2027-02-12T18:00",
-     "ende": "2027-02-12T19:15",
-     "ort": "Tango Mango Studio Währinger Gürtel 81",
-     "adresse": "1180 Wien",
-     "stadt": "Wien",
-     "kontakt": "",
-     "preis": "160/125€ U30 (6 Einheiten)",
-     "beschreibung": "",
-     "status": "laut_quelle",
-     "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=94&event=101024&date=2027-02-12"
-    },
-    {
      "titel": "Lorena & Gianpiero - Seminar 1: Back Sacadas @Atelier SOL",
      "art": "Workshop",
      "start": "2027-02-12T18:00",
@@ -31586,6 +31649,21 @@
      "status": "laut_quelle",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=100949&date=2027-02-12"
+    },
+    {
+     "titel": "TANGO MANGO | Tango Anfängerkurs II (L2) - Rebound & Ocho Cortado",
+     "art": "Kurs",
+     "start": "2027-02-12T18:00",
+     "ende": "2027-02-12T19:15",
+     "ort": "Tango Mango Studio Währinger Gürtel 81",
+     "adresse": "1180 Wien",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "160/125€ U30 (6 Einheiten)",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=94&event=101024&date=2027-02-12"
     },
     {
      "titel": "TANGOACADEMIA BASIS I INTENSIV WORKSHOP mit MARIA & PABLO im TANGOLOFT",
@@ -31768,21 +31846,6 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=94&event=101036&date=2027-02-14"
     },
     {
-     "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
-     "art": "Practica",
-     "start": "2027-02-14T19:00",
-     "ende": "2027-02-14T21:00",
-     "ort": "Studio 0.1 Rienößlgasse 4",
-     "adresse": "1040 Wien",
-     "stadt": "Wien",
-     "kontakt": "",
-     "preis": "auf Anfrage",
-     "beschreibung": "",
-     "status": "laut_quelle",
-     "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=14&event=101600&date=2027-02-14"
-    },
-    {
      "titel": "MILONGA TRES MIL. Organiza Jessica Gerdel · Abrazatango",
      "art": "Milonga",
      "start": "2027-02-14T19:00",
@@ -31796,6 +31859,21 @@
      "status": "laut_quelle",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=121&event=101430&date=2027-02-14"
+    },
+    {
+     "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
+     "art": "Practica",
+     "start": "2027-02-14T19:00",
+     "ende": "2027-02-14T21:00",
+     "ort": "Studio 0.1 Rienößlgasse 4",
+     "adresse": "1040 Wien",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "auf Anfrage",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=14&event=101600&date=2027-02-14"
     },
     {
      "titel": "TANGO MANGO | Tango Anfängerkurs II (L2) - Cross & Acceleration",
@@ -31843,21 +31921,6 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=97&event=101442&date=2027-02-15"
     },
     {
-     "titel": "Tango Grundlagen @Atelier SOL mit Iris & Gottfried",
-     "art": "Kurs",
-     "start": "2027-02-15T19:00",
-     "ende": "2027-02-15T20:10",
-     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
-     "adresse": "",
-     "stadt": "Wien",
-     "kontakt": "",
-     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
-     "beschreibung": "",
-     "status": "laut_quelle",
-     "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102076&date=2027-02-15"
-    },
-    {
      "titel": "AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In",
      "art": "Kurs",
      "start": "2027-02-15T19:00",
@@ -31886,6 +31949,21 @@
      "status": "laut_quelle",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=16&event=99471&date=2027-02-15"
+    },
+    {
+     "titel": "Tango Grundlagen @Atelier SOL mit Iris & Gottfried",
+     "art": "Kurs",
+     "start": "2027-02-15T19:00",
+     "ende": "2027-02-15T20:10",
+     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
+     "adresse": "",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102076&date=2027-02-15"
     },
     {
      "titel": "TANGO MANGO | Tango Basics (L3) - Giro Variations",
@@ -31918,21 +31996,6 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=100&event=101046&date=2027-02-15"
     },
     {
-     "titel": "Tango Technik LILLIS BALLROOM mit Maria-Theresia",
-     "art": "Kurs",
-     "start": "2027-02-15T20:15",
-     "ende": "2027-02-15T21:30",
-     "ort": "Lillis Ballroom, Spittelauer Lände 12, Bögen 326 - 329",
-     "adresse": "1090 Wien",
-     "stadt": "Wien",
-     "kontakt": "",
-     "preis": "€ 220,- /Person",
-     "beschreibung": "",
-     "status": "laut_quelle",
-     "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=97&event=101506&date=2027-02-15"
-    },
-    {
      "titel": "Tango Mittelstufe im Atelier SOL mit Iris, Gottfried & Helmut",
      "art": "Kurs",
      "start": "2027-02-15T20:15",
@@ -31946,6 +32009,21 @@
      "status": "laut_quelle",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102099&date=2027-02-15"
+    },
+    {
+     "titel": "Tango Technik LILLIS BALLROOM mit Maria-Theresia",
+     "art": "Kurs",
+     "start": "2027-02-15T20:15",
+     "ende": "2027-02-15T21:30",
+     "ort": "Lillis Ballroom, Spittelauer Lände 12, Bögen 326 - 329",
+     "adresse": "1090 Wien",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "€ 220,- /Person",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=97&event=101506&date=2027-02-15"
     },
     {
      "titel": "Tango Improver LILLIS BALLROOM mit Ana & Lucia",
@@ -31963,21 +32041,6 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=97&event=101493&date=2027-02-16"
     },
     {
-     "titel": "Tango Mittelstufe im Atelier SOL mit Iris & Gottfried",
-     "art": "Kurs",
-     "start": "2027-02-16T19:00",
-     "ende": "2027-02-16T20:10",
-     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
-     "adresse": "",
-     "stadt": "Wien",
-     "kontakt": "",
-     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
-     "beschreibung": "",
-     "status": "laut_quelle",
-     "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102122&date=2027-02-16"
-    },
-    {
      "titel": "TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00",
      "art": "Practica",
      "start": "2027-02-16T19:00",
@@ -31991,6 +32054,21 @@
      "status": "laut_quelle",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=118&event=101568&date=2027-02-16"
+    },
+    {
+     "titel": "Tango Mittelstufe im Atelier SOL mit Iris & Gottfried",
+     "art": "Kurs",
+     "start": "2027-02-16T19:00",
+     "ende": "2027-02-16T20:10",
+     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
+     "adresse": "",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102122&date=2027-02-16"
     },
     {
      "titel": "Martin Maldonado regular classes",
@@ -32008,21 +32086,6 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=80&event=101911&date=2027-02-16"
     },
     {
-     "titel": "Tango Basics LILLIS BALLROOM mit Lucia & Tim",
-     "art": "Kurs",
-     "start": "2027-02-16T20:15",
-     "ende": "2027-02-16T21:30",
-     "ort": "Lillis Ballroom, Spittelauer Lände 12, Bögen 326 - 329",
-     "adresse": "1090 Wien",
-     "stadt": "Wien",
-     "kontakt": "",
-     "preis": "€ 220,- /Person",
-     "beschreibung": "",
-     "status": "laut_quelle",
-     "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=97&event=101467&date=2027-02-16"
-    },
-    {
      "titel": "Tango Beginner LILLIS BALLROOM mit Ana & Maria-Theresia",
      "art": "Kurs",
      "start": "2027-02-16T20:15",
@@ -32036,6 +32099,21 @@
      "status": "laut_quelle",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=97&event=101455&date=2027-02-16"
+    },
+    {
+     "titel": "Tango Basics LILLIS BALLROOM mit Lucia & Tim",
+     "art": "Kurs",
+     "start": "2027-02-16T20:15",
+     "ende": "2027-02-16T21:30",
+     "ort": "Lillis Ballroom, Spittelauer Lände 12, Bögen 326 - 329",
+     "adresse": "1090 Wien",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "€ 220,- /Person",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=97&event=101467&date=2027-02-16"
     },
     {
      "titel": "Tango Fortgeschrittene im Atelier SOL mit Iris, Gottfried & Helmut",
@@ -32188,19 +32266,19 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=80&event=101778&date=2027-02-17"
     },
     {
-     "titel": "ONE Tango ADVANCED CONCEPTS & ELEMENTS, offene KLASSE, INTERMEDIATE+/ ADVANCED, Rosa Ginger BERG",
+     "titel": "AMIGOS del TANGO INTERMEDIATE with ALEXANDRA BOBROVA welcome Drop-In",
      "art": "Kurs",
      "start": "2027-02-18T18:00",
-     "ende": "2027-02-18T20:00",
-     "ort": "ONE TANGO SALON VIENNA SALZGRIES 4",
-     "adresse": "1010 Wien",
+     "ende": "2027-02-18T19:00",
+     "ort": "Amigos del Tango Heiligenstädter Str. 157",
+     "adresse": "1190 Wien",
      "stadt": "Wien",
      "kontakt": "",
-     "preis": "45€/170€/320€/ Unter-30: 30€",
+     "preis": "from 15 euro",
      "beschreibung": "",
      "status": "laut_quelle",
      "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=100&event=101971&date=2027-02-18"
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=122&event=101172&date=2027-02-18"
     },
     {
      "titel": "TANGO MANGO | Tango Anfängerkurs I (L1) - ohne Vorkenntnisse",
@@ -32218,19 +32296,19 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=94&event=101013&date=2027-02-18"
     },
     {
-     "titel": "AMIGOS del TANGO INTERMEDIATE with ALEXANDRA BOBROVA welcome Drop-In",
+     "titel": "ONE Tango ADVANCED CONCEPTS & ELEMENTS, offene KLASSE, INTERMEDIATE+/ ADVANCED, Rosa Ginger BERG",
      "art": "Kurs",
      "start": "2027-02-18T18:00",
-     "ende": "2027-02-18T19:00",
-     "ort": "Amigos del Tango Heiligenstädter Str. 157",
-     "adresse": "1190 Wien",
+     "ende": "2027-02-18T20:00",
+     "ort": "ONE TANGO SALON VIENNA SALZGRIES 4",
+     "adresse": "1010 Wien",
      "stadt": "Wien",
      "kontakt": "",
-     "preis": "from 15 euro",
+     "preis": "45€/170€/320€/ Unter-30: 30€",
      "beschreibung": "",
      "status": "laut_quelle",
      "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=122&event=101172&date=2027-02-18"
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=100&event=101971&date=2027-02-18"
     },
     {
      "titel": "AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In",
@@ -33446,6 +33524,21 @@
      "status": "laut_quelle",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=100&event=101973&date=2027-03-04"
+    },
+    {
+     "titel": "Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"",
+     "art": "Workshop",
+     "start": "2027-03-04T19:00",
+     "ende": "2027-03-04T20:00",
+     "ort": "Tangobar im Albert Schweitzer Haus 1090 Wien, Schwarzspanierstr. 13",
+     "adresse": "",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "17 €",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=21&event=102210&date=2027-03-04"
     },
     {
      "titel": "AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In",
@@ -35383,19 +35476,19 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=100&event=101977&date=2027-04-01"
     },
     {
-     "titel": "TANGOBAR Workshop mit Ana & Jorge \"All Levels\"",
+     "titel": "Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"",
      "art": "Workshop",
      "start": "2027-04-01T19:00",
      "ende": "2027-04-01T20:00",
-     "ort": "Tangobar im Albert Schweitzer Haus Schwarzspanierstrasse 13",
-     "adresse": "1090 Wien",
+     "ort": "Tangobar im Albert Schweitzer Haus 1090 Wien, Schwarzspanierstr. 13",
+     "adresse": "",
      "stadt": "Wien",
      "kontakt": "",
-     "preis": "24 €",
+     "preis": "17 €",
      "beschreibung": "",
      "status": "laut_quelle",
      "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=21&event=98747&date=2027-04-01"
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=21&event=102211&date=2027-04-01"
     },
     {
      "titel": "AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In",
@@ -35411,6 +35504,21 @@
      "status": "laut_quelle",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=122&event=101315&date=2027-04-01"
+    },
+    {
+     "titel": "TANGOBAR Workshop mit Ana & Jorge \"All Levels\"",
+     "art": "Workshop",
+     "start": "2027-04-01T19:00",
+     "ende": "2027-04-01T20:00",
+     "ort": "Tangobar im Albert Schweitzer Haus Schwarzspanierstrasse 13",
+     "adresse": "1090 Wien",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "24 €",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=21&event=98747&date=2027-04-01"
     },
     {
      "titel": "TANGOBAR Milonga im Albert Schweitzer Haus",
@@ -35503,21 +35611,6 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=72&event=101894&date=2027-04-04"
     },
     {
-     "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
-     "art": "Practica",
-     "start": "2027-04-04T19:00",
-     "ende": "2027-04-04T21:00",
-     "ort": "Studio 0.1 Rienößlgasse 4",
-     "adresse": "1040 Wien",
-     "stadt": "Wien",
-     "kontakt": "",
-     "preis": "auf Anfrage",
-     "beschreibung": "",
-     "status": "laut_quelle",
-     "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=14&event=101607&date=2027-04-04"
-    },
-    {
      "titel": "MILONGA TRES MIL. Organiza Jessica Gerdel · Abrazatango",
      "art": "Milonga",
      "start": "2027-04-04T19:00",
@@ -35531,6 +35624,21 @@
      "status": "laut_quelle",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=121&event=101423&date=2027-04-04"
+    },
+    {
+     "titel": "Tango mit Traude begleitete Praktika im Stil von Luciano Rios",
+     "art": "Practica",
+     "start": "2027-04-04T19:00",
+     "ende": "2027-04-04T21:00",
+     "ort": "Studio 0.1 Rienößlgasse 4",
+     "adresse": "1040 Wien",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "auf Anfrage",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=14&event=101607&date=2027-04-04"
     },
     {
      "titel": "ACOSTANGO STUDIO PRESENTS Intensive Tango week with Maestra Gisela Natoli",
@@ -35578,19 +35686,19 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=97&event=101449&date=2027-04-05"
     },
     {
-     "titel": "Tango Grundlagen @Atelier SOL mit Iris & Gottfried",
+     "titel": "DROP IN! 19.00-20.00 | ALLE LEVELS | Tango Salon für die Milonga mit Rafael Ramirez & Nastasja Sas",
      "art": "Kurs",
      "start": "2027-04-05T19:00",
-     "ende": "2027-04-05T20:10",
-     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
-     "adresse": "",
+     "ende": "2027-04-05T20:00",
+     "ort": "Studio Iaspis, Rossauerlände 23 a, linke Tür",
+     "adresse": "1090 Wien",
      "stadt": "Wien",
      "kontakt": "",
-     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
+     "preis": "20€ pro Person| 15€ ermäßigt",
      "beschreibung": "",
      "status": "laut_quelle",
      "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102083&date=2027-04-05"
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=16&event=100863&date=2027-04-05"
     },
     {
      "titel": "AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In",
@@ -35608,19 +35716,19 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=122&event=101258&date=2027-04-05"
     },
     {
-     "titel": "DROP IN! 19.00-20.00 | ALLE LEVELS | Tango Salon für die Milonga mit Rafael Ramirez & Nastasja Sas",
+     "titel": "Tango Grundlagen @Atelier SOL mit Iris & Gottfried",
      "art": "Kurs",
      "start": "2027-04-05T19:00",
-     "ende": "2027-04-05T20:00",
-     "ort": "Studio Iaspis, Rossauerlände 23 a, linke Tür",
-     "adresse": "1090 Wien",
+     "ende": "2027-04-05T20:10",
+     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
+     "adresse": "",
      "stadt": "Wien",
      "kontakt": "",
-     "preis": "20€ pro Person| 15€ ermäßigt",
+     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
      "beschreibung": "",
      "status": "laut_quelle",
      "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=16&event=100863&date=2027-04-05"
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102083&date=2027-04-05"
     },
     {
      "titel": "ONE Tango DJ TBA @ AFTERWORK CHILL & DANCE. Milonga. in unserem schönen ONE TANGO SALON im Wiens.",
@@ -35698,21 +35806,6 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=97&event=101500&date=2027-04-06"
     },
     {
-     "titel": "Tango Mittelstufe im Atelier SOL mit Iris & Gottfried",
-     "art": "Kurs",
-     "start": "2027-04-06T19:00",
-     "ende": "2027-04-06T20:10",
-     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
-     "adresse": "",
-     "stadt": "Wien",
-     "kontakt": "",
-     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
-     "beschreibung": "",
-     "status": "laut_quelle",
-     "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102129&date=2027-04-06"
-    },
-    {
      "titel": "TUESDAY PRACTICA und Open Class at Galeria Ideal mit Martina und Jonatan / Open Class 18:00",
      "art": "Practica",
      "start": "2027-04-06T19:00",
@@ -35728,10 +35821,10 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=118&event=101562&date=2027-04-06"
     },
     {
-     "titel": "Tango Fortgeschrittene im Atelier SOL mit Iris, Gottfried & Helmut",
+     "titel": "Tango Mittelstufe im Atelier SOL mit Iris & Gottfried",
      "art": "Kurs",
-     "start": "2027-04-06T20:15",
-     "ende": "2027-04-06T21:30",
+     "start": "2027-04-06T19:00",
+     "ende": "2027-04-06T20:10",
      "ort": "Atelier SOL Maria-Lassnig-Straße 33",
      "adresse": "",
      "stadt": "Wien",
@@ -35740,7 +35833,22 @@
      "beschreibung": "",
      "status": "laut_quelle",
      "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102152&date=2027-04-06"
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102129&date=2027-04-06"
+    },
+    {
+     "titel": "Tango Basics LILLIS BALLROOM mit Lucia & Tim",
+     "art": "Kurs",
+     "start": "2027-04-06T20:15",
+     "ende": "2027-04-06T21:30",
+     "ort": "Lillis Ballroom, Spittelauer Lände 12, Bögen 326 - 329",
+     "adresse": "1090 Wien",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "€ 220,- /Person",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=97&event=101474&date=2027-04-06"
     },
     {
      "titel": "Tango Beginner LILLIS BALLROOM mit Ana & Maria-Theresia",
@@ -35758,19 +35866,19 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=97&event=101514&date=2027-04-06"
     },
     {
-     "titel": "Tango Basics LILLIS BALLROOM mit Lucia & Tim",
+     "titel": "Tango Fortgeschrittene im Atelier SOL mit Iris, Gottfried & Helmut",
      "art": "Kurs",
      "start": "2027-04-06T20:15",
      "ende": "2027-04-06T21:30",
-     "ort": "Lillis Ballroom, Spittelauer Lände 12, Bögen 326 - 329",
-     "adresse": "1090 Wien",
+     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
+     "adresse": "",
      "stadt": "Wien",
      "kontakt": "",
-     "preis": "€ 220,- /Person",
+     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
      "beschreibung": "",
      "status": "laut_quelle",
      "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=97&event=101474&date=2027-04-06"
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102152&date=2027-04-06"
     },
     {
      "titel": "ACOSTANGO STUDIO PRESENTS Intensive Tango week with Maestra Gisela Natoli",
@@ -37558,6 +37666,21 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=122&event=101320&date=2027-05-06"
     },
     {
+     "titel": "Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"",
+     "art": "Workshop",
+     "start": "2027-05-06T19:00",
+     "ende": "2027-05-06T20:00",
+     "ort": "Tangobar im Albert Schweitzer Haus 1090 Wien, Schwarzspanierstr. 13",
+     "adresse": "",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "17 €",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=21&event=102212&date=2027-05-06"
+    },
+    {
      "titel": "The Friday Milonga Galeria Ideal",
      "art": "Milonga",
      "start": "2027-05-07T21:00",
@@ -37753,19 +37876,19 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102157&date=2027-05-11"
     },
     {
-     "titel": "Tango Anfänger im Atelier SOL mit Iris & Gottfried",
-     "art": "Kurs",
+     "titel": "Tango w/Sayaka & Joscha ALL LEVELS: Fundamentals & concepts for social dancing",
+     "art": "Workshop",
      "start": "2027-05-12T19:00",
-     "ende": "2027-05-12T20:10",
-     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
+     "ende": "2027-05-12T20:20",
+     "ort": "NUMENES - Margaretengürtel 102 (EG Zugang über Innenhof)",
      "adresse": "",
      "stadt": "Wien",
      "kontakt": "",
-     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
+     "preis": "22€-35€",
      "beschreibung": "",
      "status": "laut_quelle",
      "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102180&date=2027-05-12"
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=80&event=101739&date=2027-05-12"
     },
     {
      "titel": "DROP IN! 19.00-20.00 | ALLE LEVELS | Tango Salon für die Milonga mit Rafael Ramirez & Nastasja Sas danach PRACTICA",
@@ -37783,19 +37906,19 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=16&event=100389&date=2027-05-12"
     },
     {
-     "titel": "Tango w/Sayaka & Joscha ALL LEVELS: Fundamentals & concepts for social dancing",
-     "art": "Workshop",
+     "titel": "Tango Anfänger im Atelier SOL mit Iris & Gottfried",
+     "art": "Kurs",
      "start": "2027-05-12T19:00",
-     "ende": "2027-05-12T20:20",
-     "ort": "NUMENES - Margaretengürtel 102 (EG Zugang über Innenhof)",
+     "ende": "2027-05-12T20:10",
+     "ort": "Atelier SOL Maria-Lassnig-Straße 33",
      "adresse": "",
      "stadt": "Wien",
      "kontakt": "",
-     "preis": "22€-35€",
+     "preis": "25 Euro Drop-in / 89 Euro Mitgliedschaft",
      "beschreibung": "",
      "status": "laut_quelle",
      "hinweise": [],
-     "url": "https://www.tango-vienna.com/cal/event.php?calendar=80&event=101739&date=2027-05-12"
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=12&event=102180&date=2027-05-12"
     },
     {
      "titel": "Tango Technik im Atelier SOL mit Iris",
@@ -38891,6 +39014,21 @@
      "status": "laut_quelle",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=21&event=98749&date=2027-06-03"
+    },
+    {
+     "titel": "Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"",
+     "art": "Workshop",
+     "start": "2027-06-03T19:00",
+     "ende": "2027-06-03T20:00",
+     "ort": "Tangobar im Albert Schweitzer Haus 1090 Wien, Schwarzspanierstr. 13",
+     "adresse": "",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "17 €",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=21&event=102213&date=2027-06-03"
     },
     {
      "titel": "AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In",
@@ -40018,12 +40156,12 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=80&event=101797&date=2027-06-30"
     }
    ],
-   "stand": "2027-01-01T14:18",
+   "stand": "2027-01-01T14:23",
    "fehler": null
   },
   "tangokalender": {
    "termine": [],
-   "stand": "2027-01-01T14:18",
+   "stand": "2027-01-01T14:23",
    "fehler": null
   }
  },
