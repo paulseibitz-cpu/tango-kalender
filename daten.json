@@ -685,6 +685,15 @@
    "neu": null
   },
   {
+   "start": "2027-01-06T18:00",
+   "ende": "2027-01-06T19:00",
+   "titel": "Tango tehnika in somatika (ohne Partner)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-01-06|Tango tehnika in somatika (ohne Partner)|Ljubljana",
+   "neu": "2027-01-01T14:01"
+  },
+  {
    "start": "2027-02-24T19:00",
    "ende": "2027-02-24T21:00",
    "titel": "Tango Sur: Basics, Technik und Themenkurse",
@@ -1171,6 +1180,15 @@
    "neu": null
   },
   {
+   "start": "2027-01-12T18:30",
+   "ende": "2027-01-12T21:30",
+   "titel": "Tango Argentino Semesterseminar für Fortgeschrittene",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-12|Tango Argentino Semesterseminar für Fortgeschrittene|Graz",
+   "neu": "2027-01-01T14:01"
+  },
+  {
    "start": "2027-01-12T18:45",
    "ende": "2027-01-12T20:00",
    "titel": "Tango Improver LILLIS BALLROOM mit Ana & Lucia",
@@ -1304,6 +1322,15 @@
    "art": "Kurs",
    "kennung": "2027-01-13|TANGO MANGO | Tango Basics (L3) - Giro Variations|Wien",
    "neu": null
+  },
+  {
+   "start": "2027-01-13T18:00",
+   "ende": "2027-01-13T19:00",
+   "titel": "Tango tehnika in somatika (ohne Partner)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-01-13|Tango tehnika in somatika (ohne Partner)|Ljubljana",
+   "neu": "2027-01-01T14:01"
   },
   {
    "start": "2027-01-13T19:00",
@@ -1748,6 +1775,15 @@
   },
   {
    "start": "2027-01-18T19:30",
+   "ende": "2027-01-18T20:45",
+   "titel": "Anfängerkurs argentinischer Tango, Einstieg (Dancing Buddha)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-01-18|Anfängerkurs argentinischer Tango, Einstieg (Dancing Buddha)|Ljubljana",
+   "neu": "2027-01-01T14:01"
+  },
+  {
+   "start": "2027-01-18T19:30",
    "ende": null,
    "titel": "Bandouba - The New Tango",
    "stadt": "Graz",
@@ -1826,6 +1862,15 @@
    "art": "Kurs",
    "kennung": "2027-01-19|Tango Mittelstufe II (Paradas) – Einheit 1/4|Graz",
    "neu": null
+  },
+  {
+   "start": "2027-01-19T18:30",
+   "ende": "2027-01-19T21:30",
+   "titel": "Tango Argentino Semesterseminar für Fortgeschrittene",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-19|Tango Argentino Semesterseminar für Fortgeschrittene|Graz",
+   "neu": "2027-01-01T14:01"
   },
   {
    "start": "2027-01-19T18:45",
@@ -1952,6 +1997,15 @@
    "art": "Kurs",
    "kennung": "2027-01-20|TANGO MANGO | Tango Basics (L3) - Giro Variations|Wien",
    "neu": null
+  },
+  {
+   "start": "2027-01-20T18:00",
+   "ende": "2027-01-20T19:00",
+   "titel": "Tango tehnika in somatika (ohne Partner)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-01-20|Tango tehnika in somatika (ohne Partner)|Ljubljana",
+   "neu": "2027-01-01T14:01"
   },
   {
    "start": "2027-01-20T19:00",
@@ -2305,6 +2359,15 @@
    "neu": null
   },
   {
+   "start": "2027-01-24T14:00",
+   "ende": "2027-01-24T18:00",
+   "titel": "Tango in Graz – Workshops mit Jorge & Helena",
+   "stadt": "Graz",
+   "art": "Workshop",
+   "kennung": "2027-01-24|Tango in Graz – Workshops mit Jorge & Helena|Graz",
+   "neu": "2027-01-01T14:01"
+  },
+  {
    "start": "2027-01-24T17:00",
    "ende": "2027-01-24T18:15",
    "titel": "TANGO MANGO | Tango Basics (L3) - Giro Variations",
@@ -2512,6 +2575,15 @@
    "neu": null
   },
   {
+   "start": "2027-01-26T18:30",
+   "ende": "2027-01-26T21:30",
+   "titel": "Tango Argentino Semesterseminar für Fortgeschrittene",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-01-26|Tango Argentino Semesterseminar für Fortgeschrittene|Graz",
+   "neu": "2027-01-01T14:01"
+  },
+  {
    "start": "2027-01-26T18:45",
    "ende": "2027-01-26T20:00",
    "titel": "Tango Improver LILLIS BALLROOM mit Ana & Lucia",
@@ -2636,6 +2708,15 @@
    "art": "Kurs",
    "kennung": "2027-01-27|TANGO MANGO | Tango Basics (L3) - Giro Variations|Wien",
    "neu": null
+  },
+  {
+   "start": "2027-01-27T18:00",
+   "ende": "2027-01-27T19:00",
+   "titel": "Tango tehnika in somatika (ohne Partner)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-01-27|Tango tehnika in somatika (ohne Partner)|Ljubljana",
+   "neu": "2027-01-01T14:01"
   },
   {
    "start": "2027-01-27T19:00",
@@ -3106,6 +3187,15 @@
    "neu": null
   },
   {
+   "start": "2027-02-02T18:30",
+   "ende": "2027-02-02T21:30",
+   "titel": "Tango Argentino Semesterseminar für Fortgeschrittene",
+   "stadt": "Graz",
+   "art": "Kurs",
+   "kennung": "2027-02-02|Tango Argentino Semesterseminar für Fortgeschrittene|Graz",
+   "neu": "2027-01-01T14:01"
+  },
+  {
    "start": "2027-02-02T18:45",
    "ende": "2027-02-02T20:00",
    "titel": "Tango Improver LILLIS BALLROOM mit Ana & Lucia",
@@ -3194,6 +3284,15 @@
    "art": "Kurs",
    "kennung": "2027-02-02|Tango Fortgeschrittene im Atelier SOL mit Iris, Gottfried & Helmut|Wien",
    "neu": "2026-12-30T18:37"
+  },
+  {
+   "start": "2027-02-03T18:00",
+   "ende": "2027-02-03T19:00",
+   "titel": "Tango tehnika in somatika (ohne Partner)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-02-03|Tango tehnika in somatika (ohne Partner)|Ljubljana",
+   "neu": "2027-01-01T14:01"
   },
   {
    "start": "2027-02-03T19:00",
@@ -3761,6 +3860,15 @@
    "art": "Kurs",
    "kennung": "2027-02-10|TANGO MANGO | Tango Basics (L3) - Giro Variations|Wien",
    "neu": null
+  },
+  {
+   "start": "2027-02-10T18:00",
+   "ende": "2027-02-10T19:00",
+   "titel": "Tango tehnika in somatika (ohne Partner)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-02-10|Tango tehnika in somatika (ohne Partner)|Ljubljana",
+   "neu": "2027-01-01T14:01"
   },
   {
    "start": "2027-02-10T19:00",
@@ -4393,6 +4501,15 @@
    "neu": null
   },
   {
+   "start": "2027-02-17T18:00",
+   "ende": "2027-02-17T19:00",
+   "titel": "Tango tehnika in somatika (ohne Partner)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-02-17|Tango tehnika in somatika (ohne Partner)|Ljubljana",
+   "neu": "2027-01-01T14:01"
+  },
+  {
    "start": "2027-02-17T19:00",
    "ende": "2027-02-17T20:00",
    "titel": "DROP IN! 19.00-20.00 | ALLE LEVELS | Tango Salon für die Milonga mit Rafael Ramirez & Nastasja Sas danach PRACTICA",
@@ -4544,6 +4661,15 @@
    "art": "Workshop",
    "kennung": "2027-02-19|TANGOACADEMIA BASIS I INTENSIV WORKSHOP mit MARIA & PABLO im TANGOLOFT|Wien",
    "neu": null
+  },
+  {
+   "start": "2027-02-19T20:00",
+   "ende": "2027-02-19T21:30",
+   "titel": "Fortgeschrittenenkurs Tango.si (Napredni tečaj)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-02-19|Fortgeschrittenenkurs Tango.si (Napredni tečaj)|Ljubljana",
+   "neu": "2027-01-01T14:01"
   },
   {
    "start": "2027-02-19T21:00",
@@ -4897,6 +5023,15 @@
    "neu": null
   },
   {
+   "start": "2027-02-24T18:00",
+   "ende": "2027-02-24T19:00",
+   "titel": "Tango tehnika in somatika (ohne Partner)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-02-24|Tango tehnika in somatika (ohne Partner)|Ljubljana",
+   "neu": "2027-01-01T14:01"
+  },
+  {
    "start": "2027-02-24T19:00",
    "ende": "2027-02-24T20:00",
    "titel": "DROP IN! 19.00-20.00 | ALLE LEVELS | Tango Salon für die Milonga mit Rafael Ramirez & Nastasja Sas danach PRACTICA",
@@ -5021,6 +5156,15 @@
    "art": "Workshop",
    "kennung": "2027-02-26|TANGOACADEMIA BASIS I INTENSIV WORKSHOP mit MARIA & PABLO im TANGOLOFT|Wien",
    "neu": null
+  },
+  {
+   "start": "2027-02-26T20:00",
+   "ende": "2027-02-26T21:30",
+   "titel": "Fortgeschrittenenkurs Tango.si (Napredni tečaj)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-02-26|Fortgeschrittenenkurs Tango.si (Napredni tečaj)|Ljubljana",
+   "neu": "2027-01-01T14:01"
   },
   {
    "start": "2027-02-26T20:00",
@@ -5401,6 +5545,15 @@
    "neu": "2026-12-30T18:37"
   },
   {
+   "start": "2027-03-03T18:00",
+   "ende": "2027-03-03T19:00",
+   "titel": "Tango tehnika in somatika (ohne Partner)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-03-03|Tango tehnika in somatika (ohne Partner)|Ljubljana",
+   "neu": "2027-01-01T14:01"
+  },
+  {
    "start": "2027-03-03T19:00",
    "ende": "2027-03-03T20:00",
    "titel": "DROP IN! 19.00-20.00 | ALLE LEVELS | Tango Salon für die Milonga mit Rafael Ramirez & Nastasja Sas danach PRACTICA",
@@ -5525,6 +5678,15 @@
    "art": "Milonga",
    "kennung": "2027-03-04|TANGOBAR Milonga im Albert Schweitzer Haus DJ Paulo Matos|Wien",
    "neu": null
+  },
+  {
+   "start": "2027-03-05T20:00",
+   "ende": "2027-03-05T21:30",
+   "titel": "Fortgeschrittenenkurs Tango.si (Napredni tečaj)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-03-05|Fortgeschrittenenkurs Tango.si (Napredni tečaj)|Ljubljana",
+   "neu": "2027-01-01T14:01"
   },
   {
    "start": "2027-03-05T21:00",
@@ -5869,6 +6031,15 @@
    "neu": "2026-12-30T18:37"
   },
   {
+   "start": "2027-03-10T18:00",
+   "ende": "2027-03-10T19:00",
+   "titel": "Tango tehnika in somatika (ohne Partner)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-03-10|Tango tehnika in somatika (ohne Partner)|Ljubljana",
+   "neu": "2027-01-01T14:01"
+  },
+  {
    "start": "2027-03-10T19:00",
    "ende": "2027-03-10T20:00",
    "titel": "DROP IN! 19.00-20.00 | ALLE LEVELS | Tango Salon für die Milonga mit Rafael Ramirez & Nastasja Sas danach PRACTICA",
@@ -5993,6 +6164,15 @@
    "art": "Festival",
    "kennung": "2027-03-12|OSVALDO Tango Marathon Vienna at CASINO BAUMGARTEN|Wien",
    "neu": null
+  },
+  {
+   "start": "2027-03-12T20:00",
+   "ende": "2027-03-12T21:30",
+   "titel": "Fortgeschrittenenkurs Tango.si (Napredni tečaj)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-03-12|Fortgeschrittenenkurs Tango.si (Napredni tečaj)|Ljubljana",
+   "neu": "2027-01-01T14:01"
   },
   {
    "start": "2027-03-12T20:00",
@@ -6326,6 +6506,15 @@
    "art": "Kurs",
    "kennung": "2027-03-16|Tango Fortgeschrittene im Atelier SOL mit Iris, Gottfried & Helmut|Wien",
    "neu": "2026-12-30T18:37"
+  },
+  {
+   "start": "2027-03-17T18:00",
+   "ende": "2027-03-17T19:00",
+   "titel": "Tango tehnika in somatika (ohne Partner)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-03-17|Tango tehnika in somatika (ohne Partner)|Ljubljana",
+   "neu": "2027-01-01T14:01"
   },
   {
    "start": "2027-03-17T19:00",
@@ -6751,6 +6940,15 @@
    "neu": "2026-12-30T18:37"
   },
   {
+   "start": "2027-03-24T18:00",
+   "ende": "2027-03-24T19:00",
+   "titel": "Tango tehnika in somatika (ohne Partner)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-03-24|Tango tehnika in somatika (ohne Partner)|Ljubljana",
+   "neu": "2027-01-01T14:01"
+  },
+  {
    "start": "2027-03-24T19:00",
    "ende": "2027-03-24T20:00",
    "titel": "DROP IN! 19.00-20.00 | ALLE LEVELS | Tango Salon für die Milonga mit Rafael Ramirez & Nastasja Sas danach PRACTICA",
@@ -6866,6 +7064,15 @@
    "art": "Milonga",
    "kennung": "2027-03-26|Milonga La Calesita|Ljubljana",
    "neu": null
+  },
+  {
+   "start": "2027-03-26T21:00",
+   "ende": "2027-03-26T22:30",
+   "titel": "Fortgeschrittenenkurs Tango.si (Napredni tečaj)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-03-26|Fortgeschrittenenkurs Tango.si (Napredni tečaj)|Ljubljana",
+   "neu": "2027-01-01T14:01"
   },
   {
    "start": "2027-03-26T21:00",
@@ -7102,6 +7309,15 @@
    "neu": "2026-12-30T18:37"
   },
   {
+   "start": "2027-03-31T18:00",
+   "ende": "2027-03-31T19:00",
+   "titel": "Tango tehnika in somatika (ohne Partner)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-03-31|Tango tehnika in somatika (ohne Partner)|Ljubljana",
+   "neu": "2027-01-01T14:01"
+  },
+  {
    "start": "2027-03-31T19:00",
    "ende": "2027-03-31T20:00",
    "titel": "DROP IN! 19.00-20.00 | ALLE LEVELS | Tango Salon für die Milonga mit Rafael Ramirez & Nastasja Sas danach PRACTICA",
@@ -7235,6 +7451,15 @@
    "art": "Milonga",
    "kennung": "2027-04-02|Workshop & MILONGA im Schloss Retzhof|Leibnitz",
    "neu": null
+  },
+  {
+   "start": "2027-04-02T20:00",
+   "ende": "2027-04-02T21:30",
+   "titel": "Fortgeschrittenenkurs Tango.si (Napredni tečaj)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-04-02|Fortgeschrittenenkurs Tango.si (Napredni tečaj)|Ljubljana",
+   "neu": "2027-01-01T14:01"
   },
   {
    "start": "2027-04-02T21:00",
@@ -8056,6 +8281,15 @@
    "neu": null
   },
   {
+   "start": "2027-04-16T20:00",
+   "ende": "2027-04-16T21:30",
+   "titel": "Fortgeschrittenenkurs Tango.si (Napredni tečaj)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-04-16|Fortgeschrittenenkurs Tango.si (Napredni tečaj)|Ljubljana",
+   "neu": "2027-01-01T14:01"
+  },
+  {
    "start": "2027-04-16T21:00",
    "ende": "2027-04-17T01:00",
    "titel": "The Friday Milonga Galeria Ideal",
@@ -8432,6 +8666,15 @@
    "art": "Workshop",
    "kennung": "2027-04-23|VIENNA TANGO MANGO FESTIVAL Workshop#1 with ANDRÉS & NATACHA: Individual Technique (All Levels)|Wien",
    "neu": null
+  },
+  {
+   "start": "2027-04-23T20:00",
+   "ende": "2027-04-23T21:30",
+   "titel": "Fortgeschrittenenkurs Tango.si (Napredni tečaj)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-04-23|Fortgeschrittenenkurs Tango.si (Napredni tečaj)|Ljubljana",
+   "neu": "2027-01-01T14:01"
   },
   {
    "start": "2027-04-23T20:00",
@@ -8848,6 +9091,15 @@
    "neu": null
   },
   {
+   "start": "2027-04-30T20:00",
+   "ende": "2027-04-30T21:30",
+   "titel": "Fortgeschrittenenkurs Tango.si (Napredni tečaj)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-04-30|Fortgeschrittenenkurs Tango.si (Napredni tečaj)|Ljubljana",
+   "neu": "2027-01-01T14:01"
+  },
+  {
    "start": "2027-04-30T20:30",
    "ende": "2027-05-01T01:00",
    "titel": "Milonga La Calesita",
@@ -9208,6 +9460,15 @@
    "neu": null
   },
   {
+   "start": "2027-05-07T20:00",
+   "ende": "2027-05-07T21:30",
+   "titel": "Fortgeschrittenenkurs Tango.si (Napredni tečaj)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-05-07|Fortgeschrittenenkurs Tango.si (Napredni tečaj)|Ljubljana",
+   "neu": "2027-01-01T14:01"
+  },
+  {
    "start": "2027-05-07T21:00",
    "ende": "2027-05-08T01:00",
    "titel": "The Friday Milonga Galeria Ideal",
@@ -9458,6 +9719,15 @@
    "art": "Kurs",
    "kennung": "2027-05-13|AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In|Wien",
    "neu": null
+  },
+  {
+   "start": "2027-05-14T20:00",
+   "ende": "2027-05-14T21:30",
+   "titel": "Fortgeschrittenenkurs Tango.si (Napredni tečaj)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-05-14|Fortgeschrittenenkurs Tango.si (Napredni tečaj)|Ljubljana",
+   "neu": "2027-01-01T14:01"
   },
   {
    "start": "2027-05-14T20:00",
@@ -9746,6 +10016,15 @@
    "art": "Festival",
    "kennung": "2027-05-21|VIENNA CALLING TANGO MARATHON Spring 2027|Wien",
    "neu": null
+  },
+  {
+   "start": "2027-05-21T20:00",
+   "ende": "2027-05-21T21:30",
+   "titel": "Fortgeschrittenenkurs Tango.si (Napredni tečaj)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-05-21|Fortgeschrittenenkurs Tango.si (Napredni tečaj)|Ljubljana",
+   "neu": "2027-01-01T14:01"
   },
   {
    "start": "2027-05-21T20:00",
@@ -10079,6 +10358,15 @@
    "art": "Milonga",
    "kennung": "2027-05-27|Orquesta ViTa MusicA | Milonga zum 10 Jährigen bestehen | Gastsänger: Pablo Cameselle|Wien",
    "neu": null
+  },
+  {
+   "start": "2027-05-28T20:00",
+   "ende": "2027-05-28T21:30",
+   "titel": "Fortgeschrittenenkurs Tango.si (Napredni tečaj)",
+   "stadt": "Ljubljana",
+   "art": "Kurs",
+   "kennung": "2027-05-28|Fortgeschrittenenkurs Tango.si (Napredni tečaj)|Ljubljana",
+   "neu": "2027-01-01T14:01"
   },
   {
    "start": "2027-05-28T20:00",
@@ -16659,7 +16947,7 @@
      "url": "https://donchev.at/events"
     }
    ],
-   "stand": "2027-01-01T13:27",
+   "stand": "2027-01-01T14:01",
    "fehler": null
   },
   "connydado": {
@@ -18521,7 +18809,7 @@
      "kurs": "2945"
     }
    ],
-   "stand": "2027-01-01T13:27",
+   "stand": "2027-01-01T14:01",
    "fehler": null
   },
   "tangofestival": {
@@ -18542,7 +18830,7 @@
      "url": "https://tangofestival.si/EN"
     }
    ],
-   "stand": "2027-01-01T13:27",
+   "stand": "2027-01-01T14:01",
    "fehler": null
   },
   "festivalito": {
@@ -21238,7 +21526,7 @@
      "url": "https://www.vija-vaja.org/"
     }
    ],
-   "stand": "2027-01-01T13:27",
+   "stand": "2027-01-01T14:01",
    "fehler": null
   },
   "matango": {
@@ -21259,7 +21547,7 @@
      "url": "https://www.matango.si/"
     }
    ],
-   "stand": "2027-01-01T13:27",
+   "stand": "2027-01-01T14:01",
    "fehler": null
   },
   "pingi": {
@@ -21537,12 +21825,12 @@
      "url": "https://pingi.si/tango-argentino/"
     }
    ],
-   "stand": "2027-01-01T13:27",
+   "stand": "2027-01-01T14:01",
    "fehler": null
   },
   "gutegeschichte": {
    "termine": [],
-   "stand": "2027-01-01T13:27",
+   "stand": "2027-01-01T14:01",
    "fehler": null
   },
   "tangosur": {
@@ -22031,7 +22319,7 @@
      "url": "https://tango-sur.wixsite.com/tango-sur/events"
     }
    ],
-   "stand": "2027-01-01T13:27",
+   "stand": "2027-01-01T14:01",
    "fehler": null
   },
   "tangograz": {
@@ -25804,7 +26092,7 @@
      "url": "https://tango-graz.at/veranstaltungskalender/"
     }
    ],
-   "stand": "2027-01-01T13:27",
+   "stand": "2027-01-01T14:01",
    "fehler": null
   },
   "tangoslovenija": {
@@ -26965,7 +27253,7 @@
      "url": "https://tangoslovenija.si/"
     }
    ],
-   "stand": "2027-01-01T13:27",
+   "stand": "2027-01-01T14:01",
    "fehler": null
   },
   "wien": {
@@ -39721,12 +40009,12 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=80&event=101797&date=2027-06-30"
     }
    ],
-   "stand": "2027-01-01T13:27",
+   "stand": "2027-01-01T14:01",
    "fehler": null
   },
   "tangokalender": {
    "termine": [],
-   "stand": "2027-01-01T13:27",
+   "stand": "2027-01-01T14:01",
    "fehler": null
   }
  },
