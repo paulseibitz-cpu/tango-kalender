@@ -51,6 +51,68 @@
         "Nur aus Sammelkalendern, nicht beim Veranstalter geprüft."
       ],
       "url": "https://tango-international.eu/"
+    },
+    {
+      "titel": "New Year's Encuentro Abrazos del Alma",
+      "art": "Festival",
+      "start": "2026-12-31",
+      "ende": "2027-01-03",
+      "ort": "",
+      "adresse": "",
+      "stadt": "Ljubljana",
+      "url": "https://www.tangoevents.info/discover/countries/slovenia",
+      "status": "unbestaetigt",
+      "hinweise": [
+        "Nur aus einem Sammelkalender, nicht beim Veranstalter geprüft."
+      ]
+    },
+    {
+      "titel": "Tango Embrace Slovenia – März",
+      "art": "Festival",
+      "start": "2027-03-12",
+      "ende": "2027-03-14",
+      "ort": "Grand Hotel Rogaška",
+      "adresse": "Zdraviliški trg 11, 3250 Rogaška Slatina",
+      "stadt": "Rogaška Slatina",
+      "url": "https://www.tangoembraceslovenia.com/",
+      "beschreibung": "Encuentro Milonguero. Ausgebucht (Stand 1.1.2027). Pre-Milonga am 11.3. ab 20:30."
+    },
+    {
+      "titel": "Crossroads Tango Marathon",
+      "art": "Festival",
+      "start": "2027-04-08",
+      "ende": "2027-04-11",
+      "ort": "Lutkovno gledališče Ljubljana",
+      "adresse": "Krekov trg 2, Ljubljana",
+      "stadt": "Ljubljana",
+      "url": "https://www.tangopolix.com/crossroads-tango-marathon",
+      "beschreibung": "Nur mit Anmeldung (bis 7.3.2027), keine Abendkasse. Veranstalterseite: tangocrossroads.com",
+      "status": "unbestaetigt",
+      "hinweise": [
+        "Nur aus einem Sammelkalender, nicht beim Veranstalter geprüft."
+      ]
+    },
+    {
+      "titel": "Tango Embrace Slovenia – September",
+      "art": "Festival",
+      "start": "2027-09-10",
+      "ende": "2027-09-12",
+      "ort": "Grand Hotel Rogaška",
+      "adresse": "Zdraviliški trg 11, 3250 Rogaška Slatina",
+      "stadt": "Rogaška Slatina",
+      "url": "https://www.tangoembraceslovenia.com/",
+      "beschreibung": "Encuentro Milonguero. Anmeldung derzeit geschlossen; laut Veranstalter ab 14.1.2027, 19 Uhr."
+    },
+    {
+      "titel": "Abrazo de Invierno Slovenia",
+      "art": "Festival",
+      "start": "2027-12-03",
+      "ende": "2027-12-05",
+      "ort": "Hotel Thermana Park",
+      "adresse": "Laško",
+      "stadt": "Laško",
+      "url": "https://www.tangoembraceslovenia.com/",
+      "beschreibung": "Encuentro Milonguero. Anmeldung ab 6.4.2027, 19 Uhr."
     }
   ]
 }
