@@ -2314,6 +2314,15 @@
    "neu": null
   },
   {
+   "start": "2027-01-23T19:00",
+   "ende": "2027-01-23T22:30",
+   "titel": "Milonga Zen Celje",
+   "stadt": "Celje",
+   "art": "Milonga",
+   "kennung": "2027-01-23|Milonga Zen Celje|Celje",
+   "neu": "2027-01-01T14:18"
+  },
+  {
    "start": "2027-01-23T19:15",
    "ende": "2027-01-23T19:45",
    "titel": "Tango-Technique: Boleo",
@@ -16947,7 +16956,7 @@
      "url": "https://donchev.at/events"
     }
    ],
-   "stand": "2027-01-01T14:01",
+   "stand": "2027-01-01T14:18",
    "fehler": null
   },
   "connydado": {
@@ -18809,7 +18818,7 @@
      "kurs": "2945"
     }
    ],
-   "stand": "2027-01-01T14:01",
+   "stand": "2027-01-01T14:18",
    "fehler": null
   },
   "tangofestival": {
@@ -18830,7 +18839,7 @@
      "url": "https://tangofestival.si/EN"
     }
    ],
-   "stand": "2027-01-01T14:01",
+   "stand": "2027-01-01T14:18",
    "fehler": null
   },
   "festivalito": {
@@ -18851,8 +18860,8 @@
      "url": "https://www.milonguero.si/index.php?page=en"
     }
    ],
-   "stand": "2027-01-01T13:23",
-   "fehler": "URLError: <urlopen error timed out>"
+   "stand": "2027-01-01T14:18",
+   "fehler": null
   },
   "milonguita": {
    "termine": [
@@ -20597,8 +20606,8 @@
      "url": "https://tangodjalenka.eu/la-milonguita/"
     }
    ],
-   "stand": "2027-01-01T13:23",
-   "fehler": "URLError: <urlopen error timed out>"
+   "stand": "2027-01-01T14:18",
+   "fehler": null
   },
   "calesita": {
    "termine": [
@@ -20710,8 +20719,8 @@
      "url": "https://www.calesitatango.si/event/milonga-la-calesita-sobota-22-7-2023/"
     }
    ],
-   "stand": "2027-01-01T13:23",
-   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
+   "stand": "2027-01-01T14:18",
+   "fehler": null
   },
   "tangosi": {
    "termine": [
@@ -20961,8 +20970,8 @@
      "url": "https://tango.si/zacetni-tecaj/"
     }
    ],
-   "stand": "2027-01-01T13:23",
-   "fehler": "URLError: <urlopen error timed out>"
+   "stand": "2027-01-01T14:18",
+   "fehler": null
   },
   "vijavaja": {
    "termine": [
@@ -21526,7 +21535,7 @@
      "url": "https://www.vija-vaja.org/"
     }
    ],
-   "stand": "2027-01-01T14:01",
+   "stand": "2027-01-01T14:18",
    "fehler": null
   },
   "matango": {
@@ -21547,7 +21556,7 @@
      "url": "https://www.matango.si/"
     }
    ],
-   "stand": "2027-01-01T14:01",
+   "stand": "2027-01-01T14:18",
    "fehler": null
   },
   "pingi": {
@@ -21825,12 +21834,12 @@
      "url": "https://pingi.si/tango-argentino/"
     }
    ],
-   "stand": "2027-01-01T14:01",
+   "stand": "2027-01-01T14:18",
    "fehler": null
   },
   "gutegeschichte": {
    "termine": [],
-   "stand": "2027-01-01T14:01",
+   "stand": "2027-01-01T14:18",
    "fehler": null
   },
   "tangosur": {
@@ -22319,7 +22328,7 @@
      "url": "https://tango-sur.wixsite.com/tango-sur/events"
     }
    ],
-   "stand": "2027-01-01T14:01",
+   "stand": "2027-01-01T14:18",
    "fehler": null
   },
   "tangograz": {
@@ -26092,7 +26101,7 @@
      "url": "https://tango-graz.at/veranstaltungskalender/"
     }
    ],
-   "stand": "2027-01-01T14:01",
+   "stand": "2027-01-01T14:18",
    "fehler": null
   },
   "tangoslovenija": {
@@ -27253,7 +27262,7 @@
      "url": "https://tangoslovenija.si/"
     }
    ],
-   "stand": "2027-01-01T14:01",
+   "stand": "2027-01-01T14:18",
    "fehler": null
   },
   "wien": {
@@ -40009,12 +40018,12 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=80&event=101797&date=2027-06-30"
     }
    ],
-   "stand": "2027-01-01T14:01",
+   "stand": "2027-01-01T14:18",
    "fehler": null
   },
   "tangokalender": {
    "termine": [],
-   "stand": "2027-01-01T14:01",
+   "stand": "2027-01-01T14:18",
    "fehler": null
   }
  },
@@ -40023,38 +40032,38 @@
    "name": "Tango Objem Celje",
    "url": "https://www.tangoembracecelje.si/",
    "summe": "bd39fc0cc0a64018ca143c142f75d0739188f8f23e637fd4049e5ec1a4d8f86a",
-   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
+   "fehler": null
   },
   "https://www.milonguero.si/index.php?page=sl-celje": {
    "name": "Milonguero?Sí!, Celje",
    "url": "https://www.milonguero.si/index.php?page=sl-celje",
    "summe": "e442aa5d7fccdf6553a908db49d3166aa2bdda04ac37a77c0ca26b69637d0ffb",
-   "fehler": "URLError: <urlopen error timed out>"
+   "fehler": null
   },
   "https://www.matango.si/": {
    "name": "MaTango, Aktuelles (Maribor)",
    "url": "https://www.matango.si/",
    "summe": "d9eac8e9bbe696f7d50456f98c32756ce02eca60eb6756a522b848c23e1ef591",
-   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
+   "fehler": null
   },
   "https://tango.si/dogodki/": {
    "name": "Tango.si, Workshops (Ljubljana)",
    "url": "https://tango.si/dogodki/",
    "summe": "e1cbc5be66960d4d679779b04fc90073f038d3f0925ef83fb48492d81c6c9c7c",
-   "fehler": "URLError: <urlopen error timed out>",
+   "fehler": null,
    "geaendert": "2026-12-30"
   },
   "https://tango-graz.at/rund-um-den-tango/": {
    "name": "Tango Graz, Infos",
    "url": "https://tango-graz.at/rund-um-den-tango/",
    "summe": "2aab6f7b389f18d092ca9cbffc4f0a63479340cee4eb592cc9af397515c63692",
-   "fehler": "URLError: <urlopen error timed out>"
+   "fehler": null
   },
   "https://www.tangograzioso.at/page/Kurs/kurse.htm": {
    "name": "Tango GRAZioso, Unterricht (Tango-Baustelle, Graz)",
    "url": "https://www.tangograzioso.at/page/Kurs/kurse.htm",
    "summe": "2f909c60439998cee76318011035b1ce7f9ce98c98f056dd15dbd7077b20dcd8",
-   "fehler": "ValueError: Statt der Seite kam nur eine kurze Antwort (74 Zeichen: „Einen Moment bitte … Bitte warten Sie, während Ihre Anfrage geprüft wi“), vermutlich ein Schutz gegen automatische Abrufe oder eine Wartung"
+   "fehler": null
   },
   "https://tango-sur.wixsite.com/tango-sur/events": {
    "name": "Tango Sur, Veranstaltungen (Klagenfurt)",
