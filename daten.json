@@ -397,6 +397,15 @@
    "neu": null
   },
   {
+   "start": "2026-12-31",
+   "ende": "2027-01-03",
+   "titel": "New Year's Encuentro Abrazos del Alma",
+   "stadt": "Ljubljana",
+   "art": "Festival",
+   "kennung": "2026-12-31|New Year's Encuentro Abrazos del Alma|Ljubljana",
+   "neu": "2027-01-01T13:23"
+  },
+  {
    "start": "2027-01-01T18:00",
    "ende": "2027-01-01T22:00",
    "titel": "Milonga Año Nuevo",
@@ -5914,6 +5923,15 @@
    "neu": null
   },
   {
+   "start": "2027-03-12",
+   "ende": "2027-03-14",
+   "titel": "Tango Embrace Slovenia – März",
+   "stadt": "Rogaška Slatina",
+   "art": "Festival",
+   "kennung": "2027-03-12|Tango Embrace Slovenia – März|Rogaška Slatina",
+   "neu": "2027-01-01T13:23"
+  },
+  {
    "start": "2027-03-12T14:00",
    "ende": "2027-03-13T04:00",
    "titel": "OSVALDO Tango Marathon Vienna at CASINO BAUMGARTEN",
@@ -7568,6 +7586,15 @@
    "art": "Workshop",
    "kennung": "2027-04-07|TANGO INT/ADV w/SAYAKA & JOSCHA - Communication, advanced techniques & musicality|Wien",
    "neu": null
+  },
+  {
+   "start": "2027-04-08",
+   "ende": "2027-04-11",
+   "titel": "Crossroads Tango Marathon",
+   "stadt": "Ljubljana",
+   "art": "Festival",
+   "kennung": "2027-04-08|Crossroads Tango Marathon|Ljubljana",
+   "neu": "2027-01-01T13:23"
   },
   {
    "start": "2027-04-08T00:00",
@@ -11872,6 +11899,15 @@
    "neu": null
   },
   {
+   "start": "2027-09-10",
+   "ende": "2027-09-12",
+   "titel": "Tango Embrace Slovenia – September",
+   "stadt": "Rogaška Slatina",
+   "art": "Festival",
+   "kennung": "2027-09-10|Tango Embrace Slovenia – September|Rogaška Slatina",
+   "neu": "2027-01-01T13:23"
+  },
+  {
    "start": "2027-09-10T20:00",
    "ende": "2027-09-11T00:00",
    "titel": "Viernes de Milonga",
@@ -12167,6 +12203,15 @@
    "art": "Practica",
    "kennung": "2027-12-01|Práctica 'Bailemos'|Graz",
    "neu": null
+  },
+  {
+   "start": "2027-12-03",
+   "ende": "2027-12-05",
+   "titel": "Abrazo de Invierno Slovenia",
+   "stadt": "Laško",
+   "art": "Festival",
+   "kennung": "2027-12-03|Abrazo de Invierno Slovenia|Laško",
+   "neu": "2027-01-01T13:23"
   },
   {
    "start": "2027-12-03T20:00",
@@ -16560,7 +16605,7 @@
      "url": "https://donchev.at/events"
     }
    ],
-   "stand": "2027-01-01T06:50",
+   "stand": "2027-01-01T13:23",
    "fehler": null
   },
   "connydado": {
@@ -18422,7 +18467,7 @@
      "kurs": "2945"
     }
    ],
-   "stand": "2027-01-01T06:50",
+   "stand": "2027-01-01T13:23",
    "fehler": null
   },
   "tangofestival": {
@@ -18443,7 +18488,7 @@
      "url": "https://tangofestival.si/EN"
     }
    ],
-   "stand": "2027-01-01T06:50",
+   "stand": "2027-01-01T13:23",
    "fehler": null
   },
   "festivalito": {
@@ -18464,7 +18509,7 @@
      "url": "https://www.milonguero.si/index.php?page=en"
     }
    ],
-   "stand": "2027-01-01T06:50",
+   "stand": "2027-01-01T13:23",
    "fehler": null
   },
   "milonguita": {
@@ -20210,7 +20255,7 @@
      "url": "https://tangodjalenka.eu/la-milonguita/"
     }
    ],
-   "stand": "2027-01-01T06:50",
+   "stand": "2027-01-01T13:23",
    "fehler": null
   },
   "calesita": {
@@ -20323,7 +20368,7 @@
      "url": "https://www.calesitatango.si/event/milonga-la-calesita-sobota-22-7-2023/"
     }
    ],
-   "stand": "2027-01-01T06:50",
+   "stand": "2027-01-01T13:23",
    "fehler": null
   },
   "tangosi": {
@@ -20574,7 +20619,7 @@
      "url": "https://tango.si/zacetni-tecaj/"
     }
    ],
-   "stand": "2027-01-01T06:50",
+   "stand": "2027-01-01T13:23",
    "fehler": null
   },
   "vijavaja": {
@@ -21139,7 +21184,7 @@
      "url": "https://www.vija-vaja.org/"
     }
    ],
-   "stand": "2027-01-01T06:50",
+   "stand": "2027-01-01T13:23",
    "fehler": null
   },
   "matango": {
@@ -21160,7 +21205,7 @@
      "url": "https://www.matango.si/"
     }
    ],
-   "stand": "2027-01-01T06:50",
+   "stand": "2027-01-01T13:23",
    "fehler": null
   },
   "pingi": {
@@ -21438,12 +21483,12 @@
      "url": "https://pingi.si/tango-argentino/"
     }
    ],
-   "stand": "2027-01-01T06:50",
+   "stand": "2027-01-01T13:23",
    "fehler": null
   },
   "gutegeschichte": {
    "termine": [],
-   "stand": "2027-01-01T06:50",
+   "stand": "2027-01-01T13:23",
    "fehler": null
   },
   "tangosur": {
@@ -21932,7 +21977,7 @@
      "url": "https://tango-sur.wixsite.com/tango-sur/events"
     }
    ],
-   "stand": "2027-01-01T06:50",
+   "stand": "2027-01-01T13:23",
    "fehler": null
   },
   "tangograz": {
@@ -25705,7 +25750,7 @@
      "url": "https://tango-graz.at/veranstaltungskalender/"
     }
    ],
-   "stand": "2027-01-01T06:50",
+   "stand": "2027-01-01T13:23",
    "fehler": null
   },
   "tangoslovenija": {
@@ -26866,7 +26911,7 @@
      "url": "https://tangoslovenija.si/"
     }
    ],
-   "stand": "2027-01-01T06:50",
+   "stand": "2027-01-01T13:23",
    "fehler": null
   },
   "wien": {
@@ -39622,12 +39667,12 @@
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=80&event=101797&date=2027-06-30"
     }
    ],
-   "stand": "2027-01-01T06:50",
+   "stand": "2027-01-01T13:23",
    "fehler": null
   },
   "tangokalender": {
    "termine": [],
-   "stand": "2027-01-01T06:50",
+   "stand": "2027-01-01T13:23",
    "fehler": null
   }
  },
