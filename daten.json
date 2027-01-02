@@ -847,8 +847,8 @@
    "neu": null
   },
   {
-   "start": "2027-02-19T20:00",
-   "ende": "2027-02-19T21:30",
+   "start": "2027-02-26T20:00",
+   "ende": "2027-02-26T21:30",
    "titel": "Anfängerkurs Tango.si",
    "stadt": "Ljubljana",
    "art": "Kurs",
@@ -874,8 +874,8 @@
    "neu": null
   },
   {
-   "start": "2027-02-19T20:00",
-   "ende": "2027-02-19T22:00",
+   "start": "2027-02-26T20:00",
+   "ende": "2027-02-26T22:00",
    "titel": "Práctica Villach",
    "stadt": "Villach",
    "art": "Practica",
@@ -901,8 +901,8 @@
    "neu": null
   },
   {
-   "start": "2027-02-19T21:30",
-   "ende": "2027-02-20T01:00",
+   "start": "2027-02-26T21:30",
+   "ende": "2027-02-27T01:00",
    "titel": "Milonga Tabor",
    "stadt": "Ljubljana",
    "art": "Milonga",
@@ -11926,6 +11926,60 @@
    "neu": null
   },
   {
+   "start": "2027-07-01T18:00",
+   "ende": "2027-07-01T19:00",
+   "titel": "AMIGOS del TANGO INTERMEDIATE with ALEXANDRA BOBROVA welcome Drop-In",
+   "stadt": "Wien",
+   "art": "Kurs",
+   "kennung": "2027-07-01|AMIGOS del TANGO INTERMEDIATE with ALEXANDRA BOBROVA welcome Drop-In|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-07-01T18:00",
+   "ende": "2027-07-01T20:00",
+   "titel": "ONE Tango ADVANCED CONCEPTS & ELEMENTS, offene KLASSE, INTERMEDIATE+/ ADVANCED, Rosa Ginger BERG",
+   "stadt": "Wien",
+   "art": "Kurs",
+   "kennung": "2027-07-01|ONE Tango ADVANCED CONCEPTS & ELEMENTS, offene KLASSE, INTERMEDIATE+/ ADVANCED, Rosa Ginger BERG|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-07-01T19:00",
+   "ende": "2027-07-01T20:00",
+   "titel": "AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In",
+   "stadt": "Wien",
+   "art": "Kurs",
+   "kennung": "2027-07-01|AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-07-01T19:00",
+   "ende": "2027-07-01T20:00",
+   "titel": "Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"",
+   "stadt": "Wien",
+   "art": "Workshop",
+   "kennung": "2027-07-01|Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-07-01T19:00",
+   "ende": "2027-07-01T20:00",
+   "titel": "TANGOBAR Workshop mit Ana & Jorge \"All Levels\"",
+   "stadt": "Wien",
+   "art": "Workshop",
+   "kennung": "2027-07-01|TANGOBAR Workshop mit Ana & Jorge \"All Levels\"|Wien",
+   "neu": null
+  },
+  {
+   "start": "2027-07-01T20:00",
+   "ende": "2027-07-01T23:55",
+   "titel": "TANGOBAR Milonga im Albert Schweitzer Haus",
+   "stadt": "Wien",
+   "art": "Milonga",
+   "kennung": "2027-07-01|TANGOBAR Milonga im Albert Schweitzer Haus|Wien",
+   "neu": null
+  },
+  {
    "start": "2027-07-03T20:00",
    "ende": "2027-07-03T23:00",
    "titel": "Practilonga Recuerda",
@@ -12832,15 +12886,6 @@
    "stadt": "Wien",
    "art": "Workshop",
    "kennung": "2027-01-07|TANGOBAR Workshop mit Ana & Jorge \"All Levels\"|Wien",
-   "neu": null
-  },
-  {
-   "start": "2026-11-02T19:30",
-   "ende": "2026-11-02T21:30",
-   "titel": "Tango Practilonga",
-   "stadt": "Graz",
-   "art": "Practica",
-   "kennung": "2026-11-02|Tango Practilonga|Graz",
    "neu": null
   },
   {
@@ -15841,9 +15886,9 @@
    "neu": null
   }
  ],
- "gesehen_bis": "2028-02-05",
+ "gesehen_bis": "2028-02-06",
  "gesehen_fenster": {
-  "tango-vienna.com, Wien": "2027-06-30"
+  "tango-vienna.com, Wien": "2027-07-01"
  },
  "quellen": {
   "donchev": {
@@ -17019,7 +17064,7 @@
      "url": "https://donchev.at/events"
     }
    ],
-   "stand": "2027-01-01T18:31",
+   "stand": "2027-01-02T06:35",
    "fehler": null
   },
   "connydado": {
@@ -18881,7 +18926,7 @@
      "kurs": "2945"
     }
    ],
-   "stand": "2027-01-01T18:31",
+   "stand": "2027-01-02T06:35",
    "fehler": null
   },
   "tangofestival": {
@@ -18902,7 +18947,7 @@
      "url": "https://tangofestival.si/EN"
     }
    ],
-   "stand": "2027-01-01T18:31",
+   "stand": "2027-01-02T06:35",
    "fehler": null
   },
   "festivalito": {
@@ -18923,7 +18968,7 @@
      "url": "https://www.milonguero.si/index.php?page=en"
     }
    ],
-   "stand": "2027-01-01T18:31",
+   "stand": "2027-01-02T06:35",
    "fehler": null
   },
   "milonguita": {
@@ -20669,7 +20714,7 @@
      "url": "https://tangodjalenka.eu/la-milonguita/"
     }
    ],
-   "stand": "2027-01-01T18:31",
+   "stand": "2027-01-02T06:35",
    "fehler": null
   },
   "calesita": {
@@ -20782,7 +20827,7 @@
      "url": "https://www.calesitatango.si/event/milonga-la-calesita-sobota-22-7-2023/"
     }
    ],
-   "stand": "2027-01-01T18:31",
+   "stand": "2027-01-02T06:35",
    "fehler": null
   },
   "tangosi": {
@@ -20914,6 +20959,24 @@
      "url": "https://tango.si/milonga-tabor/"
     },
     {
+     "titel": "Milonga Tabor",
+     "art": "Milonga",
+     "start": "2027-02-26T21:30",
+     "ende": "2027-02-27T01:00",
+     "ort": "Dijaški dom Tabor",
+     "adresse": "Kotnikova ulica 4, Ljubljana",
+     "stadt": "Ljubljana",
+     "kontakt": "",
+     "preis": "10 €, Mitglieder 8 €, Studierende 5 €",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen.",
+      "Entfällt laut Quelle in den Schulferien und bei anderen Tango-Veranstaltungen."
+     ],
+     "url": "https://tango.si/milonga-tabor/"
+    },
+    {
      "titel": "Anfängerkurs Tango.si",
      "art": "Kurs",
      "start": "2027-01-08T20:00",
@@ -21031,9 +21094,26 @@
       "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
      ],
      "url": "https://tango.si/zacetni-tecaj/"
+    },
+    {
+     "titel": "Anfängerkurs Tango.si",
+     "art": "Kurs",
+     "start": "2027-02-26T20:00",
+     "ende": "2027-02-26T21:30",
+     "ort": "Dijaški dom Tabor",
+     "adresse": "Kotnikova ulica 4, Ljubljana",
+     "stadt": "Ljubljana",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango.si/zacetni-tecaj/"
     }
    ],
-   "stand": "2027-01-01T18:31",
+   "stand": "2027-01-02T06:35",
    "fehler": null
   },
   "vijavaja": {
@@ -21598,7 +21678,7 @@
      "url": "https://www.vija-vaja.org/"
     }
    ],
-   "stand": "2027-01-01T18:31",
+   "stand": "2027-01-02T06:35",
    "fehler": null
   },
   "matango": {
@@ -21619,7 +21699,7 @@
      "url": "https://www.matango.si/"
     }
    ],
-   "stand": "2027-01-01T18:31",
+   "stand": "2027-01-02T06:35",
    "fehler": null
   },
   "pingi": {
@@ -21897,12 +21977,12 @@
      "url": "https://pingi.si/tango-argentino/"
     }
    ],
-   "stand": "2027-01-01T18:31",
+   "stand": "2027-01-02T06:35",
    "fehler": null
   },
   "gutegeschichte": {
    "termine": [],
-   "stand": "2027-01-01T18:31",
+   "stand": "2027-01-02T06:35",
    "fehler": null
   },
   "tangosur": {
@@ -22299,6 +22379,23 @@
      "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
     },
     {
+     "titel": "Práctica Villach",
+     "art": "Practica",
+     "start": "2027-02-26T20:00",
+     "ende": "2027-02-26T22:00",
+     "ort": "Injoy",
+     "adresse": "St. Magdalener Straße 29, 9500 Villach",
+     "stadt": "Villach",
+     "kontakt": "",
+     "preis": "",
+     "beschreibung": "",
+     "status": "unbestaetigt",
+     "hinweise": [
+      "Hochgerechnet aus dem Wochenplan der Quelle. Ferien und Ausfälle sind nicht berücksichtigt (nur 24.12. bis 2.1. ausgelassen), bitte vorher nachfragen."
+     ],
+     "url": "https://tango-sur.wixsite.com/tango-sur/kurse"
+    },
+    {
      "titel": "Tango Sur: Tango für Beginner",
      "art": "Workshop",
      "start": "2026-09-15T19:00",
@@ -22391,7 +22488,7 @@
      "url": "https://tango-sur.wixsite.com/tango-sur/events"
     }
    ],
-   "stand": "2027-01-01T18:31",
+   "stand": "2027-01-02T06:35",
    "fehler": null
   },
   "tangograz": {
@@ -26164,7 +26261,7 @@
      "url": "https://tango-graz.at/veranstaltungskalender/"
     }
    ],
-   "stand": "2027-01-01T18:31",
+   "stand": "2027-01-02T06:35",
    "fehler": null
   },
   "tangoslovenija": {
@@ -27325,7 +27422,7 @@
      "url": "https://tangoslovenija.si/"
     }
    ],
-   "stand": "2027-01-01T18:31",
+   "stand": "2027-01-02T06:35",
    "fehler": null
   },
   "wien": {
@@ -40154,14 +40251,104 @@
      "status": "laut_quelle",
      "hinweise": [],
      "url": "https://www.tango-vienna.com/cal/event.php?calendar=80&event=101797&date=2027-06-30"
+    },
+    {
+     "titel": "AMIGOS del TANGO INTERMEDIATE with ALEXANDRA BOBROVA welcome Drop-In",
+     "art": "Kurs",
+     "start": "2027-07-01T18:00",
+     "ende": "2027-07-01T19:00",
+     "ort": "Amigos del Tango Heiligenstädter Str. 157",
+     "adresse": "1190 Wien",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "from 15 euro",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=122&event=101164&date=2027-07-01"
+    },
+    {
+     "titel": "ONE Tango ADVANCED CONCEPTS & ELEMENTS, offene KLASSE, INTERMEDIATE+/ ADVANCED, Rosa Ginger BERG",
+     "art": "Kurs",
+     "start": "2027-07-01T18:00",
+     "ende": "2027-07-01T20:00",
+     "ort": "ONE TANGO SALON VIENNA SALZGRIES 4",
+     "adresse": "1010 Wien",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "45€/170€/320€/ Unter-30: 30€",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=100&event=101990&date=2027-07-01"
+    },
+    {
+     "titel": "TANGOBAR Workshop mit Ana & Jorge \"All Levels\"",
+     "art": "Workshop",
+     "start": "2027-07-01T19:00",
+     "ende": "2027-07-01T20:00",
+     "ort": "Tangobar im Albert Schweitzer Haus Schwarzspanierstrasse 13",
+     "adresse": "1090 Wien",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "24 €",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=21&event=98750&date=2027-07-01"
+    },
+    {
+     "titel": "AMIGOS DEL TANGO BEGINNERS with ALEXANDRA BOBROVA welcome Drop-In",
+     "art": "Kurs",
+     "start": "2027-07-01T19:00",
+     "ende": "2027-07-01T20:00",
+     "ort": "Amigos del Tango Heiligenstädter Str. 157",
+     "adresse": "1190 Wien",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "from 15 euro",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=122&event=101328&date=2027-07-01"
+    },
+    {
+     "titel": "Gratis Schnupperstunde vor der Milonga mit Ana & Jorge \"All Levels\"",
+     "art": "Workshop",
+     "start": "2027-07-01T19:00",
+     "ende": "2027-07-01T20:00",
+     "ort": "Tangobar im Albert Schweitzer Haus 1090 Wien, Schwarzspanierstr. 13",
+     "adresse": "",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "17 €",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=21&event=102214&date=2027-07-01"
+    },
+    {
+     "titel": "TANGOBAR Milonga im Albert Schweitzer Haus",
+     "art": "Milonga",
+     "start": "2027-07-01T20:00",
+     "ende": "2027-07-01T23:55",
+     "ort": "Tangobar im Albert Schweitzer Hauss Schwarzspanierstrasse 13",
+     "adresse": "1090 Wien",
+     "stadt": "Wien",
+     "kontakt": "",
+     "preis": "17 €",
+     "beschreibung": "",
+     "status": "laut_quelle",
+     "hinweise": [],
+     "url": "https://www.tango-vienna.com/cal/event.php?calendar=21&event=98761&date=2027-07-01"
     }
    ],
-   "stand": "2027-01-01T18:31",
+   "stand": "2027-01-02T06:35",
    "fehler": null
   },
   "tangokalender": {
    "termine": [],
-   "stand": "2027-01-01T18:31",
+   "stand": "2027-01-02T06:35",
    "fehler": null
   }
  },
