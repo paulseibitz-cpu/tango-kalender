@@ -98,7 +98,7 @@ a.knopf { text-decoration: none; display: inline-flex; align-items: center; }
 .unsicher { font-size: .82rem; color: var(--warn-tinte); background: var(--warn-grund); border-radius: 4px; padding: 1px 7px; }
 .neumarke { font-size: .82rem; color: var(--auf-akzent); background: var(--akzent); border-radius: 4px; padding: 1px 7px; }
 .ev .neumarke { font-size: .7rem; padding: 0 4px; margin-right: 4px; }
-#neu { --spalte: 12.5rem; background: var(--flaeche); border: 1px solid var(--akzent); border-radius: 8px; padding: 12px 8px; margin-bottom: 14px; }
+#neu { --spalte: 12.5rem; background: var(--flaeche); border: 1px solid var(--akzent); border-radius: 8px; padding: 12px 8px; margin: 14px 0; }
 #neu h2, #neu > p { padding: 0 8px; }
 #neu .knopf { margin: 6px 8px 0; }
 #neu.leise { border-color: var(--linie); padding: 8px; }
@@ -210,10 +210,12 @@ footer { padding: 6px 0 40px; }
     <label class="schalter"><input type="checkbox" id="unbestaetigt" checked> Unbestätigte Termine zeigen</label>
   </div>
   <div class="arten" id="arten" role="group" aria-label="Arten von Veranstaltungen"></div>
-  <section id="neu" aria-label="Neu hinzugekommene Termine"></section>
   <div id="naechster"></div>
   <div id="kalender"></div>
   <p class="leise" id="legende">Nur umrandete Einträge sind unbestätigt: Sie sind aus Wochenplänen hochgerechnet oder stehen nur in Sammelkalendern.</p>
+
+  <div id="neue-inhalte"></div>
+  <section id="neu" aria-label="Neu hinzugekommene Termine"></section>
 
   <details id="schul-bereich">
     <summary>Weitere Tanzschulen mit Tango-Unterricht</summary>
@@ -254,7 +256,7 @@ const TAGE = ["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","S
 const ARTEN = ["Milonga","Practica","Kurs","Workshop","Festival","Konzert","Show","Sonstiges"];
 const REGIONEN = ["Wien und Umgebung","Steiermark","Kärnten","Slowenien"];
 /* So öffnet sich der Kalender. "" sind alle Regionen. */
-const STANDARD = {region: "Steiermark", arten: ["Milonga","Practica","Festival"]};
+const STANDARD = {region: "Steiermark", arten: ["Milonga","Practica"]};
 const inRegion = (t, r) => !r || t.region === r;
 const $ = id => document.getElementById(id);
 
@@ -610,7 +612,7 @@ function zeichneRahmen() {
   for (const q of DATEN.quellen.filter(q => q.fehler))
     melde("Derzeit nicht lesbar: ", link(q.url, q.name), q.stand ? `. Gezeigt werden die Daten vom ${langesDatum(q.stand)}.` : ". Es gibt noch keine älteren Daten.");
   for (const b of DATEN.beobachtet.filter(b => b.geaendert && (Date.now() - alsDatum(b.geaendert)) / 864e5 < 8))
-    melde("Neuer Inhalt auf ", link(b.url, b.name), `, bemerkt am ${langesDatum(b.geaendert)}. Bitte selbst nachsehen.`);
+    $("neue-inhalte").append(el("p", {class: "hinweis"}, "Neuer Inhalt auf ", link(b.url, b.name), `, bemerkt am ${langesDatum(b.geaendert)}. Bitte selbst nachsehen.`));
   DATEN.meldungen.forEach(m => melde(m));
 
   for (const r of REGIONEN) $("region").append(el("option", {value: r}, r));
